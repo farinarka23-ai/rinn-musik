@@ -2,6 +2,7 @@ package com.auvalys.music.feature.sound
 
 import com.auvalys.music.R
 import com.auvalys.music.core.settings.Pref
+import com.auvalys.music.feature.sound.dsp.SoundFx
 
 /** Loudness targets of "Audio normalization" (LUFS). */
 enum class LoudnessLevel(val lufs: Double, val label: Int) {
@@ -22,6 +23,9 @@ enum class SoundStyle(
     val pan8d: Boolean,
     val label: Int,
     val description: Int,
+    val fx: SoundFx = SoundFx.NONE,
+    /** Pitch apart from the speed (null = moves with the speed). */
+    private val ownPitch: Float? = null,
 ) {
     NORMAL(1.00f, 0f, false, false, R.string.sound_style_normal, R.string.sound_style_normal_desc),
     SPED_UP(1.25f, 0f, false, false, R.string.sound_style_sped_up, R.string.sound_style_sped_up_desc),
@@ -30,12 +34,26 @@ enum class SoundStyle(
     LOFI(0.94f, 0.45f, true, false, R.string.sound_style_lofi, R.string.sound_style_lofi_desc),
     EIGHT_D(1.00f, 0.35f, false, true, R.string.sound_style_8d, R.string.sound_style_8d_desc),
     CONCERT(1.00f, 0.75f, false, false, R.string.sound_style_concert, R.string.sound_style_concert_desc),
+    BASS_BOOST(1.00f, 0f, false, false, R.string.sound_style_bass, R.string.sound_style_bass_desc, SoundFx.BASS),
+    KARAOKE(1.00f, 0f, false, false, R.string.sound_style_karaoke, R.string.sound_style_karaoke_desc, SoundFx.KARAOKE),
+    ECHO(1.00f, 0f, false, false, R.string.sound_style_echo, R.string.sound_style_echo_desc, SoundFx.ECHO),
+    WIDE(1.00f, 0f, false, false, R.string.sound_style_wide, R.string.sound_style_wide_desc, SoundFx.WIDE),
+    UNDERWATER(0.96f, 0.35f, false, false, R.string.sound_style_underwater, R.string.sound_style_underwater_desc, SoundFx.UNDERWATER),
+    NEXT_ROOM(1.00f, 0.20f, false, false, R.string.sound_style_next_room, R.string.sound_style_next_room_desc, SoundFx.NEXT_ROOM),
+    RADIO(1.00f, 0f, false, false, R.string.sound_style_radio, R.string.sound_style_radio_desc, SoundFx.RADIO),
+    TELEPHONE(1.00f, 0f, false, false, R.string.sound_style_telephone, R.string.sound_style_telephone_desc, SoundFx.TELEPHONE),
+    VINYL(0.98f, 0.10f, false, false, R.string.sound_style_vinyl, R.string.sound_style_vinyl_desc, SoundFx.VINYL),
+    PULSE(1.00f, 0f, false, false, R.string.sound_style_pulse, R.string.sound_style_pulse_desc, SoundFx.PULSE),
+    DAYCORE(0.75f, 0f, false, false, R.string.sound_style_daycore, R.string.sound_style_daycore_desc, SoundFx.NONE),
+    CHIPMUNK(1.00f, 0f, false, false, R.string.sound_style_chipmunk, R.string.sound_style_chipmunk_desc, SoundFx.NONE, 1.40f),
+    DEEP(1.00f, 0f, false, false, R.string.sound_style_deep, R.string.sound_style_deep_desc, SoundFx.NONE, 0.80f),
+    STADIUM(1.00f, 1.30f, false, false, R.string.sound_style_stadium, R.string.sound_style_stadium_desc, SoundFx.WIDE),
     ;
 
-    val pitch: Float get() = speed
+    val pitch: Float get() = ownPitch ?: speed
 
-    /** Needs the app's own sample processing (reverb, lo-fi or 8D). */
-    val colours: Boolean get() = reverb > 0f || lofi || pan8d
+    /** Needs the app's own sample processing (reverb, lo-fi, 8D or an effect). */
+    val colours: Boolean get() = reverb > 0f || lofi || pan8d || fx != SoundFx.NONE
 }
 
 object SoundPrefs {

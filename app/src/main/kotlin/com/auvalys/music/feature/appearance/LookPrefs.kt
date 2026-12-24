@@ -43,7 +43,7 @@ enum class UiDensity(val scale: Float) {
  */
 object LookPrefs {
     // theme group
-    val Style = Pref.enum("look_display_style", DisplayStyle.GLASS)
+    val Style = Pref.enum("look_display_style", DisplayStyle.FLAT)
     val Icons = Pref.enum("look_icon_style", IconStyle.IOS)
 
     /** The same key as [Icons], read raw: null = nobody picked an icon style yet. */
@@ -84,7 +84,7 @@ object LookPrefs {
     // player
     val PlayerBg = Pref.enum("look_player_background", PlayerBackground.THEME)
     val HideThumbnail = Pref.bool("look_hide_player_thumbnail", false)
-    val FullScreenCover = Pref.bool("look_full_screen_cover", true)
+    val FullScreenCover = Pref.bool("look_full_screen_cover", false)
     val CropArt = Pref.bool("look_crop_album_art", true)
     val ButtonColors = Pref.enum("look_player_button_colors", PlayerButtonColors.DEFAULT)
     // iOS is the default (owner, 1 Dec 2026); a style someone picked before is kept (the key is stored then)

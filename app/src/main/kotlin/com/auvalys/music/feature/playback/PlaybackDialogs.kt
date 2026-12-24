@@ -195,7 +195,7 @@ fun TempoDialog(player: PlayerConnection, onDismiss: () -> Unit) {
 }
 
 /**
- * "Sound style" (an iOS alert with a list): 7 styles, each with a one-line description; a choice applies at once and
+ * "Sound style" (an iOS alert with a list): the styles, each with a one-line description; a choice applies at once and
  * is remembered (the check mark moves, the alert stays open to listen); "OK" closes.
  */
 @Composable

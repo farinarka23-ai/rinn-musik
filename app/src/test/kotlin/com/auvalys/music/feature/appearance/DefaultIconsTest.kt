@@ -13,7 +13,7 @@ class DefaultIconsTest {
 
     @Test
     fun aFreshInstallIsKacaWithIosIcons() {
-        assertEquals(DisplayStyle.GLASS, LookPrefs.Style.default)
+        assertEquals(DisplayStyle.FLAT, LookPrefs.Style.default)
         assertEquals(IconStyle.IOS, LookPrefs.Icons.default)
     }
 }

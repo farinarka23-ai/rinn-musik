@@ -85,7 +85,7 @@ import com.auvalys.music.ui.components.ItemActions
 import com.auvalys.music.ui.components.Splash
 import com.auvalys.music.ui.components.ToastHost
 import com.auvalys.music.ui.nav.Entry
-import com.auvalys.music.ui.nav.FlatTabBar
+import com.auvalys.music.ui.nav.MinimalTabBar
 import com.auvalys.music.ui.nav.GlassTabBar
 import com.auvalys.music.ui.nav.LocalNavigator
 import com.auvalys.music.ui.nav.NavFold
@@ -488,7 +488,7 @@ private fun BoxScope.BottomBarSlot(
                 GlassTabBar(nav, slim, foldProgress, fold.folded && fold.enabled, onUnfold = { fold.reset() }, gestures = gestures)
             } else {
                 if (c.pureBlack) Box(Modifier.fillMaxSize().background(Color.Black))
-                FlatTabBar(nav, slim, gestures)
+                MinimalTabBar(nav, slim, gestures)
             }
         }
         Box(

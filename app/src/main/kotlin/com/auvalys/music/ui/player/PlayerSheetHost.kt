@@ -273,8 +273,9 @@ fun PlayerSheetHost(
                                     w = dp(500.dp).coerceAtMost(room).coerceAtLeast(minOf(dp(280.dp), pages))
                                     x = (if (rtl) pagesEnd else pagesStart) + (pages - w) / 2f
                                 } else {
-                                    val start = dp(12.dp) + (dp(22.dp) + pill + dp(10.dp) - dp(12.dp)) * pf + (if (rtl) insetRight else insetLeft) + pagesStart
-                                    val end = dp(12.dp) + (dp(22.dp) - dp(12.dp)) * pf + (if (rtl) insetLeft else insetRight) + pagesEnd
+                                    val side = if (glass) dp(12.dp) else 0f
+                                    val start = side + (dp(22.dp) + pill + dp(10.dp) - dp(12.dp)) * pf + (if (rtl) insetRight else insetLeft) + pagesStart
+                                    val end = side + (dp(22.dp) - dp(12.dp)) * pf + (if (rtl) insetLeft else insetRight) + pagesEnd
                                     w = (widthPx - start - end).coerceAtLeast(1f)
                                     x = if (rtl) end else start
                                 }

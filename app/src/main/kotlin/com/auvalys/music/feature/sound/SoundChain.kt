@@ -149,7 +149,7 @@ class SoundChain : BaseAudioProcessor() {
     private fun applySettings() {
         eqStage.update(SoundEngine.eq, SoundEngine.eqVersion)
         val style = SoundEngine.style
-        colour.setTargets(style.reverb, style.lofi, style.pan8d)
+        colour.setTargets(style.reverb, style.lofi, style.pan8d, style.fx)
         loud.enabled = SoundEngine.normalizationActive()
         if (pendingStreamSet) {
             pendingStreamSet = false

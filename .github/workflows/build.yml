@@ -33,12 +33,12 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v5
 
-      - name: Build debug APK
+      - name: Build APK ringan
         run: |
           chmod +x gradlew
-          ./gradlew :app:assembleDebug --no-daemon
+          ./gradlew :app:assemblePreview --no-daemon
 
       - uses: actions/upload-artifact@v5
         with:
-          name: RinnMusik-debug
-          path: app/build/outputs/apk/**/*.apk
+          name: RinnMusik
+          path: app/build/outputs/apk/preview/*.apk

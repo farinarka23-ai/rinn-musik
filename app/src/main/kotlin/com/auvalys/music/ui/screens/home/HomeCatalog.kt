@@ -351,6 +351,11 @@ internal fun CatalogTile(item: MusicItem, width: Dp, actions: ItemActions, list:
 @Composable
 internal fun TileRow(items: List<MusicItem>, m: HomeMetrics, actions: ItemActions, wide: Boolean = false) {
     val tracks = remember(items) { items.filterIsInstance<Track>() }
+    // songs only: a plain list reads better than a row of big tiles
+    if (!wide && tracks.isNotEmpty() && tracks.size == items.size) {
+        SongColumns(tracks, m, actions)
+        return
+    }
     val state = rememberLazyListState()
     val width = (if (wide) m.wide else m.tile).dp
     val aspect = if (wide) 16f / 9f else 1f

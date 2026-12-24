@@ -33,16 +33,16 @@ object AuShape {
     private val SCALE = floatArrayOf(4f, 8f, 12f, 16f, 24f, 28f)
 
     /** Settings groups and content cards. */
-    val Card: Shape = RoundedCornerShape(16.dp)
+    val Card: Shape = RoundedCornerShape(12.dp)
 
     /** Home "Lanjutkan" big cards. */
-    val BigCard: Shape = RoundedCornerShape(22.dp)
+    val BigCard: Shape = RoundedCornerShape(16.dp)
 
     /** Home quick tiles (Kaca 16, Datar 8) and menu tiles. */
-    val Tile: Shape = RoundedCornerShape(16.dp)
+    val Tile: Shape = RoundedCornerShape(10.dp)
 
     /** Search fields: a full capsule. */
-    val Field: Shape = RoundedCornerShape(50)
+    val Field: Shape = RoundedCornerShape(12.dp)
 
     /** Bottom sheets and menus (Datar radius; [sheet] gives the look's). */
     val Sheet: Shape = top(28.dp)

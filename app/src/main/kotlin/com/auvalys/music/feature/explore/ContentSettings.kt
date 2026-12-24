@@ -40,7 +40,7 @@ import com.auvalys.music.ui.settings.openLinkSettings
 import java.util.Locale
 
 /**
- * "Umum" (the first part of the settings hub): languages, content filters, Home, library and playlist behaviour, the
+ * "Umum" (the first part of the settings hub): app language, Home, library and playlist behaviour, the
  * artist page and opening YouTube Music links (Android 12+).
  */
 internal val GeneralSettingsPage =
@@ -54,15 +54,6 @@ internal val GeneralSettingsPage =
             settingsEntries {
                 group(R.string.settings_sec_language) {
                     row(R.string.look_app_language)
-                    row(R.string.explore_set_language)
-                    row(R.string.explore_set_country)
-                }
-                group(R.string.settings_sec_content) {
-                    row(R.string.explore_set_hide_explicit)
-                    row(R.string.explore_set_hide_video)
-                    row(R.string.explore_set_hide_search_videos)
-                    row(R.string.explore_set_prefer_audio)
-                    row(R.string.explore_set_hide_shorts)
                 }
                 group(R.string.settings_sec_home) {
                     row(R.string.look_default_tab)
@@ -90,20 +81,10 @@ private fun GeneralSettings(s: SettingsScope) {
     val context = LocalContext.current
     val graph = s.screen.graph
     val prefs = graph.prefs
-    val system = stringResource(R.string.explore_set_system)
 
     Column(Modifier.verticalScroll(rememberScrollState()).padding(bottom = s.screen.bottomPadding.calculateBottomPadding() + 16.dp)) {
         SettingsSection(R.string.settings_sec_language) {
             AppLanguageRow()
-            ChoiceRow(prefs, ContentPrefs.Language, R.string.explore_set_language, listOf("") + YtLanguages.codes, { if (it.isEmpty()) system else YtLanguages.name(it) }, icon = AuIcons.Globe)
-            ChoiceRow(prefs, ContentPrefs.Country, R.string.explore_set_country, listOf("") + YtLanguages.countries, { if (it.isEmpty()) system else YtLanguages.countryName(it) }, icon = AuIcons.Location)
-        }
-        SettingsSection(R.string.settings_sec_content) {
-            SwitchRow(prefs, ContentPrefs.HideExplicit, R.string.explore_set_hide_explicit, icon = AuIcons.Explicit)
-            SwitchRow(prefs, ContentPrefs.HideVideoSongs, R.string.explore_set_hide_video, icon = AuIcons.SlowVideo)
-            SwitchRow(prefs, ContentPrefs.HideSearchVideos, R.string.explore_set_hide_search_videos, icon = AuIcons.Search)
-            SwitchRow(prefs, ContentPrefs.PreferAudio, R.string.explore_set_prefer_audio, icon = AuIcons.Music)
-            SwitchRow(prefs, ContentPrefs.HideShorts, R.string.explore_set_hide_shorts, icon = AuIcons.HideImage)
         }
         SettingsSection(R.string.settings_sec_home) {
             ChoiceRow(prefs, LookPrefs.DefaultTab, R.string.look_default_tab, StartTab.entries, {

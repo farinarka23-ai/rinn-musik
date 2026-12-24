@@ -668,6 +668,38 @@ private fun TabItem(index: Int, selected: Boolean, slim: Boolean, iconSize: Dp, 
     }
 }
 
+/** The minimal bottom bar: full width, a hairline on top and a short accent line over the chosen tab. */
+@Composable
+fun MinimalTabBar(nav: Navigator, slim: Boolean, gestures: TabGestures, modifier: Modifier = Modifier) {
+    val c = Au.colors
+    val line = c.line
+    Row(
+        modifier
+            .fillMaxSize()
+            .background(c.background)
+            .drawBehind { drawRect(line, size = androidx.compose.ui.geometry.Size(size.width, 1.dp.toPx())) },
+    ) {
+        for (i in 0..3) {
+            val selected = nav.tab == i
+            val mark = if (selected) c.accent else Color.Transparent
+            TabItem(
+                index = i,
+                selected = selected,
+                slim = slim,
+                iconSize = 24.dp,
+                modifier =
+                    Modifier.weight(1f).fillMaxHeight().drawBehind {
+                        val w = 20.dp.toPx()
+                        drawRect(mark, topLeft = Offset((size.width - w) / 2f, 0f), size = androidx.compose.ui.geometry.Size(w, 3.dp.toPx()))
+                    },
+                enabled = true,
+                onTap = { nav.select(i) },
+                gestures = gestures,
+            )
+        }
+    }
+}
+
 /** Holding the element for 15 s runs [action] (hidden shortcut; never a normal long-press). */
 private fun Modifier.holdFor15s(action: () -> Unit): Modifier =
     this.pointerInput(Unit) {

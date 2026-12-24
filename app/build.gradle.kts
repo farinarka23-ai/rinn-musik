@@ -455,7 +455,6 @@ android {
         create("preview") {
             initWith(getByName("release"))
             applicationIdSuffix = ".preview"
-            versionNameSuffix = "-beta.$auvalysBeta"
             signingConfig = signingConfigs.getByName("debug")
             matchingFallbacks += listOf("release")
         }
@@ -476,6 +475,8 @@ android {
         // the two Kuromoji jars (lyrics romanization) carry the same project files
         resources.pickFirsts += setOf("META-INF/CONTRIBUTORS.md", "META-INF/LICENSE.md", "META-INF/NOTICE.md")
         jniLibs {
+            // phones only: no x86 (emulator) libraries in the APK
+            excludes += setOf("lib/x86/**", "lib/x86_64/**")
             // ONNX Runtime (poster cut-out) ships for arm phones only: arm64-v8a and armeabi-v7a (DECISIONS.md item 9).
             // For testing on an x86_64 emulator only, `-PcutoutX86=true` keeps its x86_64 libraries (never for a release).
             excludes += setOf("lib/x86/libonnxruntime.so", "lib/x86/libonnxruntime4j_jni.so")

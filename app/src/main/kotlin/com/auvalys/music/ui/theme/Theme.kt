@@ -38,17 +38,17 @@ import com.materialkolor.rememberDynamicColorScheme
  */
 @Immutable
 data class Palette(
-    val background: Color = Color(0xFF0E0B16),
-    val surface: Color = Color(0xFF1A1526),
-    val surfaceHigh: Color = Color(0xFF251E36),
+    val background: Color = Color(0xFF0B0B0E),
+    val surface: Color = Color(0xFF141418),
+    val surfaceHigh: Color = Color(0xFF1E1E24),
     val line: Color = Color(0x1AFFFFFF),
     val text: Color = Color(0xFFF2F4F7),
     val muted: Color = Color(0xFFB4BAC6),
     val faint: Color = Color(0xFF8B92A0),
-    val accent: Color = Color(0xFFB794FF),
+    val accent: Color = Color(0xFF9D8CFF),
     val accentSoft: Color = Color(0x1FF2F4F7),
     val onAccent: Color = Color(0xFF0B0C0F),
-    val surfaceHigher: Color = Color(0xFF322947),
+    val surfaceHigher: Color = Color(0xFF2A2A32),
     val scrim: Color = Color(0x8C000000),
     val error: Color = Color(0xFFFF8A80),
     val dark: Boolean = true,
@@ -56,13 +56,13 @@ data class Palette(
     /** True when the accent is the ink (Neutral, and Cover while no usable cover colour is known). */
     val neutral: Boolean = true,
     /** Second accent (player button colour "Tertiary"). */
-    val tertiary: Color = Brand.Cyan,
+    val tertiary: Color = Color(0xFF5EEAD4),
     /** The playing cover's tint for washes (headers, sheets, dialogs, menus); Unspecified = none. */
     val coverTint: Color = Color.Unspecified,
     /** Sheets, menus and dialogs: the opaque surface-1 pane (tier 3 overlay). */
-    val sheet: Color = Color(0xFF1A1526),
+    val sheet: Color = Color(0xFF141418),
     /** Grouped rows inside a sheet: the control-glass fill laid over the sheet (white 12 % dark; ink 7 % + white 46 % light). */
-    val sheetGroup: Color = Color(0xFF313337),
+    val sheetGroup: Color = Color(0xFF222229),
     /** Text on [error]. */
     val onError: Color = Color(0xFF0B0C0F),
     /** Danger at 12 % laid over the page, opaque. */
@@ -81,8 +81,8 @@ data class Palette(
  */
 @Immutable
 data class Type(
-    val display: TextStyle = TextStyle(fontSize = 34.sp, lineHeight = 40.sp, fontWeight = FontWeight.Bold, letterSpacing = (-0.4).sp),
-    val title: TextStyle = TextStyle(fontSize = 20.sp, lineHeight = 26.sp, fontWeight = FontWeight.Bold),
+    val display: TextStyle = TextStyle(fontSize = 34.sp, lineHeight = 40.sp, fontWeight = FontWeight.ExtraBold, letterSpacing = (-0.4).sp),
+    val title: TextStyle = TextStyle(fontSize = 21.sp, lineHeight = 27.sp, fontWeight = FontWeight.ExtraBold),
     val item: TextStyle = TextStyle(fontSize = 16.sp, lineHeight = 22.sp, fontWeight = FontWeight.SemiBold),
     val body: TextStyle = TextStyle(fontSize = 16.sp, lineHeight = 24.sp, fontWeight = FontWeight.Normal),
     val small: TextStyle = TextStyle(fontSize = 14.sp, lineHeight = 20.sp, fontWeight = FontWeight.Medium),
@@ -123,17 +123,17 @@ internal fun neutralPalette(dark: Boolean, pureBlack: Boolean): Palette =
     if (!dark) {
         val ink = Color(0xFF0E1116)
         Palette(
-            background = Color(0xFFF5F6F8),
+            background = Color(0xFFFAFAF9),
             surface = Color(0xFFFFFFFF),
-            surfaceHigh = Color(0xFFECEEF2),
-            surfaceHigher = Color(0xFFDFE2E8),
+            surfaceHigh = Color(0xFFF0F0EE),
+            surfaceHigher = Color(0xFFE4E4E1),
             line = ink.copy(alpha = 0.08f),
             text = ink,
             muted = Color(0xFF4A5160),
             faint = Color(0xFF656C7A),
-            accent = ink,
-            accentSoft = ink.copy(alpha = 0.07f),
-            onAccent = Color(0xFFF5F6F8),
+            accent = Color(0xFF5B45D6),
+            accentSoft = Color(0x1F5B45D6),
+            onAccent = Color.White,
             scrim = ink.copy(alpha = 0.40f),
             error = Color(0xFFC62828),
             dark = false,

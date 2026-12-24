@@ -10,8 +10,11 @@ import kotlin.math.sin
 import kotlin.math.sqrt
 import kotlin.math.tanh
 
+/** Extra effects of the sound styles. */
+enum class SoundFx { NONE, BASS, KARAOKE, ECHO, WIDE, UNDERWATER, NEXT_ROOM, RADIO, TELEPHONE, VINYL, PULSE }
+
 /**
- * The sound-style colour stage: lo-fi filter -> reverb -> 8D pan -> soft limiter (FEATURES 15.1).
+ * The sound-style colour stage: effect -> lo-fi filter -> reverb -> 8D pan -> soft limiter (FEATURES 15.1).
  *
  * Every part fades in and out (50 ms ramps), so switching styles never clicks. With all three parts off and their
  * tails gone the audio passes bit-exact. Filter memory is cleared on flush. No allocation per sample.
@@ -39,6 +42,19 @@ class ColourStage {
     private var gainL = 1.0
     private var gainR = 1.0
 
+    // extra effect: fades out before another one takes its place
+    private var fxTarget = SoundFx.NONE
+    private var fx = SoundFx.NONE
+    private var fxMix = 0.0
+    private val low = DoubleArray(2)
+    private val high = DoubleArray(2)
+    private var echoBuf = Array(2) { DoubleArray(1) }
+    private var echoPos = 0
+    private var pulsePhase = 0.0
+    private var noise = 0x2545F491
+    private var fxL = 0.0
+    private var fxR = 0.0
+
     private val reverbL = Freeverb(0)
     private val reverbR = Freeverb(23)
     private var reverbRunning = false
@@ -50,6 +66,7 @@ class ColourStage {
         ramp = 1.0 / (rate * 0.05)
         lpCoef = 1.0 - exp(-2.0 * PI * 4200.0 / rate)
         panStep = 2.0 * PI / (8.0 * rate)
+        echoBuf = Array(2) { DoubleArray(max(1, (rate * 0.28).toInt())) }
         reverbL.configure(rate)
         reverbR.configure(rate)
         reset()
@@ -57,6 +74,9 @@ class ColourStage {
 
     fun reset() {
         lpState.fill(0.0)
+        fx = fxTarget
+        fxMix = if (fx == SoundFx.NONE) 0.0 else 1.0
+        clearFx()
         reverbL.clear()
         reverbR.clear()
         reverbRunning = false
@@ -67,7 +87,8 @@ class ColourStage {
         panDepth = panTarget
     }
 
-    fun setTargets(reverbAmount: Float, lofi: Boolean, pan8d: Boolean) {
+    fun setTargets(reverbAmount: Float, lofi: Boolean, pan8d: Boolean, effect: SoundFx = SoundFx.NONE) {
+        fxTarget = effect
         amountTarget = reverbAmount.toDouble().coerceIn(0.0, 1.5)
         lofiTarget = if (lofi) 1.0 else 0.0
         panTarget = if (pan8d && channels == 2) 1.0 else 0.0
@@ -75,7 +96,7 @@ class ColourStage {
 
     /** Bit-exact passthrough possible. */
     val idle: Boolean
-        get() = lofiMix == 0.0 && lofiTarget == 0.0 && amount == 0.0 && amountTarget == 0.0 && panDepth == 0.0 && panTarget == 0.0 && !reverbRunning
+        get() = lofiMix == 0.0 && lofiTarget == 0.0 && amount == 0.0 && amountTarget == 0.0 && panDepth == 0.0 && panTarget == 0.0 && !reverbRunning && fx == SoundFx.NONE && fxTarget == SoundFx.NONE
 
     fun process(buf: FloatArray, frames: Int) {
         if (idle) return
@@ -90,6 +111,21 @@ class ColourStage {
 
             var l = buf[i].toDouble()
             var r = if (stereo) buf[i + 1].toDouble() else l
+
+            if (fx != fxTarget) {
+                fxMix = approach(fxMix, 0.0)
+                if (fxMix == 0.0) {
+                    fx = fxTarget
+                    clearFx()
+                }
+            } else if (fx != SoundFx.NONE) {
+                fxMix = approach(fxMix, 1.0)
+            }
+            if (fx != SoundFx.NONE) {
+                effect(l, r, stereo)
+                l += (fxL - l) * fxMix
+                r += (fxR - r) * fxMix
+            }
 
             if (lofiMix > 0.0) {
                 lpState[0] += lpCoef * (l - lpState[0])
@@ -126,6 +162,102 @@ class ColourStage {
             buf[i] = soft(l)
             if (stereo) buf[i + 1] = soft(r)
             i += channels
+        }
+    }
+
+    private fun clearFx() {
+        low.fill(0.0)
+        high.fill(0.0)
+        for (b in echoBuf) b.fill(0.0)
+        echoPos = 0
+        pulsePhase = 0.0
+    }
+
+    private fun coef(hz: Double): Double = 1.0 - exp(-2.0 * PI * hz / rate)
+
+    /** One-pole low-pass of channel [ch] with its state in [state]. */
+    private fun lowPass(state: DoubleArray, ch: Int, x: Double, k: Double): Double {
+        state[ch] += k * (x - state[ch])
+        if (abs(state[ch]) < 1e-25) state[ch] = 0.0
+        return state[ch]
+    }
+
+    /** Keeps only the band between [from] and [to] Hz, with [gain]. */
+    private fun band(ch: Int, x: Double, from: Double, to: Double, gain: Double): Double {
+        val top = lowPass(low, ch, x, coef(to))
+        return (top - lowPass(high, ch, top, coef(from))) * gain
+    }
+
+    /** Writes the effect's version of one frame to [fxL] and [fxR]. */
+    private fun effect(l: Double, r: Double, stereo: Boolean) {
+        fxL = l
+        fxR = r
+        when (fx) {
+            SoundFx.NONE -> {}
+            SoundFx.BASS -> {
+                val k = coef(140.0)
+                fxL = l * 0.85 + lowPass(low, 0, l, k) * 1.1
+                fxR = r * 0.85 + lowPass(low, 1, r, k) * 1.1
+            }
+            SoundFx.KARAOKE ->
+                // the voice is usually in the middle: keep the sides and give the bass back
+                if (stereo) {
+                    val bass = lowPass(low, 0, (l + r) * 0.5, coef(160.0))
+                    fxL = (l - r) * 0.8 + bass
+                    fxR = (r - l) * 0.8 + bass
+                }
+            SoundFx.ECHO -> {
+                val oldL = echoBuf[0][echoPos]
+                val oldR = echoBuf[1][echoPos]
+                echoBuf[0][echoPos] = l + oldL * 0.4
+                echoBuf[1][echoPos] = r + oldR * 0.4
+                echoPos = (echoPos + 1) % echoBuf[0].size
+                fxL = l * 0.9 + oldL * 0.45
+                fxR = r * 0.9 + oldR * 0.45
+            }
+            SoundFx.WIDE ->
+                if (stereo) {
+                    val mid = (l + r) * 0.5
+                    val side = (l - r) * 0.9
+                    fxL = mid + side
+                    fxR = mid - side
+                }
+            SoundFx.UNDERWATER -> {
+                val k = coef(550.0)
+                fxL = lowPass(low, 0, l, k) * 1.25
+                fxR = lowPass(low, 1, r, k) * 1.25
+            }
+            SoundFx.NEXT_ROOM -> {
+                val k = coef(900.0)
+                fxL = lowPass(high, 0, lowPass(low, 0, l, k), k)
+                fxR = lowPass(high, 1, lowPass(low, 1, r, k), k)
+            }
+            SoundFx.RADIO -> {
+                fxL = band(0, l, 400.0, 3500.0, 1.5)
+                fxR = band(1, r, 400.0, 3500.0, 1.5)
+            }
+            SoundFx.TELEPHONE -> {
+                val m = band(0, (l + r) * 0.5, 700.0, 2800.0, 2.0)
+                fxL = m
+                fxR = m
+            }
+            SoundFx.VINYL -> {
+                noise = noise xor (noise shl 13)
+                noise = noise xor (noise ushr 17)
+                noise = noise xor (noise shl 5)
+                // a rare short click over a very quiet hiss
+                val crackle = if ((noise and 0x3FFF) == 0) 0.08 else (noise % 1000) * 0.000003
+                val k = coef(7000.0)
+                fxL = lowPass(low, 0, l, k) + crackle
+                fxR = lowPass(low, 1, r, k) + crackle
+            }
+            SoundFx.PULSE -> {
+                pulsePhase += 2.0 * PI * 2.0 / rate
+                if (pulsePhase > 2.0 * PI) pulsePhase -= 2.0 * PI
+                val g = 0.7 + 0.3 * cos(pulsePhase)
+                fxL = l * g
+                fxR = r * g
+            }
         }
     }
 

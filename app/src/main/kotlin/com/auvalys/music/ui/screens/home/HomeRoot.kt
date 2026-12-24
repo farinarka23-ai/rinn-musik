@@ -304,34 +304,25 @@ private fun HomeShimmer(m: HomeMetrics) {
 }
 
 /**
- * The quick tiles under the greeting (spec 2.3): rows of two 56 dp tiles 10 dp apart, surface1 with 16 dp corners
- * (Datar 8), the cover 56 x 56 at the left, the title in Button 15/20 SemiBold, two lines; a tap plays the six from it.
+ * The quick picks under the greeting as a plain list: cover and title; a tap plays them from that song.
  */
 @Composable
 private fun PlayAgain(tracks: List<Track>, screen: ScreenScope) {
-    val radius = if (Au.look.glass) 16.dp else 8.dp
-    Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        tracks.chunked(2).forEachIndexed { r, pair ->
-            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                pair.forEachIndexed { c, t ->
-                    val interactions = remember { MutableInteractionSource() }
-                    Row(
-                        Modifier
-                            .weight(1f)
-                            .height(56.dp)
-                            .springPress(interactions, 0.97f)
-                            .clip(RoundedCornerShape(radius))
-                            .background(Au.colors.surface)
-                            .clickable(interactions, ripple(color = Au.colors.text)) { screen.player.playList(tracks, r * 2 + c) },
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Box(Modifier.size(56.dp).background(Au.colors.surfaceHigh)) {
-                            SpecCover(t.thumbnails.pick(56)?.sized(168), Modifier.matchParentSize(), radius = 0.dp)
-                        }
-                        Text(t.title, style = Ts.button, color = Au.colors.text, maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(horizontal = 10.dp))
-                    }
+    Column(Modifier.padding(horizontal = 20.dp)) {
+        tracks.forEachIndexed { index, t ->
+            val interactions = remember { MutableInteractionSource() }
+            Row(
+                Modifier
+                    .fillMaxWidth()
+                    .height(60.dp)
+                    .springPress(interactions, 0.98f)
+                    .clickable(interactions, ripple(color = Au.colors.text)) { screen.player.playList(tracks, index) },
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Box(Modifier.size(48.dp).clip(RoundedCornerShape(8.dp)).background(Au.colors.surfaceHigh)) {
+                    SpecCover(t.thumbnails.pick(56)?.sized(168), Modifier.matchParentSize(), radius = 0.dp)
                 }
-                if (pair.size == 1) Spacer(Modifier.weight(1f))
+                Text(t.title, style = Ts.button, color = Au.colors.text, maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(start = 14.dp))
             }
         }
     }
