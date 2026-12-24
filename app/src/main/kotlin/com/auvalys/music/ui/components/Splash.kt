@@ -183,7 +183,6 @@ object Splash {
         val hidden = remember(background) { AuvalysMark.Look(background) }
         val markInk = if (warm) background else ink
         val family = remember { fontFamilyOf(AppFont.DEFAULT) }
-        val wordStyle = remember(family) { TextStyle(fontFamily = family, fontWeight = FontWeight.ExtraBold, fontSize = 36.sp, lineHeight = 42.sp, letterSpacing = (-0.6).sp) }
         val tagStyle = remember(family) { TextStyle(fontFamily = family, fontWeight = FontWeight.SemiBold, fontSize = 11.sp, lineHeight = 14.sp, letterSpacing = 0.46.em) }
         Box(
             Modifier
@@ -206,8 +205,6 @@ object Splash {
                     // the mark's own box (112 x 104 dp)
                     Box(Modifier.size(112.dp, 104.dp).mark(time, if (warm) hidden else look))
                     Spacer(Modifier.height(18.dp))
-                    Letters("Rinn", wordStyle, markInk, time, start = 440f, stagger = 37.5f, duration = 380f, rise = 16f, spread = 0f)
-                    Spacer(Modifier.height(4.dp))
                     Letters("MUSIK", tagStyle, markInk.copy(alpha = 0.62f), time, start = 700f, stagger = 0f, duration = 360f, rise = 6f, spread = 7f)
                 }
             }

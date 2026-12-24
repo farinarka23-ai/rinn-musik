@@ -8,17 +8,12 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.saveable.rememberSaveable
-import androidx.compose.runtime.setValue
 import androidx.core.content.pm.ShortcutInfoCompat
 import androidx.core.content.pm.ShortcutManagerCompat
 import androidx.core.graphics.drawable.IconCompat
 import com.auvalys.music.MainActivity
 import com.auvalys.music.R
 import com.auvalys.music.core.feature.ScreenScope
-import com.auvalys.music.feature.account.AccountPrefs
-import com.auvalys.music.feature.account.YtSession
 import com.auvalys.music.ui.nav.Route
 import com.auvalys.music.ui.screens.common.YtScreens
 import com.auvalys.music.ui.screens.common.say
@@ -82,40 +77,6 @@ fun StartHost(scope: ScreenScope) {
         val intent = pending ?: return@LaunchedEffect
         IncomingLinks.pending.value = null
         handle(intent, scope)
-    }
-
-    val welcomeDone by scope.graph.prefs.state(AccountPrefs.WelcomeDone)
-    val session by YtSession.state.collectAsState()
-    var showWelcome by rememberSaveable { mutableStateOf(false) }
-    LaunchedEffect(welcomeDone, session) {
-        // read the stored value, not the first default the state shows; once shown, the welcome stays until it is
-        // finished (a restore that brings the setting back must not cut its onboarding off)
-        if (session == null && !scope.graph.prefs.now(AccountPrefs.WelcomeDone)) showWelcome = true
-    }
-    if (showWelcome && shown) Welcome(scope) { scope.graph.prefs.put(AccountPrefs.WelcomeDone, true); showWelcome = false }
-
-    // "Auvalys gratis" (b67, a tester's idea against people selling the APK): once per install, right after the splash,
-    // so it is the first thing a new user reads; people who update see it once too
-    var showFreeNotice by rememberSaveable { mutableStateOf(false) }
-    LaunchedEffect(shown) {
-        if (shown && !scope.graph.prefs.now(FreeNotice.Seen)) {
-            delay(350)
-            showFreeNotice = true
-        }
-    }
-    if (showFreeNotice) {
-        val close = {
-            scope.graph.prefs.put(FreeNotice.Seen, true)
-            showFreeNotice = false
-        }
-        com.auvalys.music.ui.settings.AuAlert(
-            title = androidx.compose.ui.res.stringResource(R.string.free_notice_title),
-            message = androidx.compose.ui.res.stringResource(R.string.free_notice_text),
-            actions = listOf(com.auvalys.music.ui.settings.DialogAction(androidx.compose.ui.res.stringResource(R.string.free_notice_ok), main = true) { close() }),
-            onDismiss = close,
-            icon = com.auvalys.music.ui.icons.AuIcons.Info,
-            dismissible = false,
-        )
     }
 
     // Akun Auvalys: the restore offer after a Google sign-in, its progress and its result (FEATURES 42)
