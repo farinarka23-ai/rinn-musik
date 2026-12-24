@@ -249,17 +249,7 @@ fun SettingsHub(scope: ScreenScope, route: Route.Settings) {
                         Box(Modifier.padding(horizontal = 16.dp)) { GroupTitle(stringResource(R.string.settings_part_account)) }
                         com.auvalys.music.feature.account.AccountBlock(
                             scope,
-                            underTiles = {
-                                // Akun Auvalys: Google sign-in and the automatic backup (FEATURES 42)
-                                com.auvalys.music.feature.account.auvalys.AuvalysAccountBlock(scope)
-                                if (pages.any { it.id == HubRules.PC_SYNC }) {
-                                    Column(Modifier.padding(horizontal = 16.dp)) {
-                                        Spacer(Modifier.height(16.dp))
-                                        SettingsCard { HubRow(HubRules.PC_SYNC, R.string.sync_title) { scope.open(Route.Settings(HubRules.PC_SYNC)) } }
-                                    }
-                                }
-                            },
-                        )
+                                                    )
                     }
                 }
                 HubRules.lists.forEachIndexed { listIndex, ids ->

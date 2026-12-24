@@ -87,9 +87,7 @@ private sealed interface Mode {
 
 /** The row that opens the PC sync, for the Backup and restore page. */
 @Composable
-fun SyncEntryRow(highlight: Int?, open: (Route) -> Unit) {
-    ActionRow(title = R.string.sync_title, icon = SyncIcons.PhonePc, highlight = highlight) { open(Route.Feature(SyncFeature.SCREEN)) }
-}
+fun SyncEntryRow(highlight: Int?, open: (Route) -> Unit) {}
 
 /** The sync as a full screen (Route.Feature("pc_sync")). */
 @Composable

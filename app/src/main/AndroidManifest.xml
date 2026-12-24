@@ -550,6 +550,7 @@
         <!-- Quick Settings tile: recognize music -->
         <service
             android:name=".feature.playback.tile.RecognizeTileService"
+            android:enabled="false"
             android:exported="true"
             android:icon="@drawable/playback_ic_tile_mic"
             android:label="@string/playback_tile_label"

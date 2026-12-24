@@ -227,12 +227,7 @@ class VideoRenderer(context: Context, private val scene: VideoScene, val width: 
         }
     }
 
-    private fun drawMark(c: Canvas, left: Float, top: Float, size: Float, color: Int) {
-        val mark = ResourcesCompat.getDrawable(res, R.drawable.ic_notification, null) ?: return
-        mark.setBounds(left.roundToInt(), top.roundToInt(), (left + size).roundToInt(), (top + size).roundToInt())
-        mark.colorFilter = PorterDuffColorFilter(color, PorterDuff.Mode.SRC_IN)
-        mark.draw(c)
-    }
+    private fun drawMark(c: Canvas, left: Float, top: Float, size: Float, color: Int) {}
 
     private fun ease(x: Float): Float {
         val v = x.coerceIn(0f, 1f)
@@ -391,11 +386,11 @@ class VideoRenderer(context: Context, private val scene: VideoScene, val width: 
             val ap = textPaint(o.font, 400, 36 * u, withAlpha(ink, 0.7f))
             c.drawText(TextUtils.ellipsize(scene.artist, ap, tw, TextUtils.TruncateAt.END).toString(), textLeft, coverRect.centerY() + 42 * u, ap)
             paint.color = withAlpha(ink, 0.22f)
-            c.drawRect(left, footerY - 96 * u, right, footerY - 96 * u + max(1f, 2 * u), paint)
+            
             val markSize = 54 * u
             drawMark(c, left, footerY - markSize, markSize, ink)
             val np = textPaint("inter", 700, 38 * u, ink)
-            c.drawText("Auvalys", left + markSize + 18 * u, footerY - 14 * u, np)
+            
             val qp = textPaint("playfair_display", 900, 260 * u, withAlpha(ink, 0.18f))
             c.drawText("“", left - 12 * u, areaTop + 170 * u, qp)
         }
@@ -565,11 +560,8 @@ class VideoRenderer(context: Context, private val scene: VideoScene, val width: 
             val markSize = 40 * u
             val textW = np.measureText("Auvalys")
             val pillW = markSize + 14 * u + textW + 64 * u
-            val pill = RectF(cx - pillW / 2, py - 42 * u, cx + pillW / 2, py + 42 * u)
-            paint.color = withAlpha(chrome, 0.13f)
-            c.drawRoundRect(pill, 42 * u, 42 * u, paint)
-            drawMark(c, pill.left + 32 * u, py - markSize / 2, markSize, chrome)
-            c.drawText("Auvalys", pill.left + 32 * u + markSize + 14 * u, py + 12 * u, np)
+            
+            
 
             // the rail outside the card: heart, music note, output
             val rx = card.right + 54 * u

@@ -73,7 +73,7 @@ internal object RecapPoster {
         val lead = v.genres.top.firstOrNull()
         val c = v.persona.character
         return V6PosterInput(
-            brand = context.getString(R.string.app_name),
+            brand = "",
             kicker = context.getString(R.string.you_recap_kicker).uppercase(locale),
             period = v.period,
             name = v.who.name,
@@ -208,11 +208,7 @@ internal object RecapPoster {
     }
 
     /** The Auvalys mark (the shared drawing), its box [height] tall, centred on ([cx], [cy]). */
-    private fun mark(c: Canvas, cx: Float, cy: Float, height: Float, color: Int) {
-        CanvasDrawScope().draw(Density(1f), LayoutDirection.Ltr, androidx.compose.ui.graphics.Canvas(c), Size(RecapPosterLayout.W, RecapPosterLayout.H)) {
-            drawAuvalysMark(AuvalysMark.Look(ComposeColor(color)), scale = height / AuvalysMark.BOX_H, centre = Offset(cx, cy))
-        }
-    }
+    private fun mark(c: Canvas, cx: Float, cy: Float, height: Float, color: Int) {}
 
     /** An emblem, drawn with the story's own drawing on this canvas. */
     private fun emblem(c: Canvas, op: PosterOp.Emblem) {

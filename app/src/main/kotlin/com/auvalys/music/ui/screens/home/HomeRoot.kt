@@ -227,7 +227,6 @@ fun HomeRoot(entry: Entry, yt: YouTubeMusic, actions: ItemActions, open: (Route)
             TabTopBar(stringResource(R.string.tab_home), collapse = collapse, scrolled = { scrolledPx(list) }, frost = frost)
             // two small glass buttons, recognition over random play (spec 2.9)
             FloatingStack(visible = { sections.isNotEmpty() && fabsVisible.value }, bottomPadding = bottomPadding.calculateBottomPadding()) {
-                FloatingButton(AuIcons.Mic, stringResource(R.string.home_recognize), main = false) { screen.openIfExists(YtScreens.RECOGNITION) }
                 FloatingButton(AuIcons.Shuffle, stringResource(R.string.home_shuffle), main = false) { playLucky(screen, sections) }
             }
             peek?.let { (t, r) -> PeekMenu(screen, t, r, onCardTap = { cardActions.onPlay(t, listOf(t)) }, onDismiss = { peek = null }) }

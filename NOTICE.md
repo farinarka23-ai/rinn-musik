@@ -94,3 +94,4 @@ sponsored or endorsed by any of them.
 ## Modifications
 
 Rinn Musik is a modified version of Auvalys 5.0.0 by DAPZ.DEV, changed on 24 December 2026: app name, application id, default dark colours and server address. Licensed under GPL-3.0.
+Also changed on 24 December 2026: developer card, avatar and social links, share watermarks removed, some menu entries removed, donation QR.

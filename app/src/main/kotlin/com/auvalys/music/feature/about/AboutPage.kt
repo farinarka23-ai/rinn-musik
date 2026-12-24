@@ -93,8 +93,8 @@ import java.io.File
  * row for the open-source licences.
  */
 internal object AboutPage {
-    private const val TELEGRAM = "https://t.me/ryuzinetshh"
-    private const val TIKTOK = "https://www.tiktok.com/@dappxml29"
+    private const val INSTAGRAM = "https://www.instagram.com/rinnzxfrnn"
+    private const val TIKTOK = "https://www.tiktok.com/@rinnwhenyahd"
 
     @Composable
     fun Content(scope: SettingsScope) {
@@ -112,7 +112,7 @@ internal object AboutPage {
                 ComposeCanvas(Modifier.size(64.dp)) { drawAuvalysMark(AuvalysMark.forPage(c.dark)) }
                 Spacer(Modifier.width(16.dp))
                 Column {
-                    Text("Auvalys Music", style = Au.type.display.copy(fontSize = 28.sp, lineHeight = 34.sp, fontWeight = FontWeight.Bold), color = c.text)
+                    Text("Rinn Music", style = Au.type.display.copy(fontSize = 28.sp, lineHeight = 34.sp, fontWeight = FontWeight.Bold), color = c.text)
                     Text(
                         stringResource(R.string.look_version_line, BuildConfig.VERSION_NAME) + if (BuildConfig.DEBUG) "  \u00B7  debug" else "",
                         style = com.auvalys.music.ui.settings.rowSubStyle(),
@@ -128,8 +128,8 @@ internal object AboutPage {
             DeveloperBanner()
             Spacer(Modifier.height(4.dp))
             SettingsSection(stringResource(R.string.look_social), top = 0.dp) {
-                com.auvalys.music.ui.settings.SettingsRow(stringResource(R.string.look_telegram), icon = BrandIcons.Telegram, value = "@ryuzinetshh", onClick = { openUrl(context, TELEGRAM) })
-                com.auvalys.music.ui.settings.SettingsRow(stringResource(R.string.look_tiktok), icon = BrandIcons.TikTok, value = "@dappxml29", onClick = { openUrl(context, TIKTOK) })
+                com.auvalys.music.ui.settings.SettingsRow("Instagram", icon = BrandIcons.Instagram, value = "@rinnzxfrnn", onClick = { openUrl(context, INSTAGRAM) })
+                com.auvalys.music.ui.settings.SettingsRow(stringResource(R.string.look_tiktok), icon = BrandIcons.TikTok, value = "@rinnwhenyahd", onClick = { openUrl(context, TIKTOK) })
             }
             Spacer(Modifier.height(20.dp))
             // support: a full-width 60 dp ink button, fully round in Kaca, 8 dp corners in Datar
@@ -168,12 +168,14 @@ private object BrandIcons {
             .addPath(addPathNodes(d), pathFillType = PathFillType.EvenOdd, fill = SolidColor(Color.Black))
             .build()
 
-    /** A disc with the paper plane cut out. */
-    val Telegram: ImageVector by lazy {
+    /** Rounded square, lens and dot. */
+    val Instagram: ImageVector by lazy {
         glyph(
-            "telegram",
-            "M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20Z" +
-                "M5.6 11.7L16.9 7.3c0.55-0.2 1.0 0.15 0.85 0.9l-1.95 9.2c-0.15 0.65-0.55 0.8-1.1 0.5l-3-2.2-1.45 1.4c-0.15 0.15-0.3 0.3-0.6 0.3l0.2-3.1 5.7-5.15c0.25-0.2-0.05-0.35-0.4-0.15l-7.05 4.45-3.05-0.95c-0.65-0.2-0.65-0.65 0.15-0.95Z",
+            "instagram",
+            "M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Z" +
+                "M7 4a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3Z" +
+                "M12 7a5 5 0 1 0 0 10a5 5 0 1 0 0-10Z M12 9a3 3 0 1 1 0 6a3 3 0 1 1 0-6Z" +
+                "M17.3 5.5a1.2 1.2 0 1 0 0 2.4a1.2 1.2 0 1 0 0-2.4Z",
         )
     }
 
@@ -186,97 +188,28 @@ private object BrandIcons {
     }
 }
 
-/**
- * The developer banner: the bundled video loops muted and fill-cropped (never takes audio focus, pauses with the app),
- * fading into the page colour; the name bottom-left, the avatar with a ring bottom-right.
- */
+/** Kartu developer ringkas. */
 @Composable
 private fun DeveloperBanner() {
     val c = Au.colors
-    Box(Modifier.padding(horizontal = 16.dp).fillMaxWidth().height(380.dp).clip(RoundedCornerShape(12.dp)).background(Color.Black)) {
-        LoopingVideo(R.raw.dev_banner, Modifier.fillMaxSize())
-        Box(Modifier.fillMaxSize().background(Brush.verticalGradient(0f to Color.Transparent, 0.38f to Color.Transparent, 0.72f to c.background.copy(alpha = 0.85f), 0.92f to c.background, 1f to c.background)))
-        Column(Modifier.align(Alignment.BottomStart).padding(16.dp)) {
-            Text("DAPZ.DEV", style = Au.type.display.copy(fontSize = 28.sp, lineHeight = 34.sp, fontWeight = FontWeight.Bold), color = c.text)
-            Text(stringResource(R.string.look_developer), style = Au.type.small.copy(fontSize = 13.sp, fontWeight = FontWeight.Normal), color = c.muted)
-        }
+    Row(
+        Modifier.padding(horizontal = 16.dp).fillMaxWidth().clip(com.auvalys.music.ui.settings.SettingsCardShape).background(c.surface).padding(16.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
         Image(
             painterResource(R.drawable.dapz_avatar),
             null,
             contentScale = ContentScale.Crop,
-            modifier = Modifier.align(Alignment.BottomEnd).padding(16.dp).size(104.dp).clip(CircleShape).border(3.dp, c.background, CircleShape),
+            modifier = Modifier.size(64.dp).clip(CircleShape).border(2.dp, c.accent, CircleShape),
         )
-    }
-}
-
-@Composable
-private fun LoopingVideo(raw: Int, modifier: Modifier) {
-    val context = LocalContext.current
-    val lifecycle = LocalLifecycleOwner.current.lifecycle
-    val holder = remember { arrayOfNulls<MediaPlayer>(1) }
-    DisposableEffect(lifecycle) {
-        val obs = LifecycleEventObserver { _, e ->
-            when (e) {
-                Lifecycle.Event.ON_PAUSE -> runCatching { holder[0]?.pause() }
-                Lifecycle.Event.ON_RESUME -> runCatching { holder[0]?.start() }
-                else -> {}
-            }
-        }
-        lifecycle.addObserver(obs)
-        onDispose {
-            lifecycle.removeObserver(obs)
-            runCatching { holder[0]?.release() }
-            holder[0] = null
+        Spacer(Modifier.width(14.dp))
+        Column {
+            Text("RINN", style = Au.type.title.copy(fontSize = 22.sp, fontWeight = FontWeight.Bold), color = c.text)
+            Text(stringResource(R.string.look_developer), style = Au.type.small, color = c.muted)
+            Text("Berbasis Auvalys oleh DAPZ.DEV (GPL-3.0)", style = Au.type.caption.copy(fontSize = 10.sp), color = c.faint)
         }
     }
-    AndroidView(
-        factory = { ctx ->
-            TextureView(ctx).apply {
-                surfaceTextureListener =
-                    object : TextureView.SurfaceTextureListener {
-                        override fun onSurfaceTextureAvailable(st: SurfaceTexture, w: Int, h: Int) {
-                            runCatching {
-                                val afd = context.resources.openRawResourceFd(raw) ?: return
-                                val mp = MediaPlayer()
-                                mp.setAudioAttributes(AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_UNKNOWN).setContentType(AudioAttributes.CONTENT_TYPE_MOVIE).build())
-                                mp.setDataSource(afd.fileDescriptor, afd.startOffset, afd.length)
-                                afd.close()
-                                mp.setSurface(Surface(st))
-                                mp.setVolume(0f, 0f)
-                                mp.isLooping = true
-                                mp.setOnVideoSizeChangedListener { _, vw, vh -> centerCrop(this@apply, vw, vh) }
-                                mp.setOnPreparedListener { it.start() }
-                                mp.prepareAsync()
-                                holder[0] = mp
-                            }
-                        }
-
-                        override fun onSurfaceTextureSizeChanged(st: SurfaceTexture, w: Int, h: Int) {
-                            holder[0]?.let { runCatching { centerCrop(this@apply, it.videoWidth, it.videoHeight) } }
-                        }
-
-                        override fun onSurfaceTextureDestroyed(st: SurfaceTexture): Boolean {
-                            runCatching { holder[0]?.release() }
-                            holder[0] = null
-                            return true
-                        }
-
-                        override fun onSurfaceTextureUpdated(st: SurfaceTexture) {}
-                    }
-            }
-        },
-        modifier = modifier,
-    )
-}
-
-private fun centerCrop(view: TextureView, vw: Int, vh: Int) {
-    if (vw <= 0 || vh <= 0 || view.width <= 0 || view.height <= 0) return
-    val sx = view.width.toFloat() / vw
-    val sy = view.height.toFloat() / vh
-    val s = maxOf(sx, sy)
-    val m = Matrix()
-    m.setScale(vw * s / view.width, vh * s / view.height, view.width / 2f, view.height / 2f)
-    view.setTransform(m)
+    Spacer(Modifier.height(16.dp))
 }
 
 /**
@@ -296,15 +229,13 @@ private fun SupportDialog(onDismiss: () -> Unit) {
     // an iOS alert without buttons (a tap beside it or Back closes it)
     com.auvalys.music.ui.theme.IosAlert(stringResource(R.string.look_support_title), null, emptyList(), onDismiss) {
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-            Box(Modifier.fillMaxWidth(0.86f).aspectRatio(1f).clip(RoundedCornerShape(24.dp)).background(Color.White).padding(12.dp)) {
+            Box(Modifier.fillMaxWidth(0.74f).aspectRatio(1f).clip(RoundedCornerShape(20.dp)).background(Color.White).padding(10.dp)) {
                 Image(painterResource(R.drawable.qris), stringResource(R.string.look_qris), modifier = Modifier.fillMaxSize())
             }
-            Spacer(Modifier.height(10.dp))
-            Text(stringResource(R.string.look_merchant), style = Au.type.caption, color = c.muted)
-            Text("rinn120506", style = Au.type.title.copy(fontSize = 20.sp, fontWeight = FontWeight.Bold), color = c.text)
-            Spacer(Modifier.height(6.dp))
-            Text(stringResource(R.string.look_qris_hint), style = Au.type.small.copy(fontWeight = FontWeight.Normal), color = c.muted, textAlign = TextAlign.Center)
-            Spacer(Modifier.height(14.dp))
+            Spacer(Modifier.height(12.dp))
+            Text("sociabuzz.com/rinn120506", style = Au.type.body.copy(fontWeight = FontWeight.Bold), color = c.text, textAlign = TextAlign.Center)
+            Text("Pindai dengan kamera HP", style = Au.type.caption, color = c.muted, textAlign = TextAlign.Center)
+            Spacer(Modifier.height(16.dp))
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 Box(
                     Modifier.weight(1f).height(46.dp).clip(RoundedCornerShape(50)).border(1.dp, c.faint, RoundedCornerShape(50)).clickable {
@@ -323,8 +254,6 @@ private fun SupportDialog(onDismiss: () -> Unit) {
                     contentAlignment = Alignment.Center,
                 ) { Text(stringResource(R.string.look_share), style = Au.type.button, color = c.onAccent) }
             }
-            Spacer(Modifier.height(12.dp))
-            Text(stringResource(R.string.look_support_note), style = Au.type.caption.copy(fontWeight = FontWeight.Normal), color = c.faint, textAlign = TextAlign.Center)
         }
     }
 }

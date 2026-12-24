@@ -150,13 +150,13 @@ class ShareCardRenderer(private val context: Context) {
         // footer: hairline, mark and name
         val footerY = (if (o.background == ShareBackground.GLASS) panel.bottom - margin * 0.7f else height - margin)
         paint.color = withAlpha(ink, 0.22f)
-        c.drawRect(left, footerY - 96 * u, right, footerY - 96 * u + max(1f, 2 * u), paint)
+        
         val markSize = 54 * u
         drawMark(c, left, footerY - markSize, markSize, ink)
         applyFont(tp, "inter", 700)
         tp.textSize = 38 * u
         tp.color = ink
-        c.drawText("Auvalys", left + markSize + 18 * u, footerY - 14 * u, tp)
+        
 
         // a large decorative quote mark
         val qp = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
@@ -220,7 +220,7 @@ class ShareCardRenderer(private val context: Context) {
         applyFont(tp, "inter", 700)
         tp.textSize = g.nameSize
         tp.color = withAlpha(ink, 0.85f)
-        c.drawText("Auvalys", g.markLeft + g.markSize + 16 * u, g.markTop + g.markSize - 10 * u, tp)
+        
     }
 
     private fun drawCover(c: Canvas, cover: Bitmap?, rect: RectF, radius: Float, accent: Int) {
@@ -236,12 +236,7 @@ class ShareCardRenderer(private val context: Context) {
         c.drawRoundRect(rect, radius, radius, paint)
     }
 
-    private fun drawMark(c: Canvas, left: Float, top: Float, size: Float, color: Int) {
-        val mark = ResourcesCompat.getDrawable(context.resources, R.drawable.ic_notification, null) ?: return
-        mark.setBounds(left.roundToInt(), top.roundToInt(), (left + size).roundToInt(), (top + size).roundToInt())
-        mark.colorFilter = PorterDuffColorFilter(color, PorterDuff.Mode.SRC_IN)
-        mark.draw(c)
-    }
+    private fun drawMark(c: Canvas, left: Float, top: Float, size: Float, color: Int) {}
 
     private fun staticLayout(text: String, paint: TextPaint, width: Int, align: ShareAlign): StaticLayout {
         val a =

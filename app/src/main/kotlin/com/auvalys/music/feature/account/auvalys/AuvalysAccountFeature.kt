@@ -81,7 +81,7 @@ object AuvalysAccountFeature : Feature {
     override fun settingsPages(): List<SettingsPage> =
         buildList {
             // found by the settings search only in builds that can sign in
-            if (AuvalysLogin.enabled) {
+            if (false) {
                 add(
                     SettingsPage(
                         id = PAGE,
