@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_your_shows">Acara kamu</string>
+    <string name="home_episodes_later">Episode untuk nanti</string>
+    <string name="home_podcast_channels">Saluran podcast</string>
+    <string name="home_morning">Selamat pagi</string>
+    <string name="home_midday">Selamat siang</string>
+    <string name="home_afternoon">Selamat sore</string>
+    <string name="home_evening">Selamat malam</string>
+    <string name="home_quick_picks">Pilihan untuk kamu</string>
+    <string name="home_forgotten">Lama tidak diputar</string>
+    <string name="home_fresh">Temuan hari ini</string>
+    <string name="home_keep_going">Lanjutkan</string>
+    <string name="home_mixes">Mix untuk kamu</string>
+    <string name="home_more_like">Mirip dengan</string>
+    <string name="home_community">Pilihan pendengar</string>
+    <string name="home_go_tos">Andalan kamu</string>
+    <string name="home_random">Acak satu</string>
+    <string name="home_shuffle">Putar acak</string>
+    <string name="home_reason_sounds_like">Terdengar seperti %1$s</string>
+    <string name="home_reason_because">Karena kamu mendengarkan %1$s</string>
+    <string name="home_reason_similar">Mirip dengan %1$s</string>
+    <string name="home_reason_based_on">Berdasarkan %1$s</string>
+    <string name="home_reason_fans">Untuk penggemar %1$s</string>
+    <plurals name="home_plays">
+        <item quantity="one">%1$d kali diputar</item>
+        <item quantity="other">%1$d kali diputar</item>
+    </plurals>
+    <string name="home_moods">Mood dan genre</string>
+    <string name="home_recognize">Kenali musik</string>
+</resources>

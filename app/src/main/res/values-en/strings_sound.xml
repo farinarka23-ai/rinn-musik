@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sound_loudness_aggressive">Aggressive (-7 LUFS)</string>
+    <string name="sound_loudness_loud">Loud (-11 LUFS)</string>
+    <string name="sound_loudness_balanced">Balanced (-14 LUFS)</string>
+    <string name="sound_loudness_quiet">Quiet (-19 LUFS)</string>
+    <string name="sound_style_title">Sound style</string>
+    <string name="sound_style_more">Sped up, slowed + reverb, lo-fi, 8D and more</string>
+    <string name="sound_style_normal">Normal</string>
+    <string name="sound_style_normal_desc">Original sound</string>
+    <string name="sound_style_sped_up">Sped up</string>
+    <string name="sound_style_sped_up_desc">Faster and higher</string>
+    <string name="sound_style_slowed">Slowed + reverb</string>
+    <string name="sound_style_slowed_desc">Slower and lower, with echo</string>
+    <string name="sound_style_nightcore">Nightcore</string>
+    <string name="sound_style_nightcore_desc">Much faster and higher</string>
+    <string name="sound_style_lofi">Lo-fi</string>
+    <string name="sound_style_lofi_desc">Warm, soft, a little slower</string>
+    <string name="sound_style_8d">8D</string>
+    <string name="sound_style_8d_desc">Sound circles your head. Use headphones.</string>
+    <string name="sound_style_concert">Concert</string>
+    <string name="sound_style_concert_desc">Sounds like a big hall</string>
+    <string name="sound_normalization">Volume normalization</string>
+    <string name="sound_loudness_level">Volume level</string>
+    <string name="sound_skip_silence">Skip silence</string>
+    <string name="sound_action_eq">Equalizer</string>
+    <string name="sound_action_system_eq">System equalizer</string>
+    <string name="sound_ok">OK</string>
+</resources>

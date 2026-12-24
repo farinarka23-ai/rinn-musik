@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dengar Bersama rooms, round b57: a member's requests (at most 5 waiting, one per 5 s), the host's own playlists, the room's queue -->
+<resources>
+    <plurals name="live_b57_req_left">
+        <item quantity="other">Sisa %1$d permintaan</item>
+    </plurals>
+    <plurals name="live_b57_req_wait">
+        <item quantity="other">Bisa minta lagi dalam %1$d detik</item>
+    </plurals>
+    <plurals name="live_b57_req_full">
+        <item quantity="other">Kamu sudah minta %1$d lagu. Tunggu host memilih.</item>
+    </plurals>
+    <string name="live_b57_req_no_answer">Permintaan belum terkirim. Coba lagi.</string>
+
+    <string name="live_b57_from_playlist">Pilih dari playlist</string>
+    <string name="live_b57_your_playlists">Playlist kamu</string>
+    <string name="live_b57_playlists_empty">Belum ada playlist</string>
+    <string name="live_b57_playlist_nothing">Tidak ada lagu untuk diputar bersama</string>
+    <string name="live_b57_play">Putar</string>
+    <string name="live_b57_add_all">Tambah semua</string>
+    <string name="live_b57_playing">Memutar %1$s</string>
+    <plurals name="live_b57_added_all">
+        <item quantity="other">%1$d lagu masuk ke Berikutnya</item>
+    </plurals>
+    <plurals name="live_b57_queue_full">
+        <item quantity="other">Berikutnya sudah penuh. Maksimal %1$d lagu.</item>
+    </plurals>
+</resources>

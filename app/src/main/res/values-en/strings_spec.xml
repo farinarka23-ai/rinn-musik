@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spec_play_all">Play all</string>
+    <string name="spec_show_more">Show more</string>
+    <string name="spec_show_less">Show less</string>
+    <string name="spec_more_options">More options</string>
+    <string name="spec_more">More</string>
+    <string name="spec_no_results">No results</string>
+    <string name="spec_sort_desc">Descending</string>
+    <string name="spec_sort_asc">Ascending</string>
+    <string name="spec_back">Back</string>
+    <string name="spec_close">Close</string>
+    <string name="spec_search">Search</string>
+    <string name="spec_n_selected">%1$d selected</string>
+    <string name="spec_select_all">Select all</string>
+    <string name="spec_play">Play</string>
+    <string name="spec_pause">Pause</string>
+    <string name="spec_shuffle">Shuffle</string>
+</resources>

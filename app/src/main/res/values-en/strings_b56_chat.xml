@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chat bubbles and editing a message (round b56, FEATURES.md 41.6) -->
+<resources>
+    <string name="live_chat_edit">Edit</string>
+    <string name="live_chat_editing">Edit message</string>
+    <string name="live_chat_edited">edited</string>
+    <string name="live_chat_save_edit">Save</string>
+    <string name="live_chat_edit_late">Messages can only be edited for 1 hour.</string>
+    <string name="live_chat_edit_closed">The time to edit this message is over.</string>
+    <string name="live_chat_edit_not_yours">You can only edit your own messages.</string>
+    <string name="live_chat_edit_gone">This message is gone.</string>
+    <string name="live_chat_edit_invite">Invites can\'t be edited.</string>
+    <string name="live_chat_quote_gone">The original message is gone.</string>
+    <string name="live_chat_you">You</string>
+    <string name="live_chat_today">Today</string>
+    <string name="live_chat_yesterday">Yesterday</string>
+</resources>

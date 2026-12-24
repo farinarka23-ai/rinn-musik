@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Performance mode (FEATURES 25.8) -->
+    <string name="perf_title">Performance</string>
+    <string name="perf_hub_caption">Effects, motion, phone test</string>
+    <string name="perf_mode">Performance mode</string>
+    <string name="perf_group_mode">Mode</string>
+    <string name="perf_group_details">Details</string>
+
+    <string name="perf_level_auto">Automatic</string>
+    <string name="perf_level_saver">Light</string>
+    <string name="perf_level_balanced">Balanced</string>
+    <string name="perf_level_max">Maximum</string>
+    <string name="perf_level_custom">Custom</string>
+    <string name="perf_desc_auto">Matches what your phone can do.</string>
+    <string name="perf_desc_saver">Lightest, for phones with little RAM.</string>
+    <string name="perf_desc_balanced">Full effects within safe limits.</string>
+    <string name="perf_desc_max">Every effect on.</string>
+    <string name="perf_desc_custom">Set each option yourself.</string>
+
+    <string name="perf_hero_auto">Automatic</string>
+    <string name="perf_hero_mode">Performance mode</string>
+    <string name="perf_hero_testing">Phone test</string>
+    <string name="perf_hero_result">Test result</string>
+    <string name="perf_hero_auto_caption">Chosen for this phone.</string>
+    <string name="perf_hero_power_save">Battery saver is on.</string>
+    <string name="perf_on_count">%1$d of %2$d effects on</string>
+    <string name="perf_effects">effects</string>
+
+    <string name="perf_glass_blur">Glass effect (blur)</string>
+    <string name="perf_glass_lens">Glass lens</string>
+    <string name="perf_lyric_blur">Blur lyric lines</string>
+    <string name="perf_animated_covers">Animated covers</string>
+    <string name="perf_smooth_motion">Smooth motion</string>
+    <string name="perf_high_refresh">High refresh rate</string>
+    <string name="perf_images">Picture quality</string>
+    <string name="perf_images_normal">Normal</string>
+    <string name="perf_images_saver">Light</string>
+    <string name="perf_prepare">Prepare screens in the background</string>
+    <string name="perf_prepare_sub">The player and lyrics open faster</string>
+    <string name="perf_video">Shared video quality</string>
+    <string name="perf_video_1080">1080p</string>
+    <string name="perf_video_720">720p</string>
+
+    <string name="perf_glass_only">Only for the Glass style</string>
+    <string name="perf_needs_android12">Needs Android 12</string>
+    <string name="perf_needs_android13">Needs Android 13</string>
+    <string name="perf_needs_blur">Turn on the glass effect first</string>
+    <string name="perf_not_on_phone">Not supported on this phone</string>
+    <string name="perf_screen_60">This screen runs at 60 Hz</string>
+    <string name="perf_footer_locked">Pick Custom to change these.</string>
+    <string name="perf_footer_custom">Applies at once.</string>
+
+    <string name="perf_test">Phone test</string>
+    <string name="perf_test_sub">Measures smoothness in 3 seconds</string>
+    <string name="perf_test_last">Last: suits %1$s, %2$d fps</string>
+    <string name="perf_test_running">Measuring…</string>
+    <string name="perf_test_hint">Stay on this screen.</string>
+    <string name="perf_test_measuring">Timing every frame</string>
+    <string name="perf_test_fits">Best for your phone:</string>
+    <string name="perf_test_stats">%1$d%% slow frames · RAM %2$d GB · app memory %3$d MB</string>
+    <string name="perf_test_apply">Use %1$s</string>
+    <string name="perf_test_in_use">In use</string>
+    <string name="perf_test_again">Test again</string>
+    <string name="perf_test_close">Close</string>
+</resources>

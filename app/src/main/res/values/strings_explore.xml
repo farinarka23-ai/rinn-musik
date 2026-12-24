@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explore_moods">Mood dan genre</string>
+    <string name="explore_charts">Tangga lagu</string>
+    <string name="explore_new_releases">Rilis baru</string>
+    <string name="explore_empty">Belum ada isi di sini</string>
+    <string name="explore_set_language">Bahasa konten</string>
+    <string name="explore_set_country">Negara konten</string>
+    <string name="explore_set_system">Bawaan sistem</string>
+    <string name="explore_set_hide_explicit">Sembunyikan konten eksplisit</string>
+    <string name="explore_set_hide_video">Sembunyikan video musik</string>
+    <string name="explore_set_hide_search_videos">Sembunyikan video di pencarian</string>
+    <string name="explore_set_prefer_audio">Utamakan versi audio</string>
+    <string name="explore_set_hide_shorts">Sembunyikan YouTube Shorts</string>
+    <string name="explore_set_artist_page">Halaman artis</string>
+    <string name="explore_set_artist_description">Tampilkan deskripsi artis</string>
+    <string name="explore_set_stats_playlists">Playlist lagu teratas</string>
+    <string name="explore_set_home_random">Acak urutan Beranda</string>
+    <string name="explore_set_quick_picks">Pilihan untuk kamu</string>
+    <string name="explore_set_quick_mode">Riwayat dengar</string>
+    <string name="explore_set_last_song_mode">Lagu terakhir diputar</string>
+    <string name="explore_set_save">Simpan</string>
+    <string name="explore_set_stats_playlists_desc">Minggu ini dan bulan ini, di Pustaka dan Statistik</string>
+    <string name="explore_trending">Sedang tren</string>
+    <string name="explore_top_videos">Video musik teratas</string>
+</resources>

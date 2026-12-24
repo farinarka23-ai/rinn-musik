@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="id">
+    <string name="ambient_open">Mode ambient</string>
+    <string name="ambient_close">Tutup</string>
+    <string name="ambient_previous">Sebelumnya</string>
+    <string name="ambient_play">Putar</string>
+    <string name="ambient_pause">Jeda</string>
+    <string name="ambient_next">Berikutnya</string>
+</resources>

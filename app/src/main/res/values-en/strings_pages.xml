@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Album, artist and online playlist pages (ui/screens/pages). -->
+<resources>
+    <string name="pages_back">Back</string>
+    <string name="pages_play">Play</string>
+    <string name="pages_pause">Pause</string>
+    <string name="pages_shuffle">Shuffle</string>
+    <string name="pages_radio">Radio</string>
+    <string name="pages_more">More</string>
+    <string name="pages_search">Search</string>
+    <string name="pages_search_hint">Search this list</string>
+    <string name="pages_clear">Clear</string>
+    <string name="pages_close">Close</string>
+    <string name="pages_select_all">Select all</string>
+    <plurals name="pages_selected">
+        <item quantity="one">%1$d selected</item>
+        <item quantity="other">%1$d selected</item>
+    </plurals>
+    <string name="pages_play_next">Play next</string>
+    <string name="pages_add_to_queue">Add to queue</string>
+    <plurals name="pages_msg_play_next">
+        <item quantity="one">%1$d song playing next</item>
+        <item quantity="other">%1$d songs playing next</item>
+    </plurals>
+    <plurals name="pages_msg_queue">
+        <item quantity="one">%1$d song added to queue</item>
+        <item quantity="other">%1$d songs added to queue</item>
+    </plurals>
+    <string name="pages_player_not_ready">Player not ready. Try again.</string>
+    <string name="pages_nothing_to_play">Nothing to play</string>
+    <plurals name="pages_songs">
+        <item quantity="one">%1$d song</item>
+        <item quantity="other">%1$d songs</item>
+    </plurals>
+    <plurals name="pages_albums">
+        <item quantity="one">%1$d album</item>
+        <item quantity="other">%1$d albums</item>
+    </plurals>
+    <string name="pages_minutes">%1$d min</string>
+    <string name="pages_hours_minutes">%1$d hr %2$d min</string>
+    <string name="pages_save_library">Add to Library</string>
+    <string name="pages_remove_library">Remove from Library</string>
+    <string name="pages_saved">Added to Library</string>
+    <string name="pages_removed">Removed from Library</string>
+    <string name="pages_liked">Liked</string>
+    <string name="pages_downloaded">Downloaded</string>
+    <string name="pages_in_library">In your library</string>
+    <string name="pages_empty_list">This playlist is empty</string>
+    <string name="pages_no_match">No results</string>
+    <string name="pages_more_failed">Some songs couldn\'t be loaded</string>
+    <string name="pages_other_versions">Other versions</string>
+    <string name="pages_unknown_artist">Unknown artist</string>
+    <string name="pages_album_empty">This album is empty</string>
+    <string name="pages_subscribe">Follow</string>
+    <string name="pages_subscribed">Following</string>
+    <string name="pages_about">About</string>
+    <string name="pages_subscribers">%1$s subscribers</string>
+    <string name="pages_copy_link">Copy link</string>
+    <string name="pages_link_copied">Link copied</string>
+    <string name="pages_view_library">Show Library</string>
+    <string name="pages_view_online">Show online</string>
+    <string name="pages_play_all">Play all</string>
+    <string name="pages_library_songs">Songs</string>
+    <string name="pages_library_albums">Albums</string>
+    <string name="pages_artist_no_library">No songs of this artist in your library yet</string>
+    <string name="pages_sort_added">Date added</string>
+    <string name="pages_sort_name">Name</string>
+    <string name="pages_sort_play_time">Play time</string>
+    <string name="pages_sort_order">Change order</string>
+    <string name="pages_nothing_here">Nothing here</string>
+</resources>

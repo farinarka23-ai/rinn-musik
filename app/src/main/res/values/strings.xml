@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rinn Musik</string>
+
+    <string name="tab_home">Beranda</string>
+    <string name="tab_search">Cari</string>
+    <string name="tab_library">Pustaka</string>
+
+    <string name="search_hint">Lagu, artis, album</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_songs">Lagu</string>
+    <string name="filter_videos">Video</string>
+    <string name="filter_albums">Album</string>
+    <string name="filter_artists">Artis</string>
+    <string name="filter_playlists">Playlist</string>
+    <string name="top_result">Hasil teratas</string>
+    <string name="no_results">Tidak ada hasil</string>
+
+    <string name="play">Putar</string>
+    <string name="shuffle">Acak</string>
+    <string name="radio">Radio</string>
+    <string name="play_next">Putar berikutnya</string>
+    <string name="add_to_queue">Tambah ke antrean</string>
+    <string name="go_to_album">Buka album</string>
+    <string name="go_to_artist">Buka artis</string>
+    <string name="queue">Antrean</string>
+    <string name="now_playing">Sedang diputar</string>
+    <string name="see_all">Lihat semua</string>
+
+    <string name="load_failed">Gagal memuat</string>
+    <string name="retry">Coba lagi</string>
+    <string name="coming_soon">Segera hadir</string>
+    <string name="cannot_play">Lagu ini tidak bisa diputar</string>
+    <string name="close">Tutup</string>
+
+    <string name="settings">Pengaturan</string>
+</resources>

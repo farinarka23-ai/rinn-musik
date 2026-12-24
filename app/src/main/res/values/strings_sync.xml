@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sync_title">Sinkron dengan Rinn Musik PC</string>
+    <string name="sync_step_1">Di Rinn Musik PC, buka Pengaturan &gt; Cadangan &gt; Sinkron dengan HP.</string>
+    <string name="sync_step_2">Sambungkan ponsel dan PC ke Wi-Fi yang sama, lalu ketuk Pindai QR.</string>
+    <string name="sync_step_3">Data digabung tanpa ada yang dihapus. Login YouTube Music tidak dikirim.</string>
+    <string name="sync_scan">Pindai QR</string>
+    <string name="sync_paste">Tempel kode</string>
+    <string name="sync_scan_prompt">Arahkan kamera ke kode QR di layar PC</string>
+    <string name="sync_camera_denied">Izin kamera ditolak. Izinkan di pengaturan ponsel atau pakai Tempel kode.</string>
+    <string name="sync_camera_failed">Kamera tidak bisa dibuka. Pakai Tempel kode.</string>
+    <string name="sync_not_a_code">Ini bukan kode sinkron Rinn Musik PC.</string>
+    <string name="sync_wrong_version">Versi tidak cocok. Perbarui Rinn Musik di ponsel dan PC.</string>
+
+    <string name="sync_paste_title">Tempel kode sinkron</string>
+    <string name="sync_paste_hint">Kode (auvalys://sync…)</string>
+    <string name="sync_paste_from_clipboard">Tempel dari papan klip</string>
+    <string name="sync_clipboard_empty">Papan klip kosong</string>
+    <string name="sync_cancel">Batal</string>
+    <string name="sync_start">Mulai</string>
+
+    <string name="sync_confirm_title">Sinkron dengan %1$s?</string>
+    <string name="sync_confirm_text">Pustaka di ponsel ini akan dikirim ke PC. Pilih Gabungkan di PC untuk lanjut.</string>
+
+    <string name="sync_step_connecting">Menyambung ke %1$s…</string>
+    <string name="sync_step_contacting">Menghubungi PC…</string>
+    <string name="sync_step_reading">Membaca data ponsel…</string>
+    <string name="sync_step_sending">Mengirim data ke PC…</string>
+    <string name="sync_step_waiting">Menunggu konfirmasi. Pilih Gabungkan di PC.</string>
+    <string name="sync_step_backup">Membuat cadangan pengaman…</string>
+    <string name="sync_step_merging">Menggabungkan data dari PC…</string>
+    <string name="sync_step_finishing">Menyelesaikan…</string>
+
+    <string name="sync_done_title">Sinkron selesai</string>
+    <string name="sync_done_with">Digabung dengan %1$s</string>
+    <string name="sync_no_new_data">Tidak ada data baru. Ponsel dan PC sudah sama.</string>
+    <plurals name="sync_line_playlists_new">
+        <item quantity="other">%d playlist baru</item>
+    </plurals>
+    <plurals name="sync_line_playlists_extended">
+        <item quantity="other">%1$d playlist mendapat %2$d lagu</item>
+    </plurals>
+    <plurals name="sync_line_liked">
+        <item quantity="other">%d lagu disukai baru</item>
+    </plurals>
+    <plurals name="sync_line_saved">
+        <item quantity="other">%d album, artis, atau playlist tersimpan baru</item>
+    </plurals>
+    <plurals name="sync_line_saved_skipped">
+        <item quantity="other">%d item tersimpan dilewati</item>
+    </plurals>
+    <plurals name="sync_line_plays">
+        <item quantity="other">%d riwayat putar baru</item>
+    </plurals>
+    <plurals name="sync_line_searches">
+        <item quantity="other">%d pencarian baru</item>
+    </plurals>
+    <plurals name="sync_line_songs">
+        <item quantity="other">%d lagu ditambahkan (tidak tampil di Pustaka)</item>
+    </plurals>
+    <plurals name="sync_line_missing">
+        <item quantity="other">%d entri dilewati karena tidak lengkap</item>
+    </plurals>
+    <string name="sync_backup_where">Cadangan pengaman %1$s dibuat di dalam aplikasi. Simpan salinannya agar bisa dipulihkan nanti.</string>
+    <string name="sync_backup_save_copy">Simpan salinan cadangan</string>
+    <string name="sync_backup_saved">Salinan cadangan tersimpan</string>
+    <string name="sync_backup_save_failed">Salinan cadangan gagal disimpan</string>
+    <string name="sync_done_button">Selesai</string>
+
+    <string name="sync_again">Sinkron lagi</string>
+    <string name="sync_failed_title">Sinkron gagal</string>
+    <string name="sync_fail_connect">Tidak bisa terhubung ke PC. Pastikan:</string>
+    <string name="sync_check_wifi">Ponsel dan PC memakai Wi-Fi yang sama, bukan Wi-Fi tamu atau data seluler</string>
+    <string name="sync_check_window">Jendela sinkron di PC masih terbuka</string>
+    <string name="sync_check_firewall">Windows Firewall mengizinkan Rinn Musik PC</string>
+    <string name="sync_check_vpn">VPN di ponsel dimatikan</string>
+    <string name="sync_fail_closed">PC menutup sambungan. Kode QR mungkin sudah lewat 3 menit, atau jendela sinkron ditutup.</string>
+    <string name="sync_fail_timeout">Waktu habis. PC tidak menjawab.</string>
+    <string name="sync_fail_pc">PC melaporkan masalah: %1$s</string>
+    <string name="sync_fail_pc_unknown">PC melaporkan masalah.</string>
+    <string name="sync_fail_unexpected">PC mengirim jawaban yang tidak dikenal.</string>
+    <string name="sync_fail_phone">Terjadi masalah di ponsel. Tidak ada yang berubah.</string>
+    <string name="sync_fail_backup">Cadangan pengaman gagal dibuat. Tidak ada yang berubah.</string>
+    <string name="sync_fail_lost">Sambungan terputus.</string>
+    <string name="sync_declined_title">Tidak digabung</string>
+    <string name="sync_declined_text">Penggabungan dibatalkan di PC. Tidak ada yang berubah di ponsel.</string>
+
+    <string name="sync_default_playlist">Playlist dari PC</string>
+</resources>

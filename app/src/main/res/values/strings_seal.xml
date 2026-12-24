@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A copy of the app that is not recognised (docs/spec/SEAL.md) -->
+<resources>
+    <!-- the one alert; its button is look_ok -->
+    <string name="seal_title">Salinan aplikasi tidak dikenal</string>
+    <string name="seal_text">Pasang Rinn Musik dari auvalys.id supaya akun dan pembaruan bisa dipakai.</string>
+
+    <!-- the short line a screen shows when its call is refused for the same reason -->
+    <string name="seal_short">Pasang Rinn Musik dari auvalys.id.</string>
+</resources>

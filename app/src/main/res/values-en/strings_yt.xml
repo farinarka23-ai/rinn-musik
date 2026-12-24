@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="yt_back">Back</string>
+    <string name="yt_error_offline">No internet connection</string>
+    <string name="yt_error_signin">Sign in to YouTube Music again</string>
+    <string name="yt_error_not_found">Not found</string>
+    <string name="yt_error_busy">YouTube is busy. Try again in a moment.</string>
+    <string name="yt_error_server">YouTube is having problems. Try again later.</string>
+    <string name="yt_error_unplayable">Can\'t be played</string>
+    <string name="yt_error_generic">Couldn\'t load. Try again.</string>
+</resources>

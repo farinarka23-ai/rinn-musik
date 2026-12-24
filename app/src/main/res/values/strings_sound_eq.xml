@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sound_eq_title">Ekualiser</string>
+    <string name="sound_eq_use">Pakai ekualiser</string>
+    <string name="sound_eq_status_off">Mati</string>
+    <string name="sound_eq_status_preset">Preset: %1$s</string>
+    <string name="sound_eq_status_custom">Kustom</string>
+    <string name="sound_eq_status_profile">Profil: %1$s</string>
+
+    <string name="sound_eq_presets">Preset</string>
+    <string name="sound_eq_preset_flat">Datar</string>
+    <string name="sound_eq_preset_bass">Bass kuat</string>
+    <string name="sound_eq_preset_treble">Treble kuat</string>
+    <string name="sound_eq_preset_vocals">Vokal jelas</string>
+    <string name="sound_eq_preset_pop">Pop</string>
+    <string name="sound_eq_preset_rock">Rock</string>
+    <string name="sound_eq_preset_jazz">Jazz</string>
+    <string name="sound_eq_preset_classical">Klasik</string>
+    <string name="sound_eq_preset_dance">Dance</string>
+    <string name="sound_eq_preset_hiphop">Hip-hop</string>
+    <string name="sound_eq_preset_acoustic">Akustik</string>
+    <string name="sound_eq_preset_low_volume">Volume kecil</string>
+    <string name="sound_eq_delete_preset">Hapus preset ini</string>
+    <string name="sound_eq_delete_preset_confirm">Hapus preset \"%1$s\"?</string>
+
+    <string name="sound_eq_tone">Nada</string>
+    <string name="sound_eq_tone_bass">Bass</string>
+    <string name="sound_eq_tone_vocals">Vokal</string>
+    <string name="sound_eq_tone_treble">Treble</string>
+    <string name="sound_eq_db">%1$s dB</string>
+    <string name="sound_eq_preamp_note">Volume turun %1$s dB agar suara tidak pecah</string>
+
+    <string name="sound_eq_fine">Atur per frekuensi</string>
+    <string name="sound_eq_show">Tampilkan</string>
+    <string name="sound_eq_hide">Sembunyikan</string>
+    <string name="sound_eq_band_hz">%1$s Hz</string>
+
+    <string name="sound_eq_reset">Atur ulang</string>
+    <string name="sound_eq_save_preset">Simpan sebagai preset</string>
+    <string name="sound_eq_preset_name">Nama preset</string>
+    <string name="sound_eq_preset_saved">Preset disimpan</string>
+
+    <string name="sound_eq_profiles">Profil headphone dan file</string>
+    <string name="sound_eq_profiles_empty">Belum ada profil. Ketuk + untuk menambahkan.</string>
+    <plurals name="sound_eq_bands">
+        <item quantity="other">%1$d pita frekuensi</item>
+    </plurals>
+    <string name="sound_eq_delete_profile_confirm">Hapus profil \"%1$s\"?</string>
+
+    <string name="sound_eq_add">Tambah</string>
+    <string name="sound_eq_autoeq">Pilih dari AutoEQ</string>
+    <string name="sound_eq_import">Impor dari file</string>
+    <string name="sound_eq_imported">Profil \"%1$s\" ditambahkan</string>
+    <string name="sound_eq_import_failed">Gagal mengimpor: %1$s</string>
+    <string name="sound_eq_err_no_filters">tidak ada filter yang aktif</string>
+    <string name="sound_eq_err_too_many">lebih dari 20 filter</string>
+    <string name="sound_eq_err_preamp">preamp harus antara -50 dan +50 dB</string>
+    <string name="sound_eq_err_frequency">frekuensi filter %1$d tidak valid</string>
+    <string name="sound_eq_err_gain">gain filter %1$d harus antara -30 dan +30 dB</string>
+    <string name="sound_eq_err_q">nilai Q filter %1$d tidak valid</string>
+    <string name="sound_eq_err_line">filter %1$d tidak bisa dibaca</string>
+    <string name="sound_eq_err_type">jenis filter tidak dikenal: %1$s</string>
+    <string name="sound_eq_err_read">file tidak bisa dibaca</string>
+
+    <string name="sound_eq_delete">Hapus</string>
+    <string name="sound_eq_cancel">Batal</string>
+    <string name="sound_eq_ok">Oke</string>
+
+    <string name="sound_eq_autoeq_step1">Pilih model</string>
+    <string name="sound_eq_autoeq_step2">Pilih profil</string>
+    <string name="sound_eq_autoeq_download">Unduh database AutoEQ (17 MB)</string>
+    <string name="sound_eq_autoeq_download_size">Sekitar %1$d MB</string>
+    <string name="sound_eq_autoeq_downloading">Mengunduh… %1$s MB</string>
+    <string name="sound_eq_autoeq_loading">Memuat database…</string>
+    <string name="sound_eq_autoeq_db_info">%1$d model, %2$s MB</string>
+    <string name="sound_eq_autoeq_search_hint">Cari model, misalnya Sennheiser HD 600</string>
+    <string name="sound_eq_autoeq_variants">beberapa varian</string>
+    <plurals name="sound_eq_autoeq_measurements">
+        <item quantity="other">%1$d pengukuran</item>
+    </plurals>
+    <string name="sound_eq_autoeq_no_results">Model tidak ditemukan</string>
+    <string name="sound_eq_autoeq_measured_by">Diukur oleh %1$s</string>
+    <string name="sound_eq_autoeq_rig">Alat ukur: %1$s</string>
+    <string name="sound_eq_autoeq_tag_anc">ANC</string>
+    <string name="sound_eq_autoeq_tag_velour">Bantalan velour</string>
+    <string name="sound_eq_autoeq_save">Simpan profil</string>
+    <string name="sound_eq_autoeq_saving">Menyimpan…</string>
+    <plurals name="sound_eq_autoeq_saved">
+        <item quantity="other">%1$d profil disimpan</item>
+    </plurals>
+    <string name="sound_eq_autoeq_err_db">Gagal memuat database. Coba lagi.</string>
+    <string name="sound_eq_autoeq_err_none">Tidak ada profil untuk %1$s</string>
+    <string name="sound_eq_autoeq_err_all">Gagal memuat profil. Coba lagi.</string>
+</resources>

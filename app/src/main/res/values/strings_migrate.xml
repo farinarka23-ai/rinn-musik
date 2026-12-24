@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pindahkan dari Auralys (FEATURES 30.7) -->
+    <string name="migrate_row">Pindahkan dari Auralys</string>
+    <string name="migrate_reading">Membaca cadangan Auralys…</string>
+    <string name="migrate_found">Ditemukan</string>
+    <plurals name="migrate_n_playlists">
+        <item quantity="other">%1$d playlist</item>
+    </plurals>
+    <plurals name="migrate_n_liked">
+        <item quantity="other">%1$d lagu disukai</item>
+    </plurals>
+    <plurals name="migrate_n_library">
+        <item quantity="other">%1$d lagu di Pustaka</item>
+    </plurals>
+    <plurals name="migrate_n_history">
+        <item quantity="other">%1$d riwayat putar</item>
+    </plurals>
+    <plurals name="migrate_n_saved">
+        <item quantity="other">%1$d album dan artis tersimpan</item>
+    </plurals>
+    <plurals name="migrate_n_saved_podcasts">
+        <item quantity="other">%1$d album, artis dan podcast tersimpan</item>
+    </plurals>
+    <plurals name="migrate_n_lyrics">
+        <item quantity="other">%1$d lirik</item>
+    </plurals>
+    <plurals name="migrate_n_searches">
+        <item quantity="other">%1$d pencarian</item>
+    </plurals>
+    <plurals name="migrate_n_recognized">
+        <item quantity="other">%1$d lagu yang dikenali</item>
+    </plurals>
+    <plurals name="migrate_r_albums">
+        <item quantity="other">%1$d album</item>
+    </plurals>
+    <plurals name="migrate_r_artists">
+        <item quantity="other">%1$d artis</item>
+    </plurals>
+    <plurals name="migrate_r_podcasts">
+        <item quantity="other">%1$d podcast</item>
+    </plurals>
+    <string name="migrate_moved_before">Cadangan ini sudah pernah dipindahkan.</string>
+    <string name="migrate_start">Pindahkan</string>
+    <string name="migrate_running">Memindahkan…</string>
+    <string name="migrate_step_preparing">Menyiapkan</string>
+    <string name="migrate_step_songs">Lagu</string>
+    <string name="migrate_step_playlists">Playlist</string>
+    <string name="migrate_step_saved">Album dan artis</string>
+    <string name="migrate_step_history">Riwayat putar</string>
+    <string name="migrate_step_lyrics">Lirik</string>
+    <string name="migrate_step_searches">Riwayat pencarian</string>
+    <string name="migrate_step_recognized">Lagu yang dikenali</string>
+    <string name="migrate_done_title">Selesai</string>
+    <string name="migrate_done_text">%1$s dipindahkan.</string>
+    <string name="migrate_list_and">%1$s dan %2$s</string>
+    <string name="migrate_nothing_new">Semuanya sudah ada di Auvalys.</string>
+    <plurals name="migrate_redownload">
+        <item quantity="other">Unduh ulang %1$d lagu</item>
+    </plurals>
+    <string name="migrate_files_note">File unduhan tidak bisa ikut pindah.</string>
+    <plurals name="migrate_queued">
+        <item quantity="other">%1$d lagu masuk antrean unduhan</item>
+    </plurals>
+    <string name="migrate_not_old">File ini bukan cadangan Auralys</string>
+    <string name="migrate_unreadable">Cadangan Auralys tidak bisa dibaca</string>
+    <string name="migrate_nothing">Tidak ada yang bisa dipindahkan dari cadangan ini</string>
+    <string name="migrate_stopped">Pemindahan dihentikan. Data yang sudah pindah tetap ada.</string>
+    <string name="migrate_failed">Pemindahan gagal. Coba lagi untuk melanjutkan.</string>
+    <string name="migrate_untitled">Playlist tanpa nama</string>
+</resources>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="id">
+    <string name="spotify_title">Spotify</string>
+    <string name="spotify_connect_title">Hubungkan Spotify</string>
+    <string name="spotify_connect_subtitle">Bawa playlist Spotify ke Rinn Musik</string>
+    <string name="spotify_benefit_library">Playlist dan lagu yang disukai di Pustaka</string>
+    <string name="spotify_benefit_youtube">Diputar lewat YouTube Music</string>
+    <string name="spotify_benefit_canvas">Sampul animasi dari Spotify</string>
+    <string name="spotify_connect">Hubungkan</string>
+    <string name="spotify_privacy">Login Spotify hanya tersimpan di ponsel ini.</string>
+    <string name="spotify_connected">Terhubung</string>
+    <string name="spotify_connected_as">Terhubung sebagai %1$s</string>
+    <string name="spotify_disconnect">Putuskan</string>
+    <string name="spotify_disconnect_title">Putuskan Spotify?</string>
+    <string name="spotify_disconnect_text">Playlist Spotify tidak lagi tampil di Pustaka. Playlist yang sudah disimpan tetap ada.</string>
+    <string name="spotify_cancel">Batal</string>
+    <string name="spotify_open_library">Buka playlist Spotify</string>
+
+    <string name="spotify_signin_title">Masuk ke Spotify</string>
+    <string name="spotify_signin_opening">Membuka halaman masuk</string>
+    <string name="spotify_signin_privacy">Ini halaman resmi Spotify. Rinn Musik tidak melihat kata sandi kamu.</string>
+    <string name="spotify_signin_offline">Tidak ada koneksi</string>
+    <string name="spotify_signin_connecting">Menghubungkan</string>
+    <string name="spotify_signin_store_failed">Gagal menyimpan login. Coba lagi.</string>
+
+    <string name="spotify_liked_songs">Lagu yang Disukai</string>
+    <string name="spotify_liked_suffix">%1$s (Spotify)</string>
+    <string name="spotify_library_empty">Tidak ada playlist</string>
+
+    <string name="spotify_error_expired">Sesi Spotify berakhir</string>
+    <string name="spotify_error_expired_action">Hubungkan lagi</string>
+    <string name="spotify_error_signin">Tidak bisa masuk ke Spotify</string>
+    <string name="spotify_error_busy">Spotify sedang sibuk</string>
+    <string name="spotify_error_changed">Spotify mengubah layanannya</string>
+    <string name="spotify_error_offline">Tidak ada koneksi</string>
+    <string name="spotify_error_failed">Gagal memuat</string>
+    <string name="spotify_retry">Coba lagi</string>
+
+    <plurals name="spotify_song_count">
+        <item quantity="other">%d lagu</item>
+    </plurals>
+    <string name="spotify_matching">Mencocokkan %1$d dari %2$d</string>
+    <string name="spotify_not_found_count">%1$d tidak ditemukan</string>
+    <string name="spotify_match_again">Cocokkan lagi</string>
+    <string name="spotify_only_first">Menampilkan %1$d lagu pertama</string>
+    <string name="spotify_play">Putar</string>
+    <string name="spotify_shuffle">Acak</string>
+    <string name="spotify_save">Simpan ke Pustaka</string>
+    <string name="spotify_saving">Menyimpan</string>
+    <string name="spotify_open_in_library">Buka di Pustaka</string>
+    <string name="spotify_saved">Disimpan ke Pustaka</string>
+    <string name="spotify_save_failed">Gagal menyimpan. Coba lagi.</string>
+    <string name="spotify_playlist_empty">Playlist ini kosong</string>
+    <string name="spotify_row_not_found">Tidak ada di YouTube Music</string>
+    <string name="spotify_back">Tutup</string>
+    <string name="spotify_tile_pitch">Bawa playlist kamu</string>
+    <string name="spotify_signin_offline_text">Periksa koneksi internet, lalu coba lagi.</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Music alarm (Sound and playback > Alarm) -->
+    <string name="playback_alarm_group">Alarm</string>
+    <string name="playback_alarm_add">Add alarm</string>
+    <string name="playback_alarm_empty">No alarms yet. Wake up to your playlist.</string>
+    <string name="playback_alarm_row_desc">%1$s, %2$s</string>
+    <string name="playback_alarm_random">shuffled</string>
+    <string name="playback_alarm_in_order">in order</string>
+    <string name="playback_alarm_next">Next: %1$s</string>
+    <string name="playback_alarm_day_time">%1$s %2$s</string>
+    <string name="playback_alarm_not_scheduled">Not scheduled</string>
+    <string name="playback_alarm_new">New alarm</string>
+    <string name="playback_alarm_edit">Edit alarm</string>
+    <string name="playback_alarm_enable">Alarm on</string>
+    <string name="playback_alarm_time">Time</string>
+    <string name="playback_alarm_same_time">There\'s already an alarm at this time. Pick another time.</string>
+    <string name="playback_alarm_playlist">Playlist</string>
+    <string name="playback_alarm_choose_playlist">Choose a playlist</string>
+    <string name="playback_alarm_no_playlists">No playlists yet. Create one in Library.</string>
+    <plurals name="playback_alarm_songs">
+        <item quantity="one">%d song</item>
+        <item quantity="other">%d songs</item>
+    </plurals>
+    <string name="playback_alarm_random_song">Start with a random song</string>
+    <string name="playback_alarm_save">Save</string>
+    <string name="playback_alarm_cancel">Cancel</string>
+    <string name="playback_alarm_ok">OK</string>
+    <string name="playback_alarm_exact">Allow exact alarms</string>
+    <string name="playback_alarm_battery">Battery optimization</string>
+    <string name="playback_alarm_battery_desc">Turn it off so alarms ring on time</string>
+    <string name="playback_alarm_cannot_open">Can\'t open this setting</string>
+    <string name="playback_alarm_switched_off">Alarm %1$s turned off. Its playlist is empty or was deleted.</string>
+
+    <!-- Automatic sleep timer schedule -->
+    <string name="playback_sleep_schedule_daily">Daily</string>
+    <string name="playback_sleep_schedule_week">Weekdays and weekends</string>
+    <string name="playback_sleep_schedule_custom">Custom days</string>
+    <string name="playback_sleep_schedule_weekdays">Weekdays</string>
+    <string name="playback_sleep_schedule_weekends">Weekends</string>
+    <string name="playback_sleep_schedule_start">Start</string>
+    <string name="playback_sleep_schedule_end">End</string>
+    <string name="playback_sleep_schedule_no_days">Pick at least one day</string>
+    <string name="playback_sleep_schedule_cancel">Cancel</string>
+    <string name="playback_sleep_schedule_summary">%1$s, %2$s</string>
+    <string name="playback_sleep_schedule_summary_week">Weekdays %1$s, weekends %2$s</string>
+    <string name="playback_alarm_off_title">%1$s (Off)</string>
+    <string name="playback_alarm_delete_a11y">Delete alarm</string>
+    <string name="playback_alarm_time_button">Time: %1$s</string>
+</resources>

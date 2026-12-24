@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="poster_title">Poster</string>
+    <string name="poster_make">Buat poster</string>
+    <string name="poster_loading">Memuat poster</string>
+    <string name="poster_empty">Tidak ada lagu untuk poster ini</string>
+
+    <!-- picker -->
+    <string name="poster_pick_title">Pilih lagu</string>
+    <string name="poster_pick_count">%1$d dari 5</string>
+    <string name="poster_pick_first_five">Pilih 5 pertama</string>
+    <string name="poster_next">Lanjut</string>
+
+    <!-- top bar -->
+    <string name="poster_editor_title">Poster lagu</string>
+    <string name="poster_undo">Urungkan</string>
+    <string name="poster_share">Bagikan</string>
+    <string name="poster_save">Simpan</string>
+    <string name="poster_saving">Menyimpan</string>
+    <string name="poster_shuffle_design">Acak desain</string>
+    <string name="poster_leave_title">Keluar dari poster?</string>
+    <string name="poster_leave_text">Perubahan belum disimpan.</string>
+    <string name="poster_leave">Keluar</string>
+    <string name="poster_stay">Tetap di sini</string>
+
+    <!-- tabs -->
+    <string name="poster_tab_photo">Foto</string>
+    <string name="poster_tab_card">Kartu</string>
+    <string name="poster_tab_style">Gaya kartu</string>
+    <string name="poster_tab_background">Gaya latar</string>
+    <string name="poster_tab_effects">Efek</string>
+    <string name="poster_tab_text">Teks</string>
+    <string name="poster_tab_stickers">Stiker</string>
+    <string name="poster_tab_songs">Lagu</string>
+    <string name="poster_tab_export">Ekspor</string>
+
+    <!-- photo -->
+    <string name="poster_photo_choose">Pilih foto</string>
+    <string name="poster_photo_replace">Ganti foto</string>
+    <string name="poster_photo_remove">Hapus foto</string>
+    <string name="poster_photo_size">Ukuran</string>
+    <string name="poster_photo_shift_x">Geser kiri-kanan</string>
+    <string name="poster_photo_shift_y">Geser atas-bawah</string>
+    <string name="poster_photo_fill">Isi layar</string>
+    <string name="poster_photo_fit">Tampilkan utuh</string>
+    <string name="poster_photo_rotate">Putar</string>
+    <string name="poster_photo_mirror">Cermin</string>
+    <string name="poster_photo_cutout">Potong latar</string>
+    <string name="poster_photo_cutout_remove">Kembalikan latar</string>
+    <string name="poster_cut_quality">Kualitas potong</string>
+    <string name="poster_cut_fast">Cepat</string>
+    <string name="poster_cut_fine">Bagus</string>
+    <string name="poster_photo_group_background">Latar</string>
+    <string name="poster_photo_dim">Redup</string>
+    <string name="poster_photo_blur">Buram</string>
+    <string name="poster_card_light">Cahaya kartu</string>
+    <string name="poster_light_color">Warna cahaya</string>
+    <string name="poster_light_auto">Otomatis</string>
+    <string name="poster_light_warm_white">Putih hangat</string>
+    <string name="poster_light_gold">Emas</string>
+    <string name="poster_light_orange">Oranye</string>
+    <string name="poster_light_pink">Merah muda</string>
+    <string name="poster_light_cool_white">Putih sejuk</string>
+    <string name="poster_cutout_running">Memotong latar… %1$d%%</string>
+    <string name="poster_cancel">Batal</string>
+    <!-- enhance (FEATURES.md 22.13) -->
+    <string name="poster_enhance">Tingkatkan kualitas</string>
+    <string name="poster_enhance_off">Mati</string>
+    <string name="poster_enhance_sharp">Tajam</string>
+    <string name="poster_enhance_hd">HD</string>
+    <string name="poster_enhance_running">Meningkatkan kualitas… %1$d%%</string>
+
+    <!-- card -->
+    <string name="poster_card_hint">Ketuk kartu untuk mengubahnya</string>
+    <string name="poster_card_size">Ukuran</string>
+    <string name="poster_card_turn">Putar</string>
+    <string name="poster_card_tilt_side">Miring ke samping</string>
+    <string name="poster_card_tilt_forward">Miring ke depan</string>
+    <string name="poster_card_lift">Angkat</string>
+    <string name="poster_card_reset">Atur ulang kartu</string>
+    <string name="poster_arrangement">Susunan</string>
+    <string name="poster_rearrange">Susun ulang</string>
+    <string name="poster_arr_orbit">Orbit</string>
+    <string name="poster_arr_stack">Kipas</string>
+    <string name="poster_arr_row">Baris</string>
+    <string name="poster_arr_column">Kolom</string>
+    <string name="poster_arr_collage">Kolase</string>
+    <string name="poster_arr_one_large">Satu besar</string>
+
+    <!-- card style -->
+    <string name="poster_glass">Kaca</string>
+    <string name="poster_glass_smoked">Kaca asap</string>
+    <string name="poster_glass_clear">Kaca bening</string>
+    <string name="poster_glass_milk">Kaca susu</string>
+    <string name="poster_glass_dark">Gelap</string>
+    <string name="poster_style_perspective">Perspektif</string>
+    <string name="poster_style_thickness">Ketebalan</string>
+    <string name="poster_style_frost">Kaca buram</string>
+    <string name="poster_style_opacity">Kekeruhan</string>
+    <string name="poster_style_corners">Sudut</string>
+    <string name="poster_style_reflection">Pantulan</string>
+    <string name="poster_style_dof">Kedalaman fokus</string>
+    <string name="poster_shadow">Bayangan</string>
+    <string name="poster_shadow_strength">Kekuatan</string>
+    <string name="poster_shadow_blur">Buram</string>
+    <string name="poster_shadow_distance">Jarak</string>
+    <string name="poster_shadow_direction">Arah</string>
+    <string name="poster_tone_neutral">Netral</string>
+    <string name="poster_tone_warm">Hangat</string>
+    <string name="poster_tone_cover">Warna sampul</string>
+    <string name="poster_style_reset">Atur ulang gaya kartu</string>
+
+    <!-- background -->
+    <string name="poster_bg_original">Asli</string>
+    <string name="poster_bg_blurred">Sampul buram</string>
+    <string name="poster_bg_gradient">Gradasi</string>
+    <string name="poster_bg_plain">Polos</string>
+    <string name="poster_bg_person_hint">Orang yang dipotong tetap di depan.</string>
+    <string name="poster_vignette">Vinyet</string>
+
+    <!-- effects -->
+    <string name="poster_look">Tampilan</string>
+    <string name="poster_look_clean">Bersih</string>
+    <string name="poster_look_cinema">Sinema</string>
+    <string name="poster_look_old_film">Film lama</string>
+    <string name="poster_grade">Warna</string>
+    <string name="poster_grade_original">Asli</string>
+    <string name="poster_grade_warm">Hangat</string>
+    <string name="poster_grade_cool">Sejuk</string>
+    <string name="poster_grade_neon">Neon</string>
+    <string name="poster_grade_film">Film</string>
+    <string name="poster_fx_key_light">Cahaya utama</string>
+    <string name="poster_fx_glow">Pendar</string>
+    <string name="poster_fx_sparkle">Kilau</string>
+    <string name="poster_fx_streak">Garis lensa</string>
+    <string name="poster_fx_grain">Butiran film</string>
+    <string name="poster_fx_rim">Tepi kartu</string>
+
+    <!-- text -->
+    <string name="poster_text_add">Tambah teks</string>
+    <string name="poster_text_edit">Ubah teks</string>
+    <string name="poster_text_placeholder">Tulis sesuatu</string>
+    <string name="poster_text_hint">Ketuk teks untuk mengubahnya</string>
+    <string name="poster_text_style_clean">Bersih</string>
+    <string name="poster_text_style_bold">Tebal</string>
+    <string name="poster_text_style_serif">Serif</string>
+    <string name="poster_text_style_highlight">Sorot</string>
+    <string name="poster_text_style_outline">Garis tepi</string>
+    <string name="poster_text_color">Warna</string>
+    <string name="poster_size">Ukuran</string>
+    <string name="poster_turn">Putar</string>
+    <string name="poster_duplicate">Gandakan</string>
+    <string name="poster_delete">Hapus</string>
+    <string name="poster_done">Selesai</string>
+
+    <!-- stickers -->
+    <string name="poster_sticker_bird">Burung</string>
+    <string name="poster_sticker_sparkle">Kilau</string>
+    <string name="poster_sticker_add">Tambah stiker</string>
+    <string name="poster_sticker_count">%1$d dari 30</string>
+    <string name="poster_my_stickers">Stiker kamu</string>
+    <string name="poster_my_stickers_empty">Belum ada stiker. Tambahkan dari foto kamu.</string>
+    <string name="poster_mirror">Cermin</string>
+    <string name="poster_edit">Ubah</string>
+    <string name="poster_sticker_hint">Ketuk stiker untuk mengubahnya</string>
+
+    <!-- export -->
+    <string name="poster_format">Format</string>
+    <string name="poster_quality">Kualitas</string>
+    <string name="poster_size_info">Ukuran %1$d × %2$d px (%3$s)</string>
+    <string name="poster_shape_tiktok">TikTok</string>
+    <string name="poster_shape_youtube">YouTube</string>
+    <string name="poster_shape_instagram">Instagram</string>
+    <string name="poster_shape_square">Persegi</string>
+    <string name="poster_shape_portrait">Potret</string>
+    <string name="poster_shape_screen">Layar</string>
+    <string name="poster_shape_pinterest">Pinterest</string>
+    <string name="poster_shape_photo">Foto</string>
+
+    <!-- messages -->
+    <string name="poster_msg_saved">Poster disimpan di Galeri (Pictures/Auvalys)</string>
+    <string name="poster_msg_save_failed">Gagal menyimpan. Coba lagi.</string>
+    <string name="poster_msg_share_failed">Poster tidak bisa dibagikan</string>
+    <string name="poster_msg_permission_denied">Poster tidak disimpan. Izinkan akses penyimpanan dulu.</string>
+    <string name="poster_msg_photo_unreadable">Foto tidak bisa dibuka</string>
+    <string name="poster_msg_photo_too_large">Foto terlalu besar. Pilih foto lain.</string>
+    <string name="poster_msg_out_of_memory">Memori tidak cukup. Tutup aplikasi lain, lalu coba lagi.</string>
+    <string name="poster_msg_no_person">Tidak ada orang di foto ini</string>
+    <string name="poster_msg_cutout_failed">Latar tidak bisa dipotong. Foto tidak diubah.</string>
+    <string name="poster_msg_no_person_video">Tidak ada orang di video ini</string>
+    <string name="poster_msg_cutout_failed_video">Latar tidak bisa dipotong. Video tidak diubah.</string>
+    <string name="poster_msg_sticker_limit">Paling banyak 30 stiker</string>
+    <string name="poster_msg_text_limit">Paling banyak 6 teks</string>
+    <string name="poster_msg_sticker_unreadable">Stiker tidak bisa dibuka</string>
+
+    <!-- sticker editor -->
+    <string name="poster_sticker_editor">Ubah stiker</string>
+    <string name="poster_redo">Ulangi</string>
+    <string name="poster_se_background">Latar</string>
+    <string name="poster_se_remove_bg">Hapus latar</string>
+    <string name="poster_se_person">Orang</string>
+    <string name="poster_se_colour">Warna</string>
+    <string name="poster_se_tolerance">Toleransi</string>
+    <string name="poster_se_smooth">Haluskan tepi</string>
+    <string name="poster_se_brush">Kuas</string>
+    <string name="poster_se_move">Geser</string>
+    <string name="poster_se_erase">Hapus</string>
+    <string name="poster_se_restore">Pulihkan</string>
+    <string name="poster_se_brush_size">Ukuran kuas</string>
+    <string name="poster_se_softness">Kelembutan</string>
+    <string name="poster_se_restore_original">Kembalikan asli</string>
+    <string name="poster_se_working">Menghapus latar… %1$d%%</string>
+    <string name="poster_se_kept">Gambar ini sudah transparan</string>
+    <string name="poster_se_no_person_colour">Tidak ada orang. Latar dihapus menurut warna.</string>
+    <string name="poster_se_failed">Latar tidak bisa dihapus. Coba lagi.</string>
+    <string name="poster_se_empty">Stiker kosong. Pulihkan sebagian gambar dulu.</string>
+    <string name="poster_se_discard_title">Buang perubahan stiker?</string>
+    <string name="poster_se_discard">Buang</string>
+
+    <!-- moving poster and video (22.12) -->
+    <string name="poster_video_choose">Pilih video</string>
+    <string name="poster_video_replace">Ganti video</string>
+    <string name="poster_video_remove">Hapus video</string>
+    <string name="poster_video_group">Video</string>
+    <string name="poster_video_start">Mulai dari</string>
+    <string name="poster_motion_pause">Jeda gerakan</string>
+    <string name="poster_motion_play">Putar gerakan</string>
+    <string name="poster_sheet_title">Bagikan poster</string>
+    <string name="poster_out_video">Video</string>
+    <string name="poster_out_motion_photo">Foto bergerak</string>
+    <string name="poster_out_picture">Gambar</string>
+    <string name="poster_length">Durasi</string>
+    <string name="poster_seconds">%1$d dtk</string>
+    <string name="poster_sound">Suara</string>
+    <string name="poster_sound_song">Lagu</string>
+    <string name="poster_sound_video">Suara video</string>
+    <string name="poster_sound_none">Tanpa suara</string>
+    <string name="poster_song_start">Mulai dari</string>
+    <string name="poster_make_video">Buat video</string>
+    <string name="poster_make_motion_photo">Buat foto bergerak</string>
+    <string name="poster_make_picture">Buat gambar</string>
+    <string name="poster_making_video">Membuat video… %1$d%%</string>
+    <string name="poster_making_motion_photo">Membuat foto bergerak… %1$d%%</string>
+    <string name="poster_making_picture">Membuat gambar…</string>
+    <string name="poster_ready_video">Video siap</string>
+    <string name="poster_ready_motion_photo">Foto bergerak siap</string>
+    <string name="poster_ready_picture">Gambar siap</string>
+    <string name="poster_make_again">Buat lagi</string>
+    <string name="poster_video_info">%1$d × %2$d px · %3$d fps · %4$d dtk</string>
+    <string name="poster_fps">FPS</string>
+    <string name="poster_motion_photo">Gerakan foto</string>
+    <string name="poster_motion_video">Gerakan video</string>
+    <string name="poster_motion_on">Bergerak</string>
+    <string name="poster_motion_off">Diam</string>
+    <string name="poster_msg_video_unreadable">Video tidak bisa dibuka</string>
+    <string name="poster_msg_video_short">Video terlalu pendek</string>
+    <string name="poster_msg_video_gone">Video tidak bisa dibuka lagi. Pilih ulang videonya.</string>
+    <string name="poster_msg_export_failed">Poster tidak bisa dibuat. Coba lagi.</string>
+    <string name="poster_msg_video_saved">Video disimpan di Galeri (Movies/Auvalys)</string>
+</resources>

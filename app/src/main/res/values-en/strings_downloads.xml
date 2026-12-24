@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloads_section_song_cache">Song cache</string>
+    <string name="downloads_section_image_cache">Image cache</string>
+
+    <string name="downloads_downloaded_songs">Downloaded songs</string>
+    <string name="downloads_clear_all">Clear all downloads</string>
+    <string name="downloads_clear_all_question">The songs stay in your library.</string>
+
+    <string name="downloads_cache_enabled">Use song cache</string>
+    <string name="downloads_cache_max">Song cache limit</string>
+    <string name="downloads_cache_clear">Clear song cache</string>
+    <string name="downloads_cache_clear_question">Your downloads stay.</string>
+
+    <string name="downloads_image_max">Image cache limit</string>
+    <string name="downloads_image_clear">Clear image cache</string>
+    <string name="downloads_image_clear_question">Covers of downloaded songs stay.</string>
+
+    <string name="downloads_lower_title">Lower the limit?</string>
+    <string name="downloads_lower_song_text">The song cache uses %1$s. Some of it will be cleared.</string>
+    <string name="downloads_lower_image_text">The image cache uses %1$s. Some of it will be cleared.</string>
+    <string name="downloads_continue">Continue</string>
+
+    <string name="downloads_size_off">Off</string>
+    <string name="downloads_size_unlimited">Unlimited</string>
+
+    <string name="downloads_channel">Downloads</string>
+    <string name="downloads_notification_text">For listening offline</string>
+    <plurals name="downloads_notification_n_songs">
+        <item quantity="one">Downloading %1$d song</item>
+        <item quantity="other">Downloading %1$d songs</item>
+    </plurals>
+    <string name="downloads_cancel">Cancel</string>
+    <string name="downloads_msg_damaged">Download damaged. Playing online and downloading again.</string>
+
+    <!-- b63: a failed download used to stay silent, with no message at all -->
+    <string name="downloads_toast_failed">\"%1$s\" couldn\'t be downloaded: %2$s</string>
+    <plurals name="downloads_toast_failed_many">
+        <item quantity="other">%1$d songs couldn\'t be downloaded. Tap the song to try again.</item>
+    </plurals>
+    <string name="downloads_reason_unavailable">this song isn\'t available</string>
+    <string name="downloads_reason_corrupt">the downloaded file was damaged</string>
+    <string name="downloads_reason_storage">the phone\'s storage is full</string>
+    <string name="downloads_reason_blocked">the song\'s address was refused by the server</string>
+    <string name="downloads_reason_network">the connection dropped</string>
+    <string name="downloads_reason_generic">try again</string>
+
+    <string name="downloads_save_needs_android10">Needs Android 10 or newer</string>
+    <string name="downloads_save_failed">Couldn\'t save the song. Try again.</string>
+    <string name="downloads_saved_to">Saved to %1$s</string>
+</resources>

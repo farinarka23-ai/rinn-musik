@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A copy of the app that is not recognised (docs/spec/SEAL.md) -->
+<resources>
+    <!-- the one alert; its button is look_ok -->
+    <string name="seal_title">Unrecognised copy of the app</string>
+    <string name="seal_text">Install Rinn Musik from auvalys.id so accounts and updates work.</string>
+
+    <!-- the short line a screen shows when its call is refused for the same reason -->
+    <string name="seal_short">Install Rinn Musik from auvalys.id.</string>
+</resources>

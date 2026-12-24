@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PC sync: where a code points (security audit SEC-01) -->
+    <string name="sync_confirm_hosts">Alamat: %1$s</string>
+    <string name="sync_not_local">Kode ini menunjuk ke luar jaringan kamu. Pakai PC di Wi-Fi yang sama.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Labels of the shared content blocks (visual spec, screens section 1). -->
+<resources>
+    <string name="spec_play_all">Putar semua</string>
+    <string name="spec_show_more">Tampilkan lebih banyak</string>
+    <string name="spec_show_less">Tampilkan lebih sedikit</string>
+    <string name="spec_more_options">Opsi lainnya</string>
+    <string name="spec_more">Lainnya</string>
+    <string name="spec_no_results">Tidak ada hasil</string>
+    <string name="spec_sort_desc">Urutan turun</string>
+    <string name="spec_sort_asc">Urutan naik</string>
+    <string name="spec_back">Kembali</string>
+    <string name="spec_close">Tutup</string>
+    <string name="spec_search">Cari</string>
+    <string name="spec_n_selected">%1$d dipilih</string>
+    <string name="spec_select_all">Pilih semua</string>
+    <string name="spec_play">Putar</string>
+    <string name="spec_pause">Jeda</string>
+    <string name="spec_shuffle">Acak</string>
+</resources>

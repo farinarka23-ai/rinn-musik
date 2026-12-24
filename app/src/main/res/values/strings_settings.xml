@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- the eight parts of the settings hub: name (also the page title) and the grey line under it -->
+    <string name="settings_part_account">Akun dan sinkron</string>
+    <string name="settings_part_general">Umum</string>
+    <string name="settings_part_playback">Pemutaran</string>
+    <string name="settings_part_look">Tampilan</string>
+    <string name="settings_part_lyrics">Lirik</string>
+    <string name="settings_part_island">Dynamic Island dan widget</string>
+    <string name="settings_part_data">Data</string>
+    <string name="settings_part_about">Tentang Rinn Musik</string>
+    <string name="settings_cap_general">Bahasa, filter konten, tab awal</string>
+    <string name="settings_cap_playback">Audio, ekualiser, antrean, timer</string>
+    <string name="settings_cap_look">Tema, warna, ikon, pemutar</string>
+    <string name="settings_cap_lyrics">Sumber, tampilan, terjemahan</string>
+    <string name="settings_cap_island">Gaya, isi, posisi, widget</string>
+    <string name="settings_cap_data">Unduhan, cache, cadangan, riwayat</string>
+    <string name="settings_cap_about">Versi, pembaruan, lisensi</string>
+    <string name="settings_cap_pc_sync">Hubungkan lewat kode QR</string>
+
+    <!-- group titles of the pages -->
+    <string name="settings_sec_language">Bahasa</string>
+    <string name="settings_sec_content">Konten</string>
+    <string name="settings_sec_home">Beranda</string>
+    <string name="settings_sec_library">Pustaka dan playlist</string>
+    <string name="settings_sec_links">Tautan</string>
+    <string name="settings_sec_audio">Audio</string>
+    <string name="settings_sec_app_icon">Ikon aplikasi</string>
+    <string name="settings_sec_navigation">Navigasi</string>
+    <string name="settings_sec_lyrics_sources">Sumber lirik</string>
+    <string name="settings_sec_lyrics_look">Tampilan lirik</string>
+    <string name="settings_sec_lyrics_where">Pemutar dan layar kunci</string>
+    <string name="settings_sec_lyrics_more">Terjemahan dan romanisasi</string>
+    <string name="settings_sec_downloads">Unduhan</string>
+    <string name="settings_sec_backup">Cadangan dan impor</string>
+    <string name="settings_sec_widget">Widget</string>
+
+    <!-- rows -->
+    <string name="settings_links_row">Buka tautan YouTube Music di Rinn Musik</string>
+    <string name="settings_links_failed">Pengaturan aplikasi tidak bisa dibuka</string>
+    <string name="settings_equalizer_row">Ekualiser</string>
+    <string name="settings_widget_add">Tambah widget</string>
+    <string name="settings_widget_size">Ukuran widget</string>
+    <string name="settings_widget_unsupported">Tidak bisa ditambahkan dari sini. Gunakan daftar widget di layar utama.</string>
+</resources>

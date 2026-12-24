@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The full player's menu (the three-dot button): the short labels under the round buttons and the two section titles -->
+    <string name="pm_cap_playlist">Playlist</string>
+    <string name="pm_cap_radio">Radio</string>
+    <string name="pm_cap_timer">Timer</string>
+    <string name="pm_section_song">Song</string>
+    <string name="pm_section_sound">Sound</string>
+</resources>

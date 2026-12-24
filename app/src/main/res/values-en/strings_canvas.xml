@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="canvas_page_title">Animated artwork</string>
+    <string name="canvas_enabled">Animated artwork</string>
+    <string name="canvas_enabled_desc">A short looping video over the cover. Uses more data and battery.</string>
+    <string name="canvas_enabled_desc_weak">A short looping video over the cover. Uses more data and battery. Not recommended on this phone.</string>
+    <string name="canvas_spotify">Animated covers from Spotify</string>
+    <string name="canvas_spotify_hint">Connect Spotify in the You tab</string>
+</resources>

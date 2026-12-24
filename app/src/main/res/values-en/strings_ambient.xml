@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ambient_open">Ambient mode</string>
+    <string name="ambient_close">Close</string>
+    <string name="ambient_previous">Previous</string>
+    <string name="ambient_play">Play</string>
+    <string name="ambient_pause">Pause</string>
+    <string name="ambient_next">Next</string>
+</resources>

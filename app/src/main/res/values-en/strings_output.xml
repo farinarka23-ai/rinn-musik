@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- b67: audio output (Settings > Playback) -->
+    <string name="output_section">Audio output</string>
+    <string name="output_precision">Output precision</string>
+    <string name="output_precision_16">16-bit (standard)</string>
+    <string name="output_precision_float">32-bit float</string>
+    <string name="output_precision_float_desc">For headsets and DACs.</string>
+    <string name="output_prefer_usb">Prefer USB DAC</string>
+    <string name="output_prefer_usb_desc">Sound goes through a USB DAC when one is connected.</string>
+    <string name="output_now">Output now</string>
+    <string name="output_now_none">Play a song to see it</string>
+    <string name="output_row">Output</string>
+    <string name="output_route_speaker">Phone speaker</string>
+    <string name="output_route_wired">Wired headset</string>
+    <string name="output_route_usb">USB DAC</string>
+    <string name="output_route_bluetooth">Bluetooth</string>
+    <string name="output_route_other">Other device</string>
+    <string name="output_fallback_speaker">Float is for headsets and DACs only</string>
+    <string name="output_fallback_device">This phone does not support float</string>
+    <string name="sound_normalization_off_speaker">Turn off on the phone speaker</string>
+
+    <!-- b67: shown once, so nobody pays a seller for the app -->
+    <string name="free_notice_title">Rinn Musik is free</string>
+    <string name="free_notice_text">Don\'t pay anyone for this app. Download it only from auvalys.id.</string>
+    <string name="free_notice_ok">Got it</string>
+</resources>

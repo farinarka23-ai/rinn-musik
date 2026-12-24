@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Chord mode in the lyrics view -->
+    <string name="chord_toggle">Chord</string>
+    <string name="chord_title">Chord</string>
+    <string name="chord_key">Kunci dasar: %1$s</string>
+    <string name="chord_original_key">Lagu asli: %1$s</string>
+    <string name="chord_transpose">Transpos</string>
+    <string name="chord_capo">Capo</string>
+    <string name="chord_capo_value">Capo %1$d</string>
+    <string name="chord_simplify">Sederhanakan</string>
+    <string name="chord_analysing">Mencari chord… %1$d%%</string>
+    <string name="chord_waiting">Menunggu lagu dimuat…</string>
+    <string name="chord_saver">Hemat data aktif. Chord muncul setelah lagu dimuat.</string>
+    <string name="chord_no_cache">Aktifkan cache lagu untuk melihat chord.</string>
+    <string name="chord_unavailable">Chord belum tersedia</string>
+    <string name="chord_note">Chord bisa kurang tepat. Tekan lama untuk mengubah.</string>
+    <string name="chord_sounds">Bunyi: %1$s</string>
+    <string name="chord_next">Berikutnya</string>
+    <string name="chord_none">Tanpa chord</string>
+    <string name="chord_edit_title">Ubah chord</string>
+    <string name="chord_edit_root">Nada</string>
+    <string name="chord_edit_kind">Jenis</string>
+    <string name="chord_edit_auto">Otomatis</string>
+    <string name="chord_cancel">Batal</string>
+    <string name="chord_save">Simpan</string>
+    <string name="chord_minus">Kurangi</string>
+    <string name="chord_plus">Tambah</string>
+    <string name="chord_easy_version">Versi mudah</string>
+    <string name="chord_original_version">Versi asli</string>
+    <string name="chord_easy">Mudah</string>
+    <string name="chord_original">Asli</string>
+    <string name="chord_easy_missing">Versi mudah tidak tersedia untuk lagu ini</string>
+    <string name="chord_used">Kunci yang dipakai</string>
+    <string name="chord_intro">Intro</string>
+    <string name="chord_interlude">Int.</string>
+    <string name="chord_outro">Outro</string>
+    <string name="chord_music">Musik</string>
+    <string name="chord_reff">Reff</string>
+    <string name="chord_keyc">Kunci C</string>
+    <string name="chord_keyc_version">Tanpa capo (kunci C)</string>
+    <string name="chord_keyc_note">Nadanya berbeda dari lagu asli.</string>
+</resources>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Titik Temu (FEATURES.md 40, docs/spec/TITIK-TEMU.md) -->
+<resources>
+    <string name="temu_title">Titik Temu</string>
+    <string name="temu_create">Buat Titik Temu</string>
+    <string name="temu_join_code">Gabung dengan kode</string>
+    <string name="temu_empty">Campuran lagu harian dari selera kamu dan teman.</string>
+    <string name="temu_match">%1$d%% cocok</string>
+    <string name="temu_bridge">Lagu penghubung: %1$s</string>
+    <string name="temu_shared_line">Lagu dan artis yang paling sering kamu putar dibagikan ke anggota.</string>
+    <string name="temu_continue">Lanjut</string>
+    <string name="temu_retry">Coba lagi</string>
+    <string name="temu_offline_note">Tidak ada koneksi. Menampilkan data terakhir.</string>
+
+    <string name="temu_code_hint">Kode undangan</string>
+    <string name="temu_code_invalid">Kode tidak valid</string>
+    <string name="temu_code_scan">Pindai QR</string>
+    <string name="temu_camera_denied">Izin kamera ditolak. Ketik kodenya.</string>
+    <string name="temu_camera_failed">Kamera tidak bisa dibuka. Ketik kodenya.</string>
+    <string name="temu_scan_prompt">Arahkan kamera ke kode QR Titik Temu</string>
+
+    <string name="temu_join_title">Gabung ke Titik Temu %1$s?</string>
+    <string name="temu_join">Gabung</string>
+    <plurals name="temu_n_members">
+        <item quantity="other">%1$d anggota</item>
+    </plurals>
+
+    <string name="temu_invite_title">Undang teman</string>
+    <string name="temu_invite_count">%1$d dari %2$d anggota</string>
+    <string name="temu_invite_share">Bagikan tautan</string>
+    <string name="temu_invite_copy">Salin kode</string>
+    <string name="temu_invite_copied">Kode disalin</string>
+    <string name="temu_invite_text">Gabung ke Titik Temu aku di Rinn Musik: %1$s</string>
+
+    <string name="temu_names_two">%1$s dan %2$s</string>
+    <string name="temu_names_more">%1$s, %2$s, +%3$d</string>
+    <string name="temu_waiting_friends">Menunggu teman bergabung</string>
+    <string name="temu_waiting_data">Belum ada data dari %1$s</string>
+    <string name="temu_not_enough">Putar lebih banyak lagu agar campurannya muncul di sini.</string>
+
+    <string name="temu_menu_invite">Undang teman</string>
+    <string name="temu_menu_save">Simpan sebagai playlist</string>
+    <string name="temu_menu_card">Bagikan kartu</string>
+    <string name="temu_menu_members">Anggota</string>
+    <string name="temu_menu_leave">Keluar dari Titik Temu</string>
+    <string name="temu_playlist_name">Titik Temu: %1$s</string>
+    <string name="temu_saved_playlist">Disimpan sebagai playlist</string>
+    <string name="temu_card_failed">Kartu tidak bisa dibuat</string>
+    <string name="temu_card_match">cocok</string>
+    <string name="temu_card_bridge">Lagu penghubung</string>
+
+    <string name="temu_members_title">Anggota</string>
+    <string name="temu_member_you">%1$s (kamu)</string>
+    <string name="temu_no_data">Belum ada data</string>
+    <string name="temu_pair_match">%1$d%% cocok dengan kamu</string>
+
+    <string name="temu_leave_question">Keluar dari Titik Temu ini?</string>
+    <string name="temu_leave_message">Kamu bisa bergabung lagi dengan kode undangan.</string>
+    <string name="temu_leave_last">Kamu anggota terakhir, jadi Titik Temu ini akan dihapus.</string>
+    <string name="temu_leave">Keluar</string>
+
+    <string name="temu_settings_rename">Ubah nama</string>
+
+    <string name="temu_err_code">Kode tidak ditemukan</string>
+    <string name="temu_err_full">Titik Temu ini sudah penuh</string>
+    <string name="temu_err_too_many">Kamu sudah ada di 20 Titik Temu</string>
+    <string name="temu_err_gone">Titik Temu ini sudah tidak ada</string>
+</resources>

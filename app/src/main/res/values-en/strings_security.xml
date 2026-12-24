@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PC sync: where a code points (security audit SEC-01) -->
+    <string name="sync_confirm_hosts">Address: %1$s</string>
+    <string name="sync_not_local">This code points outside your network. Use a PC on the same Wi-Fi.</string>
+</resources>

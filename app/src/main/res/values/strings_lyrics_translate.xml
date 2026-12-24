@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lyrics_tr_title">Terjemahan lirik</string>
+    <string name="lyrics_tr_group_provider">Layanan</string>
+    <string name="lyrics_tr_provider">Layanan terjemahan</string>
+    <string name="lyrics_tr_where_keys">Dapatkan kunci API</string>
+    <string name="lyrics_tr_keys_text">OpenRouter: openrouter.ai\nOpenAI: platform.openai.com/api-keys\nClaude: console.anthropic.com/settings/keys\nGemini: aistudio.google.com/apikey\nPerplexity: perplexity.ai/settings/api\nxAI: console.x.ai\nDeepL: deepl.com/pro-api\nMistral: console.mistral.ai/api-keys\nInception: platform.inceptionlabs.ai</string>
+    <string name="lyrics_tr_base_url">URL dasar</string>
+    <string name="lyrics_tr_not_set">Belum diatur</string>
+    <string name="lyrics_tr_group_key">Akses API</string>
+    <string name="lyrics_tr_google_ready">Tanpa kunci API. Pilih bahasa, lalu terjemahkan dari menu lirik.</string>
+    <string name="lyrics_tr_key">Kunci API</string>
+    <string name="lyrics_tr_model">Model</string>
+    <string name="lyrics_tr_custom_model">Model lain</string>
+    <string name="lyrics_tr_formality">Formalitas</string>
+    <string name="lyrics_tr_formality_default">Bawaan</string>
+    <string name="lyrics_tr_formality_more">Lebih formal</string>
+    <string name="lyrics_tr_formality_less">Kurang formal</string>
+    <string name="lyrics_tr_group_mode">Hasil</string>
+    <string name="lyrics_tr_mode">Mode</string>
+    <string name="lyrics_tr_mode_translation">Terjemahan</string>
+    <string name="lyrics_tr_mode_transcription">Transkripsi</string>
+    <string name="lyrics_tr_mode_info">Terjemahan mengubah arti ke bahasa tujuan. Transkripsi menulis bunyi lirik dengan huruf bahasa tujuan, tanpa mengubah arti.</string>
+    <string name="lyrics_tr_prompt">Prompt sistem</string>
+    <string name="lyrics_tr_prompt_default">Bawaan</string>
+    <string name="lyrics_tr_prompt_hint">{language} diganti dengan bahasa tujuan, {count} dengan jumlah baris.</string>
+    <string name="lyrics_tr_language">Bahasa tujuan</string>
+    <string name="lyrics_tr_google_name">Google Terjemahan (gratis)</string>
+    <string name="lyrics_tr_custom">Kustom</string>
+    <string name="lyrics_tr_keys_google">Google Terjemahan: gratis, tanpa akun atau kunci API.</string>
+    <string name="lyrics_tr_keys_line">buat kunci API di</string>
+    <string name="lyrics_tr_ready">Siap dipakai</string>
+    <string name="lyrics_tr_deepl_key">Kunci API DeepL</string>
+    <string name="lyrics_tr_mode_info_translation">arti lirik dalam bahasa tujuan.</string>
+    <string name="lyrics_tr_mode_info_transcription">bunyi lirik dalam aksara bahasa tujuan.</string>
+</resources>

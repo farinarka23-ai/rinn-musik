@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Akun Auvalys: Google sign-in and the automatic backup (FEATURES 42, docs/spec/AKUN-AUVALYS.md) -->
+<resources>
+    <string name="account_auvalys_title">Akun Rinn Musik</string>
+    <string name="account_auvalys_sign_in">Masuk dengan Google</string>
+    <string name="account_auvalys_pitch">Playlist dan riwayat kamu tetap ada walau aplikasi dihapus.</string>
+    <string name="account_auvalys_card_title">Cadangan otomatis</string>
+    <string name="account_auvalys_waiting">Menunggu Google…</string>
+    <string name="account_auvalys_google">Akun Google</string>
+    <string name="account_auvalys_signing_in">Masuk…</string>
+    <string name="account_auvalys_signed_in">Kamu sudah masuk</string>
+    <string name="account_auvalys_signed_in_as">Masuk sebagai %1$s</string>
+    <string name="account_auvalys_no_browser">Perlu browser untuk masuk</string>
+    <string name="account_auvalys_sign_in_failed">Gagal masuk. Coba lagi.</string>
+    <string name="account_auvalys_sign_in_expired">Waktu masuk habis. Coba lagi.</string>
+    <string name="account_auvalys_unavailable">Masuk dengan Google belum tersedia</string>
+    <string name="account_auvalys_gone">Akun tidak ditemukan. Masuk lagi.</string>
+
+    <string name="account_auvalys_backup_now">Cadangkan sekarang</string>
+    <string name="account_auvalys_restore">Pulihkan dari akun</string>
+    <string name="account_auvalys_devices">Perangkat</string>
+    <string name="account_auvalys_sign_out">Keluar</string>
+    <string name="account_auvalys_delete">Hapus akun</string>
+
+    <string name="account_auvalys_backing_up">Mencadangkan…</string>
+    <string name="account_auvalys_last_backup">Terakhir dicadangkan: %1$s</string>
+    <string name="account_auvalys_never">Belum dicadangkan</string>
+    <string name="account_auvalys_just_now">baru saja</string>
+    <string name="account_auvalys_today">hari ini, %1$s</string>
+    <string name="account_auvalys_date_time">%1$s, %2$s</string>
+    <string name="account_auvalys_backed_up">Data sudah dicadangkan</string>
+    <string name="account_auvalys_unchanged">Tidak ada perubahan sejak cadangan terakhir</string>
+    <string name="account_auvalys_too_large">Cadangan terlalu besar</string>
+    <string name="account_auvalys_server_full">Server sedang penuh. Coba lagi besok.</string>
+    <!-- b62: dulu ketiganya memakai satu pesan umum, jadi penyebabnya tidak pernah kelihatan -->
+    <string name="account_auvalys_busy">Terlalu sering. Tunggu sebentar.</string>
+    <string name="account_auvalys_unreachable">Server tidak bisa dihubungi</string>
+    <string name="account_auvalys_server_error">Server sedang bermasalah. Coba lagi nanti.</string>
+
+    <string name="account_auvalys_sign_out_question">Keluar dari Akun Rinn Musik?</string>
+    <string name="account_auvalys_sign_out_message">Pencadangan otomatis berhenti. Data di ponsel ini tetap ada.</string>
+    <string name="account_auvalys_signed_out">Kamu sudah keluar</string>
+    <string name="account_auvalys_delete_question">Hapus Akun Rinn Musik?</string>
+    <string name="account_auvalys_delete_message">Akun, cadangan, dan keanggotaan Titik Temu di server akan dihapus. Data di ponsel ini tetap ada.</string>
+    <string name="account_auvalys_delete_confirm">Hapus</string>
+    <string name="account_auvalys_deleting">Menghapus akun…</string>
+    <string name="account_auvalys_deleted">Akun sudah dihapus</string>
+
+    <string name="account_auvalys_this_device">Perangkat ini</string>
+    <string name="account_auvalys_last_active">Terakhir aktif %1$s</string>
+    <string name="account_auvalys_devices_failed">Daftar perangkat tidak bisa dimuat</string>
+    <string name="account_auvalys_end">Keluarkan</string>
+    <string name="account_auvalys_end_question">Keluarkan %1$s?</string>
+    <string name="account_auvalys_end_message">Perangkat itu harus masuk lagi untuk memakai akun ini.</string>
+    <string name="account_auvalys_end_all">Keluarkan semua perangkat lain</string>
+    <string name="account_auvalys_end_all_question">Keluarkan semua perangkat lain?</string>
+    <string name="account_auvalys_ending">Mengeluarkan perangkat…</string>
+    <string name="account_auvalys_device_ended">Perangkat sudah dikeluarkan</string>
+
+    <string name="account_auvalys_checking">Memeriksa cadangan…</string>
+    <string name="account_auvalys_no_backup">Belum ada cadangan di akun ini</string>
+    <string name="account_auvalys_restore_title">Pulihkan data dari akun?</string>
+    <string name="account_auvalys_backup_of">Dicadangkan %1$s</string>
+    <string name="account_auvalys_restore_settings">Pulihkan juga pengaturan</string>
+    <string name="account_auvalys_restore_keeps">Data di ponsel ini tetap ada.</string>
+    <string name="account_auvalys_restore_start">Pulihkan</string>
+    <string name="account_auvalys_later">Nanti</string>
+    <string name="account_auvalys_restoring">Memulihkan…</string>
+    <string name="account_auvalys_restore_done">%1$s dipulihkan.</string>
+    <string name="account_auvalys_restore_nothing">Semuanya sudah ada di ponsel ini.</string>
+    <plurals name="account_auvalys_n_settings">
+        <item quantity="other">%1$d pengaturan</item>
+    </plurals>
+    <string name="account_auvalys_restore_broken">Cadangan tidak bisa dibaca</string>
+    <string name="account_auvalys_restore_newer">Perbarui Rinn Musik untuk memulihkan cadangan ini</string>
+    <string name="account_auvalys_restore_stopped">Pemulihan dihentikan. Data yang sudah dipulihkan tetap ada.</string>
+    <string name="account_auvalys_restore_failed">Pemulihan gagal. Coba lagi.</string>
+    <string name="account_auvalys_continue">Lanjut</string>
+    <string name="account_auvalys_save">Simpan</string>
+    <string name="account_auvalys_rename">Ubah nama</string>
+    <string name="account_auvalys_name_line">Teman akan melihat nama ini.</string>
+    <string name="account_auvalys_no_username">Belum ada username</string>
+    <string name="account_username_pick">Pilih username</string>
+    <string name="account_username_change">Ubah username</string>
+    <string name="account_username_line">Teman akan melihat nama ini.</string>
+    <string name="account_username_change_line">Username hanya bisa diganti sekali dalam 30 hari.</string>
+    <string name="account_username_rule">3–20 huruf kecil, angka, _ atau titik</string>
+    <string name="account_username_available">Tersedia</string>
+    <string name="account_username_taken">Sudah dipakai</string>
+    <string name="account_username_refused">Tidak boleh dipakai</string>
+    <string name="account_username_same">Ini username kamu sekarang</string>
+    <string name="account_username_too_soon">Bisa diganti lagi pada %1$s</string>
+    <string name="account_gate_title">Masuk untuk lanjut</string>
+    <string name="account_gate_line">Fitur ini perlu Akun Auvalys.</string>
+</resources>

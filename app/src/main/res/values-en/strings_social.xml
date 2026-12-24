@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app's own server identity, shared by Titik Temu and later Listen Together (feature/social) -->
+<resources>
+    <string name="social_name_hint">Name</string>
+    <string name="social_err_offline">No internet connection</string>
+    <string name="social_err_identity">Account not found. Sign in again.</string>
+    <string name="social_err_later">Something went wrong. Try again later.</string>
+    <string name="social_err_name">This name can\'t be used</string>
+    <string name="social_err_username_taken">This username is taken</string>
+    <string name="social_err_username_reserved">This username isn\'t allowed</string>
+    <string name="social_err_username_too_soon">You can change your username once every 30 days</string>
+    <string name="social_err_username_invalid">Invalid username</string>
+    <string name="social_err_need_account">Sign in to your Rinn Musik account to continue</string>
+</resources>

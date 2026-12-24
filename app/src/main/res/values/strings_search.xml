@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint_youtube">Cari lagu, album, artis…</string>
+    <string name="search_hint_device">Cari di ponsel…</string>
+    <string name="search_source_youtube">YouTube</string>
+    <string name="search_source_device">Ponsel</string>
+    <string name="search_clear">Hapus teks</string>
+    <string name="search_recognize">Kenali musik</string>
+    <string name="search_fill">Isi kolom pencarian</string>
+    <string name="search_remove_history">Hapus dari riwayat</string>
+    <string name="search_from_link">Dari tautan</string>
+    <string name="search_recent">Terakhir diputar</string>
+    <string name="search_most_played">Paling sering diputar</string>
+    <string name="search_fav_artists">Artis favorit</string>
+    <string name="search_browse_all">Jelajahi semua</string>
+    <string name="search_explore">Jelajahi</string>
+    <string name="search_moods">Mood dan genre</string>
+    <string name="search_charts">Tangga lagu</string>
+    <string name="search_new_releases">Rilis baru</string>
+    <string name="search_chip_all">Semua</string>
+    <string name="search_chip_songs">Lagu</string>
+    <string name="search_chip_videos">Video</string>
+    <string name="search_chip_albums">Album</string>
+    <string name="search_chip_artists">Artis</string>
+    <string name="search_chip_community">Playlist komunitas</string>
+    <string name="search_chip_featured">Playlist pilihan</string>
+    <string name="search_chip_podcasts">Podcast</string>
+    <string name="search_chip_episodes">Episode</string>
+    <string name="search_chip_profiles">Profil</string>
+    <string name="search_top_result">Hasil teratas</string>
+    <string name="search_section_playlists">Playlist</string>
+    <string name="search_no_results">Tidak ada hasil</string>
+    <string name="search_device_hint">Cari lagu di ponsel ini</string>
+    <string name="search_device_playlists">Playlist</string>
+    <string name="search_other">Lainnya</string>
+    <string name="search_searched_songs">Lagu yang dicari</string>
+</resources>

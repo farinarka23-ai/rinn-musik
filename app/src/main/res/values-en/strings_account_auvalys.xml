@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Akun Auvalys: Google sign-in and the automatic backup (FEATURES 42, docs/spec/AKUN-AUVALYS.md) -->
+<resources>
+    <string name="account_auvalys_title">Rinn Musik account</string>
+    <string name="account_auvalys_sign_in">Sign in with Google</string>
+    <string name="account_auvalys_pitch">Your playlists and history stay, even if you delete the app.</string>
+    <string name="account_auvalys_card_title">Automatic backup</string>
+    <string name="account_auvalys_waiting">Waiting for Google…</string>
+    <string name="account_auvalys_google">Google account</string>
+    <string name="account_auvalys_signing_in">Signing in…</string>
+    <string name="account_auvalys_signed_in">You\'re signed in</string>
+    <string name="account_auvalys_signed_in_as">Signed in as %1$s</string>
+    <string name="account_auvalys_no_browser">You need a browser to sign in</string>
+    <string name="account_auvalys_sign_in_failed">Couldn\'t sign in. Try again.</string>
+    <string name="account_auvalys_sign_in_expired">Sign-in timed out. Try again.</string>
+    <string name="account_auvalys_unavailable">Sign in with Google isn\'t available yet</string>
+    <string name="account_auvalys_gone">Account not found. Sign in again.</string>
+
+    <string name="account_auvalys_backup_now">Back up now</string>
+    <string name="account_auvalys_restore">Restore from account</string>
+    <string name="account_auvalys_devices">Devices</string>
+    <string name="account_auvalys_sign_out">Sign out</string>
+    <string name="account_auvalys_delete">Delete account</string>
+
+    <string name="account_auvalys_backing_up">Backing up…</string>
+    <string name="account_auvalys_last_backup">Last backup: %1$s</string>
+    <string name="account_auvalys_never">Not backed up yet</string>
+    <string name="account_auvalys_just_now">just now</string>
+    <string name="account_auvalys_today">today, %1$s</string>
+    <string name="account_auvalys_date_time">%1$s, %2$s</string>
+    <string name="account_auvalys_backed_up">Backup complete</string>
+    <string name="account_auvalys_unchanged">Nothing new since the last backup</string>
+    <string name="account_auvalys_too_large">The backup is too large</string>
+    <string name="account_auvalys_server_full">The server is full. Try again tomorrow.</string>
+    <!-- b62: all three used to share one generic message, so the cause never showed -->
+    <string name="account_auvalys_busy">Too often. Wait a moment.</string>
+    <string name="account_auvalys_unreachable">Can\'t reach the server</string>
+    <string name="account_auvalys_server_error">The server has a problem. Try again later.</string>
+
+    <string name="account_auvalys_sign_out_question">Sign out of your Rinn Musik account?</string>
+    <string name="account_auvalys_sign_out_message">Automatic backups will stop. Data on this phone stays.</string>
+    <string name="account_auvalys_signed_out">You\'re signed out</string>
+    <string name="account_auvalys_delete_question">Delete your Rinn Musik account?</string>
+    <string name="account_auvalys_delete_message">Your account, backups and Titik Temu memberships are deleted from the server. Data on this phone stays.</string>
+    <string name="account_auvalys_delete_confirm">Delete</string>
+    <string name="account_auvalys_deleting">Deleting account…</string>
+    <string name="account_auvalys_deleted">Account deleted</string>
+
+    <string name="account_auvalys_this_device">This device</string>
+    <string name="account_auvalys_last_active">Last active %1$s</string>
+    <string name="account_auvalys_devices_failed">The device list couldn\'t be loaded</string>
+    <string name="account_auvalys_end">Sign out</string>
+    <string name="account_auvalys_end_question">Sign out %1$s?</string>
+    <string name="account_auvalys_end_message">That device has to sign in again to use this account.</string>
+    <string name="account_auvalys_end_all">Sign out all other devices</string>
+    <string name="account_auvalys_end_all_question">Sign out all other devices?</string>
+    <string name="account_auvalys_ending">Signing the device out…</string>
+    <string name="account_auvalys_device_ended">The device is signed out</string>
+
+    <string name="account_auvalys_checking">Checking for a backup…</string>
+    <string name="account_auvalys_no_backup">No backup in this account yet</string>
+    <string name="account_auvalys_restore_title">Restore from your account?</string>
+    <string name="account_auvalys_backup_of">Backed up %1$s</string>
+    <string name="account_auvalys_restore_settings">Restore settings too</string>
+    <string name="account_auvalys_restore_keeps">Data on this phone stays.</string>
+    <string name="account_auvalys_restore_start">Restore</string>
+    <string name="account_auvalys_later">Later</string>
+    <string name="account_auvalys_restoring">Restoring…</string>
+    <string name="account_auvalys_restore_done">%1$s restored.</string>
+    <string name="account_auvalys_restore_nothing">Everything is already on this phone.</string>
+    <plurals name="account_auvalys_n_settings">
+        <item quantity="one">%1$d setting</item>
+        <item quantity="other">%1$d settings</item>
+    </plurals>
+    <string name="account_auvalys_restore_broken">Can\'t read the backup</string>
+    <string name="account_auvalys_restore_newer">Update Rinn Musik to restore this backup</string>
+    <string name="account_auvalys_restore_stopped">Restore stopped. What was restored stays.</string>
+    <string name="account_auvalys_restore_failed">Couldn\'t restore. Try again.</string>
+    <string name="account_auvalys_continue">Continue</string>
+    <string name="account_auvalys_save">Save</string>
+    <string name="account_auvalys_rename">Change name</string>
+    <string name="account_auvalys_name_line">Friends will see this name.</string>
+    <string name="account_auvalys_no_username">No username yet</string>
+    <string name="account_username_pick">Choose a username</string>
+    <string name="account_username_change">Change username</string>
+    <string name="account_username_line">Friends will see this name.</string>
+    <string name="account_username_change_line">You can change your username once every 30 days.</string>
+    <string name="account_username_rule">3–20 lowercase letters, numbers, _ or dots</string>
+    <string name="account_username_available">Available</string>
+    <string name="account_username_taken">Already taken</string>
+    <string name="account_username_refused">Not allowed</string>
+    <string name="account_username_same">This is your current username</string>
+    <string name="account_username_too_soon">You can change it again on %1$s</string>
+    <string name="account_gate_title">Sign in to continue</string>
+    <string name="account_gate_line">This needs an Rinn Musik account.</string>
+</resources>

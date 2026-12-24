@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Recap v6, round b58 (FEATURES 11.6): the top genre and "Your character" -->
+    <string name="recap6_genre_kicker">Top genre</string>
+    <string name="recap6_genre_share">%1$d%% of your listening</string>
+    <string name="recap6_genre_share_label">of your listening</string>
+    <string name="recap6_days_in_a_row">days in a row</string>
+    <string name="recap6_character_kicker">Your character</string>
+    <string name="recap6_character_why">Why</string>
+
+    <string name="recap6_genre_POP_ID">Indonesian Pop</string>
+    <string name="recap6_genre_POP_JAWA">Javanese Pop</string>
+    <string name="recap6_genre_DANGDUT">Dangdut</string>
+    <string name="recap6_genre_CAMPURSARI">Campursari</string>
+    <string name="recap6_genre_KERONCONG">Keroncong</string>
+    <string name="recap6_genre_KPOP">K-Pop</string>
+    <string name="recap6_genre_JPOP">J-Pop</string>
+    <string name="recap6_genre_POP">Pop</string>
+    <string name="recap6_genre_INDIE">Indie</string>
+    <string name="recap6_genre_ROCK">Rock</string>
+    <string name="recap6_genre_METAL">Metal</string>
+    <string name="recap6_genre_PUNK">Punk</string>
+    <string name="recap6_genre_HIPHOP">Hip-hop</string>
+    <string name="recap6_genre_RNB">R&amp;B</string>
+    <string name="recap6_genre_ELECTRONIC">Electronic</string>
+    <string name="recap6_genre_DJ">DJ Remix</string>
+    <string name="recap6_genre_JAZZ">Jazz</string>
+    <string name="recap6_genre_FOLK">Folk</string>
+    <string name="recap6_genre_RELIGI">Religious</string>
+    <string name="recap6_genre_CLASSICAL">Classical</string>
+    <string name="recap6_genre_REGGAE">Reggae</string>
+    <string name="recap6_genre_LATIN">Latin</string>
+    <string name="recap6_genre_COUNTRY">Country</string>
+    <string name="recap6_genre_BLUES">Blues</string>
+    <string name="recap6_genre_LOFI">Lo-fi</string>
+
+    <string name="recap6_name_GARUDA">The Garuda</string>
+    <string name="recap6_name_DRAGON">The Dragon</string>
+    <string name="recap6_name_OWL">The Owl</string>
+    <string name="recap6_name_ROOSTER">The Rooster</string>
+    <string name="recap6_name_BEE">The Bee</string>
+    <string name="recap6_name_ELEPHANT">The Elephant</string>
+    <string name="recap6_name_LION">The Lion</string>
+    <string name="recap6_name_DEER">The Deer</string>
+    <string name="recap6_name_DOLPHIN">The Dolphin</string>
+    <string name="recap6_name_BUTTERFLY">The Butterfly</string>
+    <string name="recap6_name_TURTLE">The Turtle</string>
+    <string name="recap6_name_CAT">The Cat</string>
+
+    <string-array name="recap6_traits_GARUDA"><item>Steadfast</item><item>Tough</item><item>Devoted</item></string-array>
+    <string-array name="recap6_traits_DRAGON"><item>Strong</item><item>Persistent</item><item>Tireless</item></string-array>
+    <string-array name="recap6_traits_OWL"><item>Calm</item><item>Perceptive</item><item>Night owl</item></string-array>
+    <string-array name="recap6_traits_ROOSTER"><item>Diligent</item><item>Cheerful</item><item>Early riser</item></string-array>
+    <string-array name="recap6_traits_BEE"><item>Focused</item><item>Hard-working</item><item>Productive</item></string-array>
+    <string-array name="recap6_traits_ELEPHANT"><item>Loyal</item><item>Warm</item><item>Never forgets</item></string-array>
+    <string-array name="recap6_traits_LION"><item>Brave</item><item>Upbeat</item><item>Full of energy</item></string-array>
+    <string-array name="recap6_traits_DEER"><item>Gentle</item><item>Calm</item><item>Deeply feeling</item></string-array>
+    <string-array name="recap6_traits_DOLPHIN"><item>Bright</item><item>Playful</item><item>Explorer</item></string-array>
+    <string-array name="recap6_traits_BUTTERFLY"><item>Curious</item><item>Free</item><item>Easily smitten</item></string-array>
+    <string-array name="recap6_traits_TURTLE"><item>Steady</item><item>Patient</item><item>Consistent</item></string-array>
+    <string-array name="recap6_traits_CAT"><item>Easygoing</item><item>Independent</item><item>Mood-led</item></string-array>
+
+    <string name="recap6_line_GARUDA">You come back to music almost every day. Your loyalty doesn\'t waver.</string>
+    <string name="recap6_line_DRAGON">Once you start, you can listen for hours without a break.</string>
+    <string name="recap6_line_OWL">You come alive while others sleep. Night is your time with music.</string>
+    <string name="recap6_line_ROOSTER">Your day starts with music. Mornings are your best time.</string>
+    <string name="recap6_line_BEE">Music keeps you company while you work and get things done.</string>
+    <string name="recap6_line_ELEPHANT">Once you like a song, you play it again and again. Your favourites never get old.</string>
+    <string name="recap6_line_LION">You pick songs full of energy that get you moving.</string>
+    <string name="recap6_line_DEER">You pick slow, deep songs. Music is where you rest.</string>
+    <string name="recap6_line_DOLPHIN">You roam across many genres and aren\'t afraid to try something new.</string>
+    <string name="recap6_line_BUTTERFLY">You hop from song to song, looking for new colours.</string>
+    <string name="recap6_line_TURTLE">A little at a time, but you hardly ever miss a day.</string>
+    <string name="recap6_line_CAT">You listen when you feel like it, no rules. Music follows your mood.</string>
+
+    <string name="recap6_why_night">%1$d%% of your listening between 9 PM and 4 AM</string>
+    <string name="recap6_why_morning">%1$d%% of your listening between 4 AM and 10 AM</string>
+    <string name="recap6_why_daytime">%1$d%% of your listening between 10 AM and 6 PM</string>
+    <plurals name="recap6_why_top_song">
+        <item quantity="one">%1$s played %2$d time</item>
+        <item quantity="other">%1$s played %2$d times</item>
+    </plurals>
+    <plurals name="recap6_why_repeats">
+        <item quantity="one">You played each song %1$d time on average</item>
+        <item quantity="other">You played each song %1$d times on average</item>
+    </plurals>
+    <plurals name="recap6_why_variety">
+        <item quantity="one">%1$d songs by %2$d artist</item>
+        <item quantity="other">%1$d songs by %2$d artists</item>
+    </plurals>
+    <plurals name="recap6_why_genres">
+        <item quantity="one">%1$d different genre</item>
+        <item quantity="other">%1$d different genres</item>
+    </plurals>
+    <string name="recap6_why_session">Your longest session: %1$s</string>
+    <string name="recap6_hours_minutes">%1$d h %2$d min</string>
+    <string name="recap6_why_days">Music on %1$d of %2$d days</string>
+    <string name="recap6_why_upbeat">%1$d%% of your listening was upbeat songs</string>
+    <string name="recap6_why_calm">%1$d%% of your listening was calm songs</string>
+    <string name="recap6_why_counts">%1$d songs in %2$d minutes</string>
+</resources>

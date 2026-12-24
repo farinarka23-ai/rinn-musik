@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- the 2x4 and 1x1 widgets need the adaptive layouts of Android 12 and newer -->
+    <bool name="widget_v31">false</bool>
+</resources>

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Auvalys" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <!-- Android 12+ system splash: the page colour, no icon, 200 ms (the in-app splash follows) -->
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/window</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@android:color/transparent</item>
+        <item name="android:windowSplashScreenAnimationDuration" tools:targetApi="31">200</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+    </style>
+    <!-- page colours of the Neutral theme (light here, dark in values-night) so the first frame matches the app -->
+    <color name="window">#FFF5F6F8</color>
+    <color name="accent">#FF0E1116</color>
+</resources>

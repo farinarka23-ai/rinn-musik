@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Resources that code looks up by name (fonts for the lyrics studio and the poster) or that only the manifest names:
+     the release resource shrinker must not drop them. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@font/*,@drawable/ic_launcher_*,@mipmap/ic_launcher*,@raw/dev_banner,@drawable/qris,@drawable/dapz_avatar" />

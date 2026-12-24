@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Public profile redesign, round b56 (FEATURES 41.9): the summary card, the quiet lines in place of a 0 -->
+<resources>
+    <string name="profile_stats_hidden">Stats aren\'t shared</string>
+    <string name="profile_stats_hidden_own">Your stats aren\'t shared</string>
+    <string name="profile_stats_empty">Nothing played yet</string>
+    <string name="profile_stats_empty_own">Play a song to start your streak</string>
+    <string name="profile_streak_out">Streak is out</string>
+    <string name="profile_period">30 days</string>
+    <plurals name="profile_unit_minutes">
+        <item quantity="one">minute</item>
+        <item quantity="other">minutes</item>
+    </plurals>
+    <plurals name="profile_unit_times">
+        <item quantity="one">time</item>
+        <item quantity="other">times</item>
+    </plurals>
+</resources>

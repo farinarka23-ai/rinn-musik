@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="polish_hub_look">Look</string>
+    <string name="polish_hub_lyrics">Lyrics and translation</string>
+    <string name="polish_hub_backup">Backup and import</string>
+    <string name="polish_hub_account">Account</string>
+    <string name="polish_more_pages">More</string>
+    <string name="polish_sign_in">Sign in</string>
+    <string name="polish_manage">Manage</string>
+    <string name="polish_connect">Connect</string>
+    <string name="polish_connected">Connected</string>
+    <string name="polish_lucky">Shuffle</string>
+    <string name="polish_now_playing_close">Close player</string>
+</resources>

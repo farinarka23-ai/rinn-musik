@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- the settings search; "Akun" is the label of the account block on the You tab -->
+    <string name="parity_hub_account">Akun</string>
+    <string name="parity_search_hint">Cari pengaturan</string>
+    <string name="parity_search_clear">Hapus pencarian</string>
+    <string name="parity_search_none">Tidak ada pengaturan yang cocok</string>
+    <string name="parity_search_none_hint">Coba kata lain, misalnya “lirik” atau “cache”.</string>
+    <string name="parity_group_youtube_music">YouTube Music</string>
+</resources>

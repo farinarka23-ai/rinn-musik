@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="start_list_unavailable">This playlist isn\'t available</string>
+    <string name="start_link_unknown">Can\'t open this link</string>
+    <string name="start_welcome_headline">Listen all you want.</string>
+    <string name="start_welcome_sign_in">Sign in with YouTube Music</string>
+    <string name="start_welcome_skip">Skip</string>
+    <string name="start_shortcut_search">Search</string>
+    <string name="start_shortcut_library">Library</string>
+    <string name="start_yt_title">Connect YouTube Music?</string>
+    <string name="start_yt_text">Bring your playlists and liked songs.</string>
+    <string name="start_yt_connect">Connect</string>
+</resources>

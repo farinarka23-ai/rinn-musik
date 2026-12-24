@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dengar Bersama rooms, round b57: a member's requests (at most 5 waiting, one per 5 s), the host's own playlists, the room's queue -->
+<resources>
+    <plurals name="live_b57_req_left">
+        <item quantity="one">%1$d request left</item>
+        <item quantity="other">%1$d requests left</item>
+    </plurals>
+    <plurals name="live_b57_req_wait">
+        <item quantity="one">Request again in %1$d second</item>
+        <item quantity="other">Request again in %1$d seconds</item>
+    </plurals>
+    <plurals name="live_b57_req_full">
+        <item quantity="one">You\'ve requested %1$d song. Wait for the host to pick.</item>
+        <item quantity="other">You\'ve requested %1$d songs. Wait for the host to pick.</item>
+    </plurals>
+    <string name="live_b57_req_no_answer">Request not sent. Try again.</string>
+
+    <string name="live_b57_from_playlist">Pick from a playlist</string>
+    <string name="live_b57_your_playlists">Your playlists</string>
+    <string name="live_b57_playlists_empty">No playlists yet</string>
+    <string name="live_b57_playlist_nothing">No songs to play together</string>
+    <string name="live_b57_play">Play</string>
+    <string name="live_b57_add_all">Add all</string>
+    <string name="live_b57_playing">Playing %1$s</string>
+    <plurals name="live_b57_added_all">
+        <item quantity="one">%1$d song added to Up next</item>
+        <item quantity="other">%1$d songs added to Up next</item>
+    </plurals>
+    <plurals name="live_b57_queue_full">
+        <item quantity="one">Up next is full. %1$d song at most.</item>
+        <item quantity="other">Up next is full. %1$d songs at most.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Obrolan umum and room chat: invites, profiles (FEATURES.md 41.6, docs/spec/DENGAR-BERSAMA-2.md 3.3) -->
+<resources>
+    <string name="live_chat_invite_send">Kirim undangan ruang</string>
+    <string name="live_chat_invite_to_global">Kirim ke Obrolan umum</string>
+    <string name="live_chat_invite_sent">Undangan terkirim</string>
+    <string name="live_chat_invite_failed">Undangan belum bisa dikirim</string>
+    <string name="live_chat_invite_ended">Ruang sudah berakhir</string>
+    <plurals name="live_chat_invite_listening">
+        <item quantity="other">%1$d mendengarkan</item>
+    </plurals>
+    <string name="live_chat_open_profile">Buka profil</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="local_title">Di ponsel</string>
+    <string name="local_permission_title">Izinkan akses musik</string>
+    <string name="local_permission_text">Putar lagu yang tersimpan di ponsel ini. File tidak dikirim ke mana pun.</string>
+    <string name="local_permission_refused">Akses musik ditolak. Izinkan di pengaturan aplikasi.</string>
+    <string name="local_permission_allow">Izinkan</string>
+    <string name="local_open_settings">Buka pengaturan</string>
+    <string name="local_settings_failed">Pengaturan tidak bisa dibuka</string>
+    <string name="local_scan_again">Pindai lagi</string>
+    <string name="local_scanning">Memindai (%1$d lagu)</string>
+    <string name="local_scan_failed">Gagal memindai. Coba lagi.</string>
+    <string name="local_scan_result">%1$d baru, %2$d dihapus</string>
+    <string name="local_empty">Tidak ada lagu di ponsel ini</string>
+    <string name="local_untitled">Tanpa judul</string>
+    <string name="local_unknown_artist">Artis tidak dikenal</string>
+</resources>

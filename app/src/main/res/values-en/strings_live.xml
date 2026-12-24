@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dengar Bersama and Obrolan umum (FEATURES.md 41, docs/spec/DENGAR-BERSAMA.md) -->
+<resources>
+    <string name="live_title">Dengar Bersama</string>
+    <string name="live_action">Listen together</string>
+    <string name="live_tab_rooms">Rooms</string>
+    <string name="live_tab_chat">Public chat</string>
+    <string name="live_create">Create a room</string>
+    <string name="live_join_code">Join with a code</string>
+    <string name="live_active">Active rooms</string>
+    <string name="live_active_empty">No active rooms yet.</string>
+    <string name="live_your_room">Your room</string>
+    <string name="live_room_default_name">%1$s\'s room</string>
+    <string name="live_pill">Dengar Bersama · %1$d</string>
+    <plurals name="live_listeners">
+        <item quantity="one">%1$d listener</item>
+        <item quantity="other">%1$d listeners</item>
+    </plurals>
+    <plurals name="live_online">
+        <item quantity="one">%1$d person online</item>
+        <item quantity="other">%1$d people online</item>
+    </plurals>
+    <string name="live_menu_rules">Chat rules</string>
+    <string name="live_menu_reports">Reports</string>
+
+    <string name="live_username_hint">username</string>
+    <string name="live_username_checking">Checking…</string>
+    <string name="live_username_short">At least 3 characters</string>
+    <string name="live_username_long">At most 20 characters</string>
+    <string name="live_username_chars">Only lowercase letters, numbers, _ and dots</string>
+    <string name="live_username_start">Must start with a letter or number</string>
+    <string name="live_username_dots">No two dots in a row</string>
+    <string name="live_username_end">Can\'t end with a dot</string>
+
+    <string name="live_rules_title">Chat rules</string>
+    <string name="live_rules_1">No online gambling or promotion.</string>
+    <string name="live_rules_2">No insults and nothing against ethnicity, religion or race.</string>
+    <string name="live_rules_3">No adult content.</string>
+    <string name="live_rules_4">No spam.</string>
+    <string name="live_rules_5">No sharing of personal data.</string>
+    <string name="live_rules_note">Messages that break the rules are removed, and the account can be muted or banned.</string>
+    <string name="live_rules_agree">I agree</string>
+
+    <string name="live_create_title">Create a room</string>
+    <string name="live_room_name">Room name</string>
+    <string name="live_room_public">Show in Active rooms</string>
+    <string name="live_room_control_all">Everyone can control the music</string>
+    <string name="live_room_suggest">Members can request songs</string>
+    <string name="live_create_button">Create</string>
+
+    <string name="live_join_question">Join room %1$s?</string>
+    <string name="live_join_message">Music on your phone will follow this room.</string>
+    <string name="live_join">Join</string>
+    <string name="live_code_hint">Room code</string>
+    <string name="live_scan_prompt">Point the camera at the room\'s QR code</string>
+
+    <string name="live_room_waiting">No song is playing yet</string>
+    <string name="live_catching_up">Catching up…</string>
+    <string name="live_unplayable">This song can\'t play on your phone</string>
+    <string name="live_left_sync">You stopped following the room</string>
+    <string name="live_follow_again">Follow again</string>
+    <string name="live_you_host">You control the music</string>
+    <string name="live_next">Up next</string>
+    <string name="live_next_empty">Nothing up next yet</string>
+    <string name="live_suggest">Request a song</string>
+    <string name="live_add_song">Add a song</string>
+    <string name="live_invite">Invite</string>
+    <string name="live_invite_title">Invite to the room</string>
+    <string name="live_invite_text">Listen with me on Rinn Musik: %1$s</string>
+    <string name="live_room_chat">Room chat</string>
+    <string name="live_leave">Leave</string>
+    <string name="live_leave_question">Leave this room?</string>
+    <string name="live_leave_host_message">The member who joined first becomes the host.</string>
+    <string name="live_host_menu_name">Room name</string>
+    <string name="live_host_menu_public">Show in Active rooms</string>
+    <string name="live_host_menu_control">Everyone can control the music</string>
+    <string name="live_host_menu_suggest">Members can request songs</string>
+    <string name="live_host_menu_auto">Auto-add suggestions</string>
+    <string name="live_host_menu_kick">Remove a member</string>
+    <string name="live_host_menu_code">New code</string>
+    <string name="live_host_menu_end">End the room</string>
+    <string name="live_end_question">End this room?</string>
+    <string name="live_end_message">Everyone will leave the room.</string>
+    <string name="live_end">End</string>
+    <string name="live_code_changed">New code created</string>
+    <string name="live_kick">Remove</string>
+    <string name="live_kick_question">Remove %1$s from the room?</string>
+    <string name="live_kick_message">They can\'t rejoin for 10 minutes.</string>
+    <string name="live_room_ended">The room has ended</string>
+    <string name="live_kicked">You were removed from the room</string>
+    <string name="live_not_in_room">You\'re not in a room.</string>
+    <string name="live_suggestions_title">Suggested songs</string>
+    <string name="live_suggestion_add">Add</string>
+    <string name="live_suggestion_skip">Ignore</string>
+    <string name="live_suggestion_added">%1$s added, suggested by %2$s</string>
+    <string name="live_suggested">Suggestion sent</string>
+    <string name="live_added">Added to the queue</string>
+    <string name="live_search_hint">Search songs</string>
+    <string name="live_search_empty">No results</string>
+    <string name="live_host_label">Host</string>
+
+    <string name="live_chat_hint">Write a message</string>
+    <string name="live_chat_send">Send</string>
+    <string name="live_chat_reply_to">Replying to @%1$s</string>
+    <string name="live_chat_empty">No messages yet.</string>
+    <string name="live_chat_connecting">Connecting…</string>
+    <string name="live_chat_bad_text">Messages can be 1–300 characters and up to 5 lines.</string>
+    <string name="live_time_yesterday">Yesterday %1$s</string>
+    <string name="live_msg_reply">Reply</string>
+    <string name="live_msg_copy">Copy</string>
+    <string name="live_msg_copied">Message copied</string>
+    <string name="live_msg_report">Report</string>
+    <string name="live_msg_block">Block @%1$s</string>
+    <string name="live_msg_delete">Delete message</string>
+    <string name="live_msg_mute">Mute for 1 day</string>
+    <string name="live_msg_ban_hour">Ban for 1 hour</string>
+    <string name="live_msg_ban_day">Ban for 1 day</string>
+    <string name="live_msg_ban_perm">Ban permanently</string>
+    <string name="live_report_title">Report message</string>
+    <string name="live_report_spam">Spam</string>
+    <string name="live_report_kasar">Offensive language</string>
+    <string name="live_report_judi">Gambling</string>
+    <string name="live_report_sara">Hate against a group</string>
+    <string name="live_report_porn">Pornography</string>
+    <string name="live_report_other">Other</string>
+    <string name="live_reported">Report sent</string>
+    <string name="live_blocked">@%1$s blocked</string>
+    <string name="live_block_question">Block @%1$s?</string>
+    <string name="live_block_message">You won\'t see their messages anymore.</string>
+    <string name="live_block">Block</string>
+    <string name="live_mod_done">Done</string>
+    <string name="live_reports_title">Reports</string>
+    <string name="live_reports_empty">No reports.</string>
+    <plurals name="live_report_count">
+        <item quantity="one">%1$d report</item>
+        <item quantity="other">%1$d reports</item>
+    </plurals>
+    <string name="live_report_clear">Dismiss</string>
+    <string name="live_admin">Admin</string>
+
+    <string name="live_err_need_username">Choose a username to continue</string>
+    <string name="live_err_not_found">Room not found</string>
+    <string name="live_err_forbidden">You can\'t join this room</string>
+    <string name="live_err_full">This room is full</string>
+    <string name="live_err_slow">Wait a moment before sending again</string>
+    <string name="live_err_rejected">Message rejected. Check the chat rules.</string>
+    <string name="live_err_banned">Your account is banned from chat</string>
+    <string name="live_err_muted">You\'re muted</string>
+    <string name="live_err_too_long">Message is too long</string>
+    <string name="live_err_replaced">This account is in use on another device</string>
+    <string name="live_err_busy">The server is full. Try again later.</string>
+    <string name="live_err_new_account">New accounts can join the public chat after 10 minutes</string>
+    <string name="live_err_suggest_off">The host turned off song requests</string>
+    <string name="live_report_hidden">Hidden</string>
+</resources>

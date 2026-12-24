@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Crash reports that reach the developer (docs/spec/UPDATE-CRASH.md section 1, FEATURES.md 34.3) -->
+<resources>
+    <!-- the alert of the crash screen -->
+    <string name="crash_ask_title">Send a report to the developer?</string>
+    <string name="crash_ask_message">What is sent: phone model, Android version, Rinn Musik version and the error text. No account, songs, messages or location.</string>
+    <string name="crash_ask_send">Send</string>
+    <string name="crash_ask_always">Always send</string>
+    <string name="crash_ask_no">Don\'t</string>
+    <string name="crash_status_sending">Sending report…</string>
+    <string name="crash_status_sent">Report sent</string>
+    <string name="crash_status_failed">Not sent yet. Try again</string>
+    <string name="crash_status_auto">Sent automatically. You can turn this off in Settings › Data › Crash reports.</string>
+
+    <!-- the buttons and the details row of the crash screen -->
+    <string name="crash_reopen">Open again</string>
+    <string name="crash_details_show">Show details</string>
+    <string name="crash_details_hide">Hide details</string>
+    <string name="crash_details_expanded">Expanded</string>
+    <string name="crash_details_collapsed">Collapsed</string>
+
+    <!-- the row on the Privacy page -->
+    <string name="crash_row_title">Crash reports</string>
+    <string name="crash_row_summary">Sent automatically: phone model, Android and Rinn Musik version, and the error text. No account, songs, messages or location.</string>
+    <string name="crash_mode_ask">Ask first</string>
+    <string name="crash_mode_always">Always send</string>
+    <string name="crash_mode_never">Never send</string>
+
+    <!-- the admin screen -->
+    <string name="crash_admin_title">Crash reports</string>
+    <string name="crash_admin_empty">No reports yet.</string>
+    <string name="crash_admin_forbidden">Only admins can open this.</string>
+    <string name="crash_admin_more">Load more</string>
+    <string name="crash_admin_gone">Report not found.</string>
+    <string name="crash_admin_copy">Copy</string>
+    <string name="crash_admin_copied">Copied</string>
+    <string name="crash_admin_delete">Delete</string>
+    <string name="crash_admin_delete_question">Delete this report?</string>
+    <string name="crash_admin_deleted">Report deleted</string>
+    <string name="crash_admin_first">First</string>
+    <string name="crash_admin_last">Last</string>
+    <string name="crash_admin_devices">Phones</string>
+    <string name="crash_admin_thread">Thread</string>
+    <plurals name="crash_admin_times">
+        <item quantity="one">%1$d time</item>
+        <item quantity="other">%1$d times</item>
+    </plurals>
+    <string name="crash_admin_export">Export</string>
+    <string name="crash_admin_export_txt">Text (.txt)</string>
+    <string name="crash_admin_export_json">JSON (.json)</string>
+    <string name="crash_admin_export_preparing">Preparing…</string>
+    <plurals name="crash_admin_export_progress">
+        <item quantity="one">%1$d report</item>
+        <item quantity="other">%1$d reports</item>
+    </plurals>
+    <string name="crash_admin_export_failed">Couldn\'t export. Try again.</string>
+</resources>

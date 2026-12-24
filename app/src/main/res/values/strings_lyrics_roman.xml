@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lyrics_roman_title">Romanisasi lirik</string>
+    <string name="lyrics_roman_as_main">Romanisasi sebagai baris utama</string>
+    <string name="lyrics_roman_per_line">Deteksi bahasa per baris</string>
+    <string name="lyrics_roman_languages">Bahasa</string>
+    <string name="lyrics_roman_all">Semua bahasa</string>
+    <string name="lyrics_roman_ja">Jepang</string>
+    <string name="lyrics_roman_ko">Korea</string>
+    <string name="lyrics_roman_zh">Tionghoa</string>
+    <string name="lyrics_roman_hi">Hindi</string>
+    <string name="lyrics_roman_pa">Punjabi</string>
+    <string name="lyrics_roman_uk">Ukraina</string>
+    <string name="lyrics_roman_ru">Rusia</string>
+    <string name="lyrics_roman_sr">Serbia</string>
+    <string name="lyrics_roman_bg">Bulgaria</string>
+    <string name="lyrics_roman_be">Belarus</string>
+    <string name="lyrics_roman_ky">Kirgiz</string>
+    <string name="lyrics_roman_mk">Makedonia</string>
+    <string name="lyrics_roman_options">Opsi</string>
+</resources>

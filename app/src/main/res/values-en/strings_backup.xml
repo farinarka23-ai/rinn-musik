@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_backup">Back up</string>
+    <string name="backup_restore">Restore</string>
+    <string name="backup_import_m3u">Import an M3U playlist</string>
+    <string name="backup_import_csv">Import a CSV playlist</string>
+    <string name="backup_no_picker">No app found to pick files</string>
+
+    <!-- backup -->
+    <string name="backup_working">Making a backup…</string>
+    <string name="backup_done">Backup saved</string>
+    <string name="backup_failed">Couldn\'t make the backup</string>
+
+    <!-- restore -->
+    <string name="backup_restore_title">Restore this backup?</string>
+    <string name="backup_restore_text">Your current data will be replaced with the backup, then the app restarts.</string>
+    <string name="backup_restore_confirm">Restore</string>
+    <string name="backup_checking">Checking the backup…</string>
+    <string name="backup_restoring">Restoring…</string>
+    <string name="backup_restoring_note">The app will restart</string>
+    <string name="backup_restore_invalid">This file isn\'t an Rinn Musik backup</string>
+    <string name="backup_restore_unreadable">Can\'t read the backup. Your current data is safe.</string>
+    <string name="backup_restore_newer">Update Rinn Musik to restore this backup. Your current data is safe.</string>
+    <string name="backup_restore_older">This backup is from an old version and can\'t be used. Your current data is safe.</string>
+    <string name="backup_restore_different">This backup doesn\'t match your version of Auvalys. Your current data is safe.</string>
+    <string name="backup_restore_failed">Couldn\'t restore the backup. Your current data is kept.</string>
+
+    <!-- imports -->
+    <string name="backup_reading">Reading the file…</string>
+    <string name="backup_file_unreadable">Can\'t read the file</string>
+    <string name="backup_csv_map_title">Choose CSV columns</string>
+    <string name="backup_csv_header">First row has column names</string>
+    <string name="backup_csv_artist_col">Artist column</string>
+    <string name="backup_csv_title_col">Title column</string>
+    <string name="backup_csv_url_col">YouTube URL column (optional)</string>
+    <string name="backup_csv_column">Column %1$d</string>
+    <string name="backup_csv_none">None</string>
+    <string name="backup_role_title">Title</string>
+    <string name="backup_role_artist">Artist</string>
+    <string name="backup_role_url">URL</string>
+    <string name="backup_continue">Continue</string>
+    <string name="backup_csv_empty">This file has no usable rows</string>
+    <string name="backup_converting">Importing CSV…</string>
+    <string name="backup_import_found_rows">%1$d songs from the file</string>
+    <string name="backup_finding">Finding songs on YouTube Music…</string>
+    <string name="backup_import_result">%1$d songs added, %2$d not found</string>
+    <string name="backup_import_liked_result">%1$d songs liked, %2$d not found</string>
+    <string name="backup_import_none_found">No songs found on YouTube Music</string>
+    <string name="backup_m3u_invalid">The file isn\'t valid or no songs matched</string>
+    <string name="backup_import_cancelled">Import cancelled</string>
+    <string name="backup_import_failed">Import failed. Try again.</string>
+
+    <!-- export -->
+    <string name="backup_export_title">Export playlist</string>
+    <string name="backup_export_csv">CSV</string>
+    <string name="backup_export_m3u">M3U</string>
+    <string name="backup_export_save">Save to Documents</string>
+    <string name="backup_export_share">Share</string>
+    <string name="backup_export_saved">Saved to %1$s</string>
+    <string name="backup_export_saved_app">Saved in the app folder (%1$s). This Android version can\'t save to Documents.</string>
+    <string name="backup_export_failed">Export failed</string>
+    <string name="backup_export_empty">This playlist is empty</string>
+    <string name="backup_restore_no_account">Sign-ins aren\'t restored.</string>
+</resources>

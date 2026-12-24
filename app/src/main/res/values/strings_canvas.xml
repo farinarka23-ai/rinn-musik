@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="id">
+    <string name="canvas_page_title">Sampul animasi</string>
+    <string name="canvas_enabled">Sampul animasi</string>
+    <string name="canvas_enabled_desc">Video pendek di atas sampul. Memakai lebih banyak data dan baterai.</string>
+    <string name="canvas_enabled_desc_weak">Video pendek di atas sampul. Memakai lebih banyak data dan baterai.\nTidak disarankan untuk ponsel ini.</string>
+    <string name="canvas_spotify">Sampul animasi dari Spotify</string>
+    <string name="canvas_spotify_hint">Hubungkan Spotify di tab Kamu</string>
+</resources>

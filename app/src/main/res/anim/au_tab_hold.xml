@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app stays in place (and on screen) while the sign-in page slides over it or away. -->
+<alpha xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="340"
+    android:fromAlpha="1"
+    android:toAlpha="1" />

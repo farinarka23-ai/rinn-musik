@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dengar Bersama rooms, round b57: the member strip that fits one row, "Members" (every member), roles -->
+<resources>
+    <string name="live_b57_you">You</string>
+    <string name="live_b57_member_you">%1$s (you)</string>
+    <string name="live_b57_role_control">Controls the music</string>
+    <string name="live_b57_members_title">Members</string>
+    <string name="live_b57_members_more">more</string>
+    <string name="live_b57_members_all">See all members</string>
+</resources>

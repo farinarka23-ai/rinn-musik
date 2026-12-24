@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Titik Temu (FEATURES.md 40, docs/spec/TITIK-TEMU.md) -->
+<resources>
+    <string name="temu_title">Titik Temu</string>
+    <string name="temu_create">Create a Titik Temu</string>
+    <string name="temu_join_code">Join with a code</string>
+    <string name="temu_empty">A daily mix from your taste and your friends\'.</string>
+    <string name="temu_match">%1$d%% match</string>
+    <string name="temu_bridge">Connecting song: %1$s</string>
+    <string name="temu_shared_line">The songs and artists you play most are shared with members.</string>
+    <string name="temu_continue">Continue</string>
+    <string name="temu_retry">Try again</string>
+    <string name="temu_offline_note">No connection. Showing the last saved data.</string>
+
+    <string name="temu_code_hint">Invite code</string>
+    <string name="temu_code_invalid">Invalid code</string>
+    <string name="temu_code_scan">Scan QR</string>
+    <string name="temu_camera_denied">Camera access denied. Type the code.</string>
+    <string name="temu_camera_failed">Couldn\'t open the camera. Type the code.</string>
+    <string name="temu_scan_prompt">Point the camera at a Titik Temu QR code</string>
+
+    <string name="temu_join_title">Join %1$s\'s Titik Temu?</string>
+    <string name="temu_join">Join</string>
+    <plurals name="temu_n_members">
+        <item quantity="one">%1$d member</item>
+        <item quantity="other">%1$d members</item>
+    </plurals>
+
+    <string name="temu_invite_title">Invite friends</string>
+    <string name="temu_invite_count">%1$d of %2$d members</string>
+    <string name="temu_invite_share">Share link</string>
+    <string name="temu_invite_copy">Copy code</string>
+    <string name="temu_invite_copied">Code copied</string>
+    <string name="temu_invite_text">Join my Titik Temu on Rinn Musik: %1$s</string>
+
+    <string name="temu_names_two">%1$s and %2$s</string>
+    <string name="temu_names_more">%1$s, %2$s, +%3$d</string>
+    <string name="temu_waiting_friends">Waiting for friends to join</string>
+    <string name="temu_waiting_data">No data yet from %1$s</string>
+    <string name="temu_not_enough">Play more songs to see the mix here.</string>
+
+    <string name="temu_menu_invite">Invite friends</string>
+    <string name="temu_menu_save">Save as playlist</string>
+    <string name="temu_menu_card">Share card</string>
+    <string name="temu_menu_members">Members</string>
+    <string name="temu_menu_leave">Leave Titik Temu</string>
+    <string name="temu_playlist_name">Titik Temu: %1$s</string>
+    <string name="temu_saved_playlist">Saved as a playlist</string>
+    <string name="temu_card_failed">Couldn\'t make the card</string>
+    <string name="temu_card_match">match</string>
+    <string name="temu_card_bridge">Connecting song</string>
+
+    <string name="temu_members_title">Members</string>
+    <string name="temu_member_you">%1$s (you)</string>
+    <string name="temu_no_data">No data yet</string>
+    <string name="temu_pair_match">%1$d%% match with you</string>
+
+    <string name="temu_leave_question">Leave this Titik Temu?</string>
+    <string name="temu_leave_message">You can rejoin with the invite code.</string>
+    <string name="temu_leave_last">You\'re the last member, so this Titik Temu will be deleted.</string>
+    <string name="temu_leave">Leave</string>
+
+    <string name="temu_settings_rename">Change name</string>
+
+    <string name="temu_err_code">Code not found</string>
+    <string name="temu_err_full">This Titik Temu is full</string>
+    <string name="temu_err_too_many">You\'re already in 20 Titik Temu</string>
+    <string name="temu_err_gone">This Titik Temu no longer exists</string>
+</resources>

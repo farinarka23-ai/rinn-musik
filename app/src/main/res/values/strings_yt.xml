@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared texts of the YouTube area (Home, Search, Explore, pages, You, account). -->
+<resources>
+    <string name="yt_back">Kembali</string>
+    <string name="yt_error_offline">Tidak ada koneksi internet</string>
+    <string name="yt_error_signin">Masuk lagi ke YouTube Music</string>
+    <string name="yt_error_not_found">Tidak ditemukan</string>
+    <string name="yt_error_busy">YouTube sedang sibuk. Tunggu sebentar, lalu coba lagi.</string>
+    <string name="yt_error_server">YouTube sedang bermasalah. Coba lagi nanti.</string>
+    <string name="yt_error_unplayable">Tidak bisa diputar</string>
+    <string name="yt_error_generic">Gagal memuat. Coba lagi.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_seek_back">-%1$d s</string>
+    <string name="core_seek_forward">+%1$d s</string>
+    <string name="core_playback_failed">Playback failed</string>
+    <string name="core_error_code">Code: %1$s</string>
+    <string name="core_error_line">Playback failed</string>
+    <string name="core_queue_removed_title">%1$s removed from the queue</string>
+    <string name="core_audio">Audio</string>
+    <string name="core_video">Video</string>
+    <string name="core_video_missing">No video for this song</string>
+    <string name="core_video_failed">Can\'t play the video. Switched to audio.</string>
+    <string name="core_resync">Sync again</string>
+</resources>

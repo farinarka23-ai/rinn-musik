@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Chord mode in the lyrics view -->
+    <string name="chord_toggle">Chords</string>
+    <string name="chord_title">Chords</string>
+    <string name="chord_key">Key: %1$s</string>
+    <string name="chord_original_key">Original: %1$s</string>
+    <string name="chord_transpose">Transpose</string>
+    <string name="chord_capo">Capo</string>
+    <string name="chord_capo_value">Capo %1$d</string>
+    <string name="chord_simplify">Simplify</string>
+    <string name="chord_analysing">Finding chords… %1$d%%</string>
+    <string name="chord_waiting">Waiting for the song to load…</string>
+    <string name="chord_saver">Data saver is on. Chords appear once the song loads.</string>
+    <string name="chord_no_cache">Turn on song cache to see chords.</string>
+    <string name="chord_unavailable">No chords yet</string>
+    <string name="chord_note">Chords may be off. Long press one to change it.</string>
+    <string name="chord_sounds">Sounds: %1$s</string>
+    <string name="chord_next">Next</string>
+    <string name="chord_none">No chord</string>
+    <string name="chord_edit_title">Change chord</string>
+    <string name="chord_edit_root">Root</string>
+    <string name="chord_edit_kind">Type</string>
+    <string name="chord_edit_auto">Automatic</string>
+    <string name="chord_cancel">Cancel</string>
+    <string name="chord_save">Save</string>
+    <string name="chord_minus">Lower</string>
+    <string name="chord_plus">Raise</string>
+    <string name="chord_easy_version">Easy version</string>
+    <string name="chord_original_version">Original</string>
+    <string name="chord_easy">Easy</string>
+    <string name="chord_original">Original</string>
+    <string name="chord_easy_missing">No easy version for this song</string>
+    <string name="chord_used">Chords used</string>
+    <string name="chord_intro">Intro</string>
+    <string name="chord_interlude">Int.</string>
+    <string name="chord_outro">Outro</string>
+    <string name="chord_music">Music</string>
+    <string name="chord_reff">Chorus</string>
+    <string name="chord_keyc">Key of C</string>
+    <string name="chord_keyc_version">No capo (key of C)</string>
+    <string name="chord_keyc_note">Doesn\'t match the recording\'s pitch.</string>
+</resources>

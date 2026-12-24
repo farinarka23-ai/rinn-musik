@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Full player, round b58: the quality of the playing song (the label under the seek bar and its sheet) -->
+<resources>
+    <string name="quality_title">Kualitas audio</string>
+    <string name="quality_open">Lihat kualitas audio</string>
+    <string name="quality_compression">Kompresi</string>
+    <string name="quality_lossy">Lossy</string>
+    <string name="quality_lossless">Lossless</string>
+    <string name="quality_uncompressed">Tanpa kompresi</string>
+    <string name="quality_source">Sumber</string>
+    <string name="quality_source_youtube">YouTube</string>
+    <string name="quality_source_other_upload">YouTube, unggahan resmi lain</string>
+    <string name="quality_source_download">Unduhan</string>
+    <string name="quality_source_cache">Diputar dari cache</string>
+    <string name="quality_source_phone">File di ponsel</string>
+    <string name="quality_bitrate_average">Rata-rata dari ukuran file</string>
+    <string name="quality_bitrate_header">Tertulis di file</string>
+    <string name="quality_bitrate_declared">Menurut YouTube</string>
+    <string name="quality_saver_on">Hemat data aktif</string>
+    <string name="quality_hint_best">Kualitas tertinggi dari sumber ini.</string>
+    <string name="quality_hint_higher">Ada kualitas lebih tinggi. Pilih Tinggi di Pengaturan.</string>
+    <string name="quality_hint_cache">Lagu dari cache tetap dalam kualitas saat disimpan.</string>
+    <string name="quality_hint_lossless">File lossless. Tidak ada data suara yang dibuang.</string>
+</resources>

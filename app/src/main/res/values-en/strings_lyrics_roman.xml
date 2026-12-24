@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lyrics_roman_title">Lyrics romanization</string>
+    <string name="lyrics_roman_as_main">Romanization as the main line</string>
+    <string name="lyrics_roman_per_line">Detect language per line</string>
+    <string name="lyrics_roman_languages">Languages</string>
+    <string name="lyrics_roman_all">All languages</string>
+    <string name="lyrics_roman_ja">Japanese</string>
+    <string name="lyrics_roman_ko">Korean</string>
+    <string name="lyrics_roman_zh">Chinese</string>
+    <string name="lyrics_roman_hi">Hindi</string>
+    <string name="lyrics_roman_pa">Punjabi</string>
+    <string name="lyrics_roman_uk">Ukrainian</string>
+    <string name="lyrics_roman_ru">Russian</string>
+    <string name="lyrics_roman_sr">Serbian</string>
+    <string name="lyrics_roman_bg">Bulgarian</string>
+    <string name="lyrics_roman_be">Belarusian</string>
+    <string name="lyrics_roman_ky">Kyrgyz</string>
+    <string name="lyrics_roman_mk">Macedonian</string>
+    <string name="lyrics_roman_options">Options</string>
+</resources>

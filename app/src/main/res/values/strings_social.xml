@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app's own server identity, shared by Titik Temu and later Listen Together (feature/social) -->
+<resources>
+    <string name="social_name_hint">Nama</string>
+    <string name="social_err_offline">Tidak ada koneksi internet</string>
+    <string name="social_err_identity">Akun tidak ditemukan. Masuk lagi.</string>
+    <string name="social_err_later">Terjadi kesalahan. Coba lagi nanti.</string>
+    <string name="social_err_name">Nama tidak bisa dipakai</string>
+    <string name="social_err_username_taken">Username sudah dipakai</string>
+    <string name="social_err_username_reserved">Username ini tidak boleh dipakai</string>
+    <string name="social_err_username_too_soon">Username hanya bisa diganti sekali dalam 30 hari</string>
+    <string name="social_err_username_invalid">Username tidak valid</string>
+    <string name="social_err_need_account">Masuk ke Akun Rinn Musik untuk lanjut</string>
+</resources>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Album, artist and online playlist pages (ui/screens/pages). -->
+<resources>
+    <string name="pages_back">Kembali</string>
+    <string name="pages_play">Putar</string>
+    <string name="pages_pause">Jeda</string>
+    <string name="pages_shuffle">Acak</string>
+    <string name="pages_radio">Radio</string>
+    <string name="pages_more">Lainnya</string>
+    <string name="pages_search">Cari</string>
+    <string name="pages_search_hint">Cari di daftar ini</string>
+    <string name="pages_clear">Hapus teks</string>
+    <string name="pages_close">Tutup</string>
+    <string name="pages_select_all">Pilih semua</string>
+    <plurals name="pages_selected">
+        <item quantity="one">%1$d dipilih</item>
+        <item quantity="other">%1$d dipilih</item>
+    </plurals>
+    <string name="pages_play_next">Putar berikutnya</string>
+    <string name="pages_add_to_queue">Tambah ke antrean</string>
+    <plurals name="pages_msg_play_next">
+        <item quantity="one">%1$d lagu akan diputar berikutnya</item>
+        <item quantity="other">%1$d lagu akan diputar berikutnya</item>
+    </plurals>
+    <plurals name="pages_msg_queue">
+        <item quantity="one">%1$d lagu ditambahkan ke antrean</item>
+        <item quantity="other">%1$d lagu ditambahkan ke antrean</item>
+    </plurals>
+    <string name="pages_player_not_ready">Pemutar belum siap. Coba lagi.</string>
+    <string name="pages_nothing_to_play">Tidak ada lagu untuk diputar</string>
+    <plurals name="pages_songs">
+        <item quantity="one">%1$d lagu</item>
+        <item quantity="other">%1$d lagu</item>
+    </plurals>
+    <plurals name="pages_albums">
+        <item quantity="one">%1$d album</item>
+        <item quantity="other">%1$d album</item>
+    </plurals>
+    <string name="pages_minutes">%1$d menit</string>
+    <string name="pages_hours_minutes">%1$d jam %2$d menit</string>
+    <string name="pages_save_library">Tambah ke Pustaka</string>
+    <string name="pages_remove_library">Hapus dari Pustaka</string>
+    <string name="pages_saved">Ditambahkan ke Pustaka</string>
+    <string name="pages_removed">Dihapus dari Pustaka</string>
+    <string name="pages_liked">Disukai</string>
+    <string name="pages_downloaded">Diunduh</string>
+    <string name="pages_in_library">Ada di Pustaka</string>
+    <string name="pages_empty_list">Playlist ini kosong</string>
+    <string name="pages_no_match">Tidak ada hasil</string>
+    <string name="pages_more_failed">Sebagian lagu gagal dimuat</string>
+    <string name="pages_other_versions">Versi lainnya</string>
+    <string name="pages_unknown_artist">Artis tidak dikenal</string>
+    <string name="pages_album_empty">Album ini kosong</string>
+    <string name="pages_subscribe">Ikuti</string>
+    <string name="pages_subscribed">Mengikuti</string>
+    <string name="pages_about">Tentang</string>
+    <string name="pages_subscribers">%1$s</string>
+    <string name="pages_copy_link">Salin tautan</string>
+    <string name="pages_link_copied">Tautan disalin</string>
+    <string name="pages_view_library">Lihat di Pustaka</string>
+    <string name="pages_view_online">Lihat online</string>
+    <string name="pages_play_all">Putar semua</string>
+    <string name="pages_library_songs">Lagu</string>
+    <string name="pages_library_albums">Album</string>
+    <string name="pages_artist_no_library">Belum ada lagu artis ini di Pustaka</string>
+    <string name="pages_sort_added">Tanggal ditambahkan</string>
+    <string name="pages_sort_name">Nama</string>
+    <string name="pages_sort_play_time">Waktu putar</string>
+    <string name="pages_sort_order">Ubah urutan</string>
+    <string name="pages_nothing_here">Tidak ada apa pun di sini</string>
+</resources>

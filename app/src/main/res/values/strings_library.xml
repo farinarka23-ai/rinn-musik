@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- common -->
+    <string name="library_title">Pustaka</string>
+    <string name="library_back">Kembali</string>
+    <string name="library_more">Lainnya</string>
+    <string name="library_play">Putar</string>
+    <string name="library_pause">Jeda</string>
+    <string name="library_shuffle">Acak</string>
+    <string name="library_ok">Oke</string>
+    <string name="library_cancel">Batal</string>
+    <string name="library_close">Tutup</string>
+    <string name="library_search">Cari</string>
+    <string name="library_close_search">Tutup pencarian</string>
+    <string name="library_search_hint">Cari di Pustaka…</string>
+    <string name="library_no_results">Tidak ada hasil</string>
+    <string name="library_sort_desc">Urutan menurun</string>
+    <string name="library_sort_asc">Urutan menaik</string>
+    <string name="library_selection_close">Selesai memilih</string>
+    <string name="library_selected_n">%1$d dipilih</string>
+    <string name="library_select_all">Pilih semua</string>
+    <string name="library_length_hm">%1$d jam %2$d mnt</string>
+    <string name="library_length_m">%1$d mnt</string>
+    <string name="library_length_s">%1$d dtk</string>
+    <string name="library_grid">Tampilan kisi</string>
+    <string name="library_list">Tampilan daftar</string>
+
+    <!-- messages -->
+    <string name="library_msg_play_next">Akan diputar berikutnya</string>
+    <string name="library_msg_play_next_n">%1$d lagu akan diputar berikutnya</string>
+    <string name="library_msg_queued">Ditambahkan ke antrean</string>
+    <string name="library_msg_queued_n">%1$d lagu ditambahkan ke antrean</string>
+    <string name="library_msg_player_not_ready">Pemutar belum siap. Coba lagi.</string>
+    <string name="library_msg_load_failed">Gagal memuat. Coba lagi.</string>
+    <string name="library_msg_wait">Tunggu sebentar</string>
+    <string name="library_msg_copied">Disalin</string>
+    <string name="library_msg_no_connection">Tidak ada koneksi</string>
+
+    <!-- tabs -->
+    <string name="library_tab_all">Semua</string>
+    <string name="library_tab_playlists">Playlist</string>
+    <string name="library_tab_songs">Lagu</string>
+    <string name="library_tab_albums">Album</string>
+    <string name="library_tab_artists">Artis</string>
+    <string name="library_tab_podcasts">Podcast</string>
+
+    <!-- sorting -->
+    <string name="library_sort_added">Tanggal ditambahkan</string>
+    <string name="library_sort_name">Nama</string>
+    <string name="library_sort_updated">Tanggal diperbarui</string>
+    <string name="library_sort_count">Jumlah lagu</string>
+    <string name="library_sort_artist">Artis</string>
+    <string name="library_sort_play_time">Waktu putar</string>
+    <string name="library_sort_year">Tahun</string>
+    <string name="library_sort_length">Durasi</string>
+    <string name="library_sort_custom">Urutan khusus</string>
+
+    <!-- filters -->
+    <string name="library_filter_liked">Disukai</string>
+    <string name="library_filter_library">Pustaka</string>
+    <string name="library_filter_uploaded">Diunggah</string>
+    <string name="library_filter_downloaded">Diunduh</string>
+    <string name="library_filter_episodes">Episode</string>
+    <string name="library_filter_channels">Saluran</string>
+
+    <!-- counts -->
+    <plurals name="library_n_songs">
+        <item quantity="other">%1$d lagu</item>
+    </plurals>
+    <plurals name="library_n_playlists">
+        <item quantity="other">%1$d playlist</item>
+    </plurals>
+    <plurals name="library_n_albums">
+        <item quantity="other">%1$d album</item>
+    </plurals>
+    <plurals name="library_n_artists">
+        <item quantity="other">%1$d artis</item>
+    </plurals>
+    <plurals name="library_n_episodes">
+        <item quantity="other">%1$d episode</item>
+    </plurals>
+    <plurals name="library_n_channels">
+        <item quantity="other">%1$d saluran</item>
+    </plurals>
+
+    <!-- collections -->
+    <string name="library_collections">Koleksi</string>
+    <string name="library_liked_songs">Disukai</string>
+    <string name="library_downloaded_songs">Diunduh</string>
+    <string name="library_cached_songs">Tersimpan di cache</string>
+    <string name="library_on_device">Di ponsel</string>
+    <string name="library_my_top">Top %1$d kamu</string>
+    <string name="library_uploaded_songs">Diunggah</string>
+    <string name="library_episodes_later">Episode untuk nanti</string>
+    <string name="library_auto_n_episodes">Playlist otomatis • %1$d episode</string>
+    <string name="library_new_episodes">Episode baru</string>
+
+    <!-- library screen -->
+    <plurals name="library_n_items">
+        <item quantity="other">%1$d item</item>
+    </plurals>
+    <string name="library_all_songs">Semua lagu</string>
+    <string name="library_searched_songs">Lagu yang dicari</string>
+    <string name="library_downloaded_episodes">Episode yang diunduh</string>
+    <string name="library_empty_playlists">Belum ada playlist</string>
+    <string name="library_empty_songs">Belum ada lagu di sini</string>
+    <string name="library_empty_albums">Belum ada album</string>
+    <string name="library_empty_artists">Belum ada artis</string>
+    <string name="library_empty_podcasts">Podcast yang kamu simpan akan muncul di sini</string>
+    <string name="library_empty_channels">Belum ada saluran yang diikuti</string>
+    <string name="library_empty_episodes">Belum ada episode yang diunduh</string>
+
+    <!-- settings page -->
+    <string name="library_settings_title">Pustaka</string>
+    <string name="library_set_section_look">Tampilan</string>
+    <string name="library_set_section_playlists">Playlist</string>
+    <string name="library_set_section_collections">Koleksi</string>
+    <string name="library_set_default_tab">Tab awal Pustaka</string>
+    <string name="library_set_grid_size">Ukuran kisi</string>
+    <string name="library_grid_big">Besar</string>
+    <string name="library_grid_small">Kecil</string>
+    <string name="library_set_swipe_remove">Geser untuk menghapus dari playlist</string>
+    <string name="library_set_add_position">Posisi lagu baru di playlist</string>
+    <string name="library_add_beginning">Awal playlist</string>
+    <string name="library_add_end">Akhir playlist</string>
+    <string name="library_set_top_length">Jumlah lagu di Top kamu</string>
+    <string name="library_save">Simpan</string>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Music alarm (Suara dan pemutaran > Alarm) -->
+    <string name="playback_alarm_group">Alarm</string>
+    <string name="playback_alarm_add">Tambah alarm</string>
+    <string name="playback_alarm_empty">Belum ada alarm. Bangun dengan playlist kamu.</string>
+    <string name="playback_alarm_row_desc">%1$s • %2$s</string>
+    <string name="playback_alarm_random">Acak</string>
+    <string name="playback_alarm_in_order">Berurutan</string>
+    <string name="playback_alarm_next">Berikutnya: %1$s</string>
+    <string name="playback_alarm_day_time">%1$s, %2$s</string>
+    <string name="playback_alarm_not_scheduled">Tidak dijadwalkan</string>
+    <string name="playback_alarm_new">Alarm baru</string>
+    <string name="playback_alarm_edit">Ubah alarm</string>
+    <string name="playback_alarm_enable">Alarm aktif</string>
+    <string name="playback_alarm_time">Waktu alarm</string>
+    <string name="playback_alarm_same_time">Sudah ada alarm di jam ini. Pilih jam lain.</string>
+    <string name="playback_alarm_playlist">Playlist</string>
+    <string name="playback_alarm_choose_playlist">Pilih playlist</string>
+    <string name="playback_alarm_no_playlists">Belum ada playlist. Buat dulu di Pustaka.</string>
+    <plurals name="playback_alarm_songs">
+        <item quantity="other">%d lagu</item>
+    </plurals>
+    <string name="playback_alarm_random_song">Mulai dari lagu acak</string>
+    <string name="playback_alarm_save">Simpan</string>
+    <string name="playback_alarm_cancel">Batal</string>
+    <string name="playback_alarm_ok">Oke</string>
+    <string name="playback_alarm_exact">Izinkan alarm tepat waktu</string>
+    <string name="playback_alarm_battery">Optimalisasi baterai</string>
+    <string name="playback_alarm_battery_desc">Matikan agar alarm berbunyi tepat waktu</string>
+    <string name="playback_alarm_cannot_open">Pengaturan ini tidak bisa dibuka</string>
+    <string name="playback_alarm_switched_off">Alarm %1$s dimatikan. Playlist-nya kosong atau sudah dihapus.</string>
+
+    <!-- Automatic sleep timer schedule -->
+    <string name="playback_sleep_schedule_daily">Setiap hari</string>
+    <string name="playback_sleep_schedule_week">Hari kerja / Akhir pekan</string>
+    <string name="playback_sleep_schedule_custom">Kustom</string>
+    <string name="playback_sleep_schedule_weekdays">Senin hingga Jumat</string>
+    <string name="playback_sleep_schedule_weekends">Sabtu hingga Minggu</string>
+    <string name="playback_sleep_schedule_start">Waktu mulai</string>
+    <string name="playback_sleep_schedule_end">Waktu selesai</string>
+    <string name="playback_sleep_schedule_no_days">Pilih minimal satu hari</string>
+    <string name="playback_sleep_schedule_cancel">Batal</string>
+    <string name="playback_sleep_schedule_summary">%1$s, %2$s</string>
+    <string name="playback_sleep_schedule_summary_week">Hari kerja %1$s, akhir pekan %2$s</string>
+    <string name="playback_alarm_off_title">%1$s (Nonaktif)</string>
+    <string name="playback_alarm_delete_a11y">Hapus alarm</string>
+    <string name="playback_alarm_time_button">Waktu: %1$s</string>
+</resources>

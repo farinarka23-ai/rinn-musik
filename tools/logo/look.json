@@ -1,0 +1,11 @@
+{
+  "about": "The ONE place for the Auvalys mark's colours (variant A, plain: one flat colour, no gradient, glow or light on the mark). After editing run: python -I tools/logo/make_icons.py (writes the drawables and ui/components/AuvalysMarkLook.kt).",
+  "mark": {"onDark": "#FFFFFF", "onLight": "#1A1A1A"},
+  "tile": {
+    "top": "#1C1C1E",
+    "bottom": "#0B0B0C",
+    "rim": [[0, "#FFFFFF", 0.22], [0.25, "#FFFFFF", 0.05], [1, "#FFFFFF", 0.03]],
+    "rimWidth": 10,
+    "topLight": 0.12
+  }
+}

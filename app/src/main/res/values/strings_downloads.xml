@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloads_section_song_cache">Cache lagu</string>
+    <string name="downloads_section_image_cache">Cache gambar</string>
+
+    <string name="downloads_downloaded_songs">Lagu yang diunduh</string>
+    <string name="downloads_clear_all">Hapus semua unduhan</string>
+    <string name="downloads_clear_all_question">Lagu tetap ada di Pustaka.</string>
+
+    <string name="downloads_cache_enabled">Pakai cache lagu</string>
+    <string name="downloads_cache_max">Batas cache lagu</string>
+    <string name="downloads_cache_clear">Hapus cache lagu</string>
+    <string name="downloads_cache_clear_question">Unduhan tidak ikut dihapus.</string>
+
+    <string name="downloads_image_max">Batas cache gambar</string>
+    <string name="downloads_image_clear">Hapus cache gambar</string>
+    <string name="downloads_image_clear_question">Sampul lagu yang diunduh tidak ikut dihapus.</string>
+
+    <string name="downloads_lower_title">Turunkan batas?</string>
+    <string name="downloads_lower_song_text">Cache lagu memakai %1$s. Sebagian akan dihapus.</string>
+    <string name="downloads_lower_image_text">Cache gambar memakai %1$s. Sebagian akan dihapus.</string>
+    <string name="downloads_continue">Lanjutkan</string>
+
+    <string name="downloads_size_off">Mati</string>
+    <string name="downloads_size_unlimited">Tanpa batas</string>
+
+    <string name="downloads_channel">Unduhan</string>
+    <string name="downloads_notification_text">Untuk diputar tanpa internet</string>
+    <plurals name="downloads_notification_n_songs">
+        <item quantity="other">Mengunduh %1$d lagu</item>
+    </plurals>
+    <string name="downloads_cancel">Batal</string>
+    <string name="downloads_msg_damaged">Unduhan rusak. Lagu diputar dari internet dan diunduh ulang.</string>
+
+    <!-- b63: sebelumnya unduhan yang gagal diam saja, tidak ada pesan apa pun -->
+    <string name="downloads_toast_failed">\"%1$s\" gagal diunduh: %2$s</string>
+    <plurals name="downloads_toast_failed_many">
+        <item quantity="other">%1$d lagu gagal diunduh. Ketuk lagunya untuk coba lagi.</item>
+    </plurals>
+    <string name="downloads_reason_unavailable">lagu ini tidak tersedia</string>
+    <string name="downloads_reason_corrupt">file yang diunduh rusak</string>
+    <string name="downloads_reason_storage">penyimpanan ponsel penuh</string>
+    <string name="downloads_reason_blocked">alamat lagu ditolak server</string>
+    <string name="downloads_reason_network">koneksi terputus</string>
+    <string name="downloads_reason_generic">coba lagi</string>
+
+    <string name="downloads_save_needs_android10">Perlu Android 10 atau yang lebih baru</string>
+    <string name="downloads_save_failed">Gagal menyimpan lagu. Coba lagi.</string>
+    <string name="downloads_saved_to">Disimpan di %1$s</string>
+</resources>

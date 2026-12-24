@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spotify_title">Spotify</string>
+    <string name="spotify_connect_title">Connect Spotify</string>
+    <string name="spotify_connect_subtitle">Bring your Spotify playlists to Rinn Musik</string>
+    <string name="spotify_benefit_library">Playlists and Liked Songs in your Library</string>
+    <string name="spotify_benefit_youtube">Plays through YouTube Music</string>
+    <string name="spotify_benefit_canvas">Animated covers from Spotify</string>
+    <string name="spotify_connect">Connect</string>
+    <string name="spotify_privacy">Your Spotify sign-in stays only on this phone.</string>
+    <string name="spotify_connected">Connected</string>
+    <string name="spotify_connected_as">Connected as %1$s</string>
+    <string name="spotify_disconnect">Disconnect</string>
+    <string name="spotify_disconnect_title">Disconnect Spotify?</string>
+    <string name="spotify_disconnect_text">Spotify playlists disappear from the Library. Playlists you saved stay.</string>
+    <string name="spotify_cancel">Cancel</string>
+    <string name="spotify_open_library">Open Spotify playlists</string>
+
+    <string name="spotify_signin_title">Sign in to Spotify</string>
+    <string name="spotify_signin_opening">Opening the sign-in page</string>
+    <string name="spotify_signin_privacy">This is Spotify\'s official page. Rinn Musik never sees your password.</string>
+    <string name="spotify_signin_offline">No connection</string>
+    <string name="spotify_signin_connecting">Connecting</string>
+    <string name="spotify_signin_store_failed">Couldn\'t save your sign-in. Try again.</string>
+
+    <string name="spotify_liked_songs">Liked Songs</string>
+    <string name="spotify_liked_suffix">%1$s (Spotify)</string>
+    <string name="spotify_library_empty">No playlists</string>
+
+    <string name="spotify_error_expired">Spotify sign-in expired</string>
+    <string name="spotify_error_expired_action">Connect again</string>
+    <string name="spotify_error_signin">Couldn\'t sign in to Spotify</string>
+    <string name="spotify_error_busy">Spotify is busy</string>
+    <string name="spotify_error_changed">Spotify changed its service</string>
+    <string name="spotify_error_offline">No connection</string>
+    <string name="spotify_error_failed">Couldn\'t load</string>
+    <string name="spotify_retry">Try again</string>
+
+    <plurals name="spotify_song_count">
+        <item quantity="one">%d song</item>
+        <item quantity="other">%d songs</item>
+    </plurals>
+    <string name="spotify_matching">Matching %1$d of %2$d</string>
+    <string name="spotify_not_found_count">%1$d not found</string>
+    <string name="spotify_match_again">Match again</string>
+    <string name="spotify_only_first">Showing the first %1$d songs</string>
+    <string name="spotify_play">Play</string>
+    <string name="spotify_shuffle">Shuffle</string>
+    <string name="spotify_save">Save to Library</string>
+    <string name="spotify_saving">Saving</string>
+    <string name="spotify_open_in_library">Open in Library</string>
+    <string name="spotify_saved">Saved to Library</string>
+    <string name="spotify_save_failed">Couldn\'t save. Try again.</string>
+    <string name="spotify_playlist_empty">This playlist is empty</string>
+    <string name="spotify_row_not_found">Not found on YouTube Music</string>
+    <string name="spotify_back">Close</string>
+    <string name="spotify_tile_pitch">Bring your playlists</string>
+    <string name="spotify_signin_offline_text">Check your connection, then try again.</string>
+</resources>

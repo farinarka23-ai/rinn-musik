@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    The network rules of the app, written out (security audit SEC-13, first part). They are what an app built for Android
+    9 and newer gets by default, so nothing changes for the user; what changes is that the rule is in the code and no
+    library or later edit can switch it off by accident:
+    - no cleartext (http, ws) to any host, also not to a LAN address;
+    - only the certificate authorities of the system are trusted, never one the user (or a malicious app or an interception
+      tool) installed.
+    There are NO pins here on purpose: a wrong pin locks every phone out of the server, and out of the update that would
+    fix it. Pinning needs its own rollout (two hosts, so the update host is never pinned).
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

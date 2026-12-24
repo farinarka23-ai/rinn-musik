@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Full player, round b58: the quality of the playing song (the label under the seek bar and its sheet) -->
+<resources>
+    <string name="quality_title">Audio quality</string>
+    <string name="quality_open">Show audio quality</string>
+    <string name="quality_compression">Compression</string>
+    <string name="quality_lossy">Lossy</string>
+    <string name="quality_lossless">Lossless</string>
+    <string name="quality_uncompressed">Uncompressed</string>
+    <string name="quality_source">Source</string>
+    <string name="quality_source_youtube">YouTube</string>
+    <string name="quality_source_other_upload">YouTube, another official upload</string>
+    <string name="quality_source_download">Download</string>
+    <string name="quality_source_cache">Played from the cache</string>
+    <string name="quality_source_phone">File on this phone</string>
+    <string name="quality_bitrate_average">Average from the file size</string>
+    <string name="quality_bitrate_header">Written in the file</string>
+    <string name="quality_bitrate_declared">As YouTube states</string>
+    <string name="quality_saver_on">Data saver is on</string>
+    <string name="quality_hint_best">The highest quality this source offers.</string>
+    <string name="quality_hint_higher">Higher quality is available. Choose High in Settings.</string>
+    <string name="quality_hint_cache">A cached song keeps the quality it was saved in.</string>
+    <string name="quality_hint_lossless">Lossless file. No sound data is thrown away.</string>
+</resources>

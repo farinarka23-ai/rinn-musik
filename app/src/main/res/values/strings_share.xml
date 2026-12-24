@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_song_card">Bagikan kartu lagu</string>
+    <string name="share_sheet_title">Bagikan gambar</string>
+    <string name="share_failed">Gagal membuat gambar. Coba lagi.</string>
+    <string name="share_streak_heading">STREAK MENDENGARKAN</string>
+    <string name="share_days_in_a_row">hari berturut-turut</string>
+    <string name="share_longest">TERPANJANG</string>
+    <string name="share_days_listened">HARI MENDENGARKAN</string>
+    <string name="share_recap_heading">AUVALYS RECAP</string>
+    <plurals name="share_minutes_songs">
+        <item quantity="other">menit mendengarkan, %d lagu</item>
+    </plurals>
+    <string name="share_top_songs">Lagu teratas</string>
+    <string name="share_top_artists">Artis teratas</string>
+    <string name="share_minutes_short">%d menit</string>
+</resources>

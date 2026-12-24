@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Public profile v3, round b57 (FEATURES 41.9): the streak and the figures as calm rows -->
+<resources>
+    <string name="profile_b57_streak">Streak</string>
+    <string name="profile_b57_month">Last 30 days</string>
+    <plurals name="profile_b57_unit_days">
+        <item quantity="one">day</item>
+        <item quantity="other">days</item>
+    </plurals>
+</resources>

@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- tabs -->
+    <string name="look_tab_home">Home</string>
+    <string name="look_tab_search">Search</string>
+    <string name="look_tab_library">Library</string>
+    <string name="look_tab_you">You</string>
+
+    <!-- common -->
+    <string name="look_ok">OK</string>
+    <string name="look_cancel">Cancel</string>
+    <string name="look_clear">Clear</string>
+    <string name="look_cleared">Cleared</string>
+    <string name="look_reset">Reset</string>
+    <string name="look_undo">Undo</string>
+    <string name="look_copy">Copy</string>
+    <string name="look_copied">Copied</string>
+    <string name="look_share">Share</string>
+    <string name="look_more">More</string>
+    <string name="look_more_actions">More actions</string>
+    <string name="look_open_failed">Can\'t open</string>
+    <string name="look_page_missing">This page isn\'t available yet</string>
+    <string name="look_system_default">System default</string>
+
+    <!-- player -->
+    <string name="look_like">Like</string>
+    <string name="look_like_all">Like all</string>
+    <string name="look_unlike_all">Unlike all</string>
+    <string name="look_next">Next</string>
+    <string name="look_previous">Previous</string>
+    <string name="look_play_pause">Play or pause</string>
+    <string name="look_repeat">Repeat</string>
+    <string name="look_lyrics">Lyrics</string>
+    <string name="look_close_player">Close player</string>
+    <string name="look_player_menu">Player menu</string>
+    <string name="look_player_error_short">Playback failed</string>
+    <string name="look_mute">Mute</string>
+    <string name="look_output_device">Output device</string>
+    <string name="look_start_radio">Start radio</string>
+    <string name="look_starting_radio">Starting radio</string>
+    <string name="look_copy_link">Copy link</string>
+    <string name="look_system_equalizer">System equalizer</string>
+    <string name="look_tempo_pitch">Tempo and pitch</string>
+    <string name="look_tempo_value">Tempo: %1$sx</string>
+    <string name="look_pitch_value">Pitch: %1$s semitones</string>
+    <string name="look_skip">Skip</string>
+    <string name="look_error_failed">Playback failed</string>
+    <string name="look_error_no_connection">No internet connection</string>
+    <string name="look_error_offline_hint">No connection. Songs you downloaded still play.</string>
+    <string name="look_error_login_hint">Explicit songs play better when you are signed in to YouTube Music.</string>
+    <string name="look_error_unavailable_hint">This video can\'t be played at the moment. Retry or pick another song.</string>
+    <string name="look_error_no_audio_hint">YouTube gives no audio for this song.</string>
+    <string name="look_error_unknown">Unknown error</string>
+
+    <!-- queue -->
+    <string name="look_queue_summary">%1$d songs · %2$s</string>
+    <string name="look_queue_remove_played">Remove played songs</string>
+    <string name="look_queue_remove_played_ask">Songs before the current one will be removed.</string>
+    <string name="look_queue_removed_n">%1$d songs removed</string>
+    <string name="look_queue_clear">Clear queue</string>
+    <string name="look_queue_clear_ask">The current song stays.</string>
+    <string name="look_queue_lock">Lock queue</string>
+    <string name="look_queue_locked">Queue locked</string>
+    <string name="look_unlock">Unlock</string>
+    <string name="look_queue_playing_now">Playing now</string>
+    <string name="look_queue_already_next">Already up next</string>
+    <string name="look_queue_moved_next">Playing next</string>
+    <string name="look_queue_remove">Remove from queue</string>
+    <string name="look_queue_removed">Removed from the queue</string>
+    <string name="look_reorder">Reorder</string>
+    <string name="look_selected_n">%1$d selected</string>
+    <string name="look_select_all">Select all</string>
+    <string name="look_play_selection">Play as a new queue</string>
+    <string name="look_queue_similar">More like this</string>
+    <string name="look_queue_up_next">Up next</string>
+    <string name="look_queue_select">Select songs</string>
+    <string name="look_selection_title">Selected songs</string>
+
+    <!-- settings hub -->
+
+    <!-- look and style -->
+    <string name="look_page_theme">Theme and colours</string>
+    <string name="look_group_theme">Theme</string>
+    <string name="look_group_mini">Mini player</string>
+    <string name="look_group_player">Player</string>
+    <string name="look_display_style">Display style</string>
+    <string name="look_style_glass">Glass</string>
+    <string name="look_style_flat">Flat</string>
+    <string name="look_icon_style">Icon style</string>
+    <string name="look_icons_round">Round</string>
+    <string name="look_icons_ios">iOS</string>
+    <string name="look_icons_line">Line</string>
+    <string name="look_glass_blur">Glass blur effect</string>
+    <string name="look_glass_lens">Glass lens effect</string>
+    <string name="look_collapse_bar">Collapse bar on scroll</string>
+    <string name="look_ios_motion">iOS-style animations</string>
+    <string name="look_streak_home">Streak on Home</string>
+    <string name="look_high_refresh">High refresh rate</string>
+    <string name="look_color">Colour</string>
+    <string name="look_color_neutral">Neutral</string>
+    <string name="look_color_cover">Cover</string>
+    <string name="look_color_custom">Custom</string>
+    <string name="look_dynamic_icon_colors">Dynamic icon colours</string>
+    <string name="look_app_icon">App icon</string>
+    <string name="look_app_icon_note">The new icon may take a few seconds to appear.</string>
+    <string name="look_mini_background">Mini player background</string>
+    <string name="look_player_background">Player background</string>
+    <string name="look_bg_theme">Follow theme</string>
+    <string name="look_bg_transparent">Transparent</string>
+    <string name="look_bg_blur">Blur</string>
+    <string name="look_bg_gradient">Gradient</string>
+    <string name="look_bg_black">Pure black</string>
+    <string name="look_hide_thumbnail">Hide cover</string>
+    <string name="look_full_cover">Full-screen cover</string>
+    <string name="look_crop_art">Crop covers</string>
+    <string name="look_button_colors">Button colours</string>
+    <string name="look_buttons_default">Default</string>
+    <string name="look_buttons_primary">Primary</string>
+    <string name="look_buttons_tertiary">Tertiary</string>
+    <string name="look_slider_style">Slider style</string>
+    <string name="look_slider_default">Default</string>
+    <string name="look_slider_wavy">Wavy</string>
+    <string name="look_slider_slim">Slim</string>
+    <string name="look_slider_squiggly">Squiggly</string>
+    <string name="look_slider_ios">iOS</string>
+    <string name="look_swipe_song">Swipe to change song</string>
+    <string name="look_keep_screen_on">Keep screen on in the player</string>
+    <string name="look_default_tab">Start tab</string>
+    <string name="look_swipe_songs">Swipe gestures on songs</string>
+    <string name="look_slim_bar">Slim navigation bar</string>
+    <string name="look_density">Display density</string>
+    <string name="look_density_large">Large (125%)</string>
+    <string name="look_density_slightly_large">Slightly large (115%)</string>
+    <string name="look_density_native">Native (100%)</string>
+    <string name="look_density_slightly_compact">Slightly compact (85%)</string>
+    <string name="look_density_compact">Compact (75%)</string>
+    <string name="look_density_very_compact">Very compact (65%)</string>
+    <string name="look_density_ultra_compact">Ultra compact (55%)</string>
+
+    <!-- launcher icons -->
+    <string name="look_icon_default">Default</string>
+    <string name="look_icon_night">Night</string>
+    <string name="look_icon_glass">Glass</string>
+    <string name="look_icon_gold">Gold</string>
+    <string name="look_icon_forest">Forest</string>
+    <string name="look_icon_ocean">Ocean</string>
+    <string name="look_icon_senja">Sunset</string>
+    <string name="look_icon_piringan">Vinyl</string>
+    <string name="look_icon_neon">Neon</string>
+    <string name="look_icon_gema">Echo</string>
+    <string name="look_icon_bintang">Stars</string>
+    <string name="look_icon_aurora">Aurora</string>
+    <string name="look_icon_sakura">Sakura</string>
+    <string name="look_icon_mono">Mono</string>
+    <string name="look_icon_kopi">Coffee</string>
+    <string name="look_icon_ruby">Ruby</string>
+    <string name="look_icon_matcha">Matcha</string>
+    <string name="look_icon_lavender">Lavender</string>
+    <string name="look_icon_mewah">Luxe</string>
+    <string name="look_icon_cair">Liquid</string>
+
+    <!-- theme and colours -->
+    <string name="look_theme_mode">Theme mode</string>
+    <string name="look_palette">Colour palette</string>
+    <string name="look_palette_dynamic">Dynamic</string>
+    <string name="look_shade">Shaded effect</string>
+    <string name="look_shade_off">Off</string>
+    <string name="look_shade_soft">Soft</string>
+    <string name="look_shade_strong">Strong</string>
+    <string name="look_font">Font</string>
+    <string name="look_font_pangram">The quick brown fox jumps over the lazy dog.</string>
+    <string name="look_font_weight">Weight</string>
+    <string name="look_font_reset">Reset font</string>
+    <string name="look_weight_thin">Thin</string>
+    <string name="look_c_crimson">Crimson</string>
+    <string name="look_c_rose">Rose</string>
+    <string name="look_c_purple">Purple</string>
+    <string name="look_c_deep_purple">Deep purple</string>
+    <string name="look_c_indigo">Indigo</string>
+    <string name="look_c_blue">Blue</string>
+    <string name="look_c_sky_blue">Sky blue</string>
+    <string name="look_c_cyan">Cyan</string>
+    <string name="look_c_teal">Teal</string>
+    <string name="look_c_green">Green</string>
+    <string name="look_c_light_green">Light green</string>
+    <string name="look_c_lime">Lime</string>
+    <string name="look_c_yellow">Yellow</string>
+    <string name="look_c_amber">Amber</string>
+    <string name="look_c_orange">Orange</string>
+    <string name="look_c_deep_orange">Deep orange</string>
+    <string name="look_c_brown">Brown</string>
+    <string name="look_c_grey">Grey</string>
+    <string name="look_c_blue_grey">Blue grey</string>
+
+    <!-- language and content -->
+    <string name="look_app_language">App language</string>
+
+    <!-- privacy -->
+
+    <!-- storage -->
+
+    <!-- about -->
+    <string name="look_about_title">About Rinn Musik</string>
+    <string name="look_version_line">%1$s  ·  universal</string>
+    <string name="look_developer">Developer</string>
+    <string name="look_social">Social</string>
+    <string name="look_telegram">Telegram</string>
+    <string name="look_tiktok">TikTok</string>
+    <string name="look_support">Buy me a coffee</string>
+    <string name="look_support_line">Support the developer</string>
+    <string name="look_qris">SociaBuzz QR code</string>
+    <string name="look_qris_hint">Scan to donate on SociaBuzz.</string>
+    <string name="look_save_qris">Save QR</string>
+    <string name="look_qris_saved">QR saved to Pictures/Rinn Musik</string>
+    <string name="look_qris_save_failed">Couldn\'t save the QR</string>
+    <string name="look_support_note">Optional. Every feature stays free.</string>
+    <string name="look_licences">Open-source licences</string>
+    <string name="look_licences_intro">Rinn Musik uses the following open-source work, each under its own licence.</string>
+    <string name="look_licences_libraries">Libraries</string>
+    <string name="look_licences_icons">Icons</string>
+    <string name="look_licences_fonts">Fonts</string>
+    <string name="look_licences_data">Models and data</string>
+    <string name="look_licences_count">%1$s · %2$d libraries</string>
+    <string name="look_licences_trademarks">YouTube and YouTube Music are trademarks of Google LLC. Spotify is a trademark of Spotify AB. Apple Music and Shazam are trademarks of Apple Inc. Telegram and TikTok are trademarks of their respective owners. Rinn Musik is not affiliated with or endorsed by them.</string>
+
+    <!-- crash -->
+    <string name="look_crash_title">Rinn Musik stopped</string>
+    <string name="look_crash_text">Something went wrong. This report helps fix it.</string>
+    <string name="look_crash_share">Share report</string>
+    <string name="look_glass_blur_desc">Blurs the background behind the bottom bar and dialogs. Turn off if it feels heavy.</string>
+    <string name="look_dynamic_icon_colors_desc">The home screen icon follows your phone\'s theme colours</string>
+    <string name="look_hide_thumbnail_desc">Shows the Rinn Musik logo instead</string>
+    <string name="look_crop_art_desc">Makes video thumbnails square</string>
+    <string name="look_support_title">Support Rinn Musik</string>
+    <string name="look_merchant">SociaBuzz</string>
+    <string name="look_mode_system_a11y">System mode</string>
+    <string name="look_mode_light_a11y">Light mode</string>
+    <string name="look_mode_dark_a11y">Dark mode</string>
+    <string name="look_mode_black_a11y">Pure black mode</string>
+    <string name="look_palette_a11y">%1$s palette</string>
+    <string name="look_weight_thick">Bold</string>
+    <string name="look_crash_subject">Rinn Musik crash report</string>
+    <string name="look_crash_chooser">Share crash report</string>
+    <string name="look_panel_title">Control panel</string>
+    <string name="look_panel_volume">Volume</string>
+    <string name="look_panel_left">%1$s left</string>
+</resources>

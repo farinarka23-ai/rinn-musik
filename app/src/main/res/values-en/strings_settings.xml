@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- the eight parts of the settings hub: name (also the page title) and the grey line under it -->
+    <string name="settings_part_account">Account and sync</string>
+    <string name="settings_part_general">General</string>
+    <string name="settings_part_playback">Playback</string>
+    <string name="settings_part_look">Appearance</string>
+    <string name="settings_part_lyrics">Lyrics</string>
+    <string name="settings_part_island">Dynamic Island and widget</string>
+    <string name="settings_part_data">Data</string>
+    <string name="settings_part_about">About Rinn Musik</string>
+    <string name="settings_cap_general">Language, content filters, start tab</string>
+    <string name="settings_cap_playback">Audio, equalizer, queue, timer</string>
+    <string name="settings_cap_look">Theme, colours, icons, player</string>
+    <string name="settings_cap_lyrics">Sources, look, translation</string>
+    <string name="settings_cap_island">Style, content, position, widget</string>
+    <string name="settings_cap_data">Downloads, cache, backup, history</string>
+    <string name="settings_cap_about">Version, updates, licences</string>
+    <string name="settings_cap_pc_sync">Connect with a QR code</string>
+
+    <!-- group titles of the pages -->
+    <string name="settings_sec_language">Language</string>
+    <string name="settings_sec_content">Content</string>
+    <string name="settings_sec_home">Home</string>
+    <string name="settings_sec_library">Library and playlists</string>
+    <string name="settings_sec_links">Links</string>
+    <string name="settings_sec_audio">Audio</string>
+    <string name="settings_sec_app_icon">App icon</string>
+    <string name="settings_sec_navigation">Navigation</string>
+    <string name="settings_sec_lyrics_sources">Lyrics sources</string>
+    <string name="settings_sec_lyrics_look">Lyrics look</string>
+    <string name="settings_sec_lyrics_where">Player and lock screen</string>
+    <string name="settings_sec_lyrics_more">Translation and romanization</string>
+    <string name="settings_sec_downloads">Downloads</string>
+    <string name="settings_sec_backup">Backup and import</string>
+    <string name="settings_sec_widget">Widget</string>
+
+    <!-- rows -->
+    <string name="settings_links_row">Open YouTube Music links in Rinn Musik</string>
+    <string name="settings_links_failed">Can\'t open app settings</string>
+    <string name="settings_equalizer_row">Equalizer</string>
+    <string name="settings_widget_add">Add widget</string>
+    <string name="settings_widget_size">Widget size</string>
+    <string name="settings_widget_unsupported">Can\'t add it from here. Use the widget list on your home screen.</string>
+</resources>

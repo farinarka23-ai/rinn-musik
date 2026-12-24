@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 12 and newer: what may leave the phone in a cloud backup or a device-to-device transfer. Cloud backup is off
+  anyway (android:allowBackup="false"); a transfer to a new phone still copies app data, except these folders:
+  the server identity of Titik Temu and Dengar Bersama (files/social, holds the secret token), the Titik Temu cache
+  (files/temu), the Dengar Bersama files (files/live: blocked users, chat rules accepted) and the Akun Auvalys state
+  (files/account: the e-mail shown, this install's id, the backup state; it belongs to the token in files/social) and
+  the codes of the playlists the account shares (files/playlist_share; read again from the server after signing in).
+  On a new phone the user registers or signs in again.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="social/" />
+        <exclude domain="file" path="temu/" />
+        <exclude domain="file" path="live/" />
+        <exclude domain="file" path="account/" />
+        <exclude domain="file" path="playlist_share/" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="social/" />
+        <exclude domain="file" path="temu/" />
+        <exclude domain="file" path="live/" />
+        <exclude domain="file" path="account/" />
+        <exclude domain="file" path="playlist_share/" />
+    </device-transfer>
+</data-extraction-rules>

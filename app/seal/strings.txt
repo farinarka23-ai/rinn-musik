@@ -1,0 +1,43 @@
+# The sealed strings of the app (docs/spec/SEAL.md).
+#
+# One "name=value" per line; a line that starts with "#" is a comment; blank lines are ignored. The names are letters,
+# digits, "." and "_", and each name appears once. This file is NOT secret: it is committed, it is only what the APK does
+# not carry as readable text. The build (SealTask in app/build.gradle.kts) encrypts every value with a key that comes from
+# the signing certificate of the variant, and the app opens it at run time (core/seal/Sealed.kt). It is hygiene: a
+# `strings` or jadx search of the APK finds none of these values. It is not protection against someone who watches the
+# traffic or hooks the running app, and the app lists no secret here.
+#
+# {v} in a value is the app's version name, put in at run time.
+
+# the server (every call, the live socket, the invite links and the update and crash routes are built from these)
+server.base=https://server.invalid
+server.live=/v1/live
+server.crash=/v1/crash
+server.update.latest=/v1/update/latest?pkg=
+server.update.apk=/v1/update/apk/
+server.admin.crashes=/v1/admin/crashes
+
+# the invite links: <server.base><link.temu><CODE> (Titik Temu) and <server.base><link.room><CODE> (Dengar Bersama)
+link.temu=/t/
+link.room=/r/
+# a shared playlist: <server.base><link.playlist><CODE>
+link.playlist=/p/
+
+# the user agents the app sends
+ua.app=RinnMusik/{v} Android
+ua.plain=RinnMusik Android
+ua.chrome140=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+ua.chrome142=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+ua.chrome124m=Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+
+# Auvalys streaming API (b59): search and stream routes (uses server.base)
+api.search=/search
+api.stream=/stream/
+
+# the recap's genres (b58): Wikidata's API and query service (CC0 data, no key) and the agent Wikimedia asks for
+wiki.api=https://www.wikidata.org/w/api.php
+wiki.query=https://query.wikidata.org/sparql
+ua.wiki=Auvalys/{v} (https://auvalys.id; recap genres)
+
+# google.client (the public Google Web client id of the sign-in) is not listed here: the build adds it from the Gradle
+# property auvalysGoogleWebClientId, and leaves it out when that property is empty (no sign-in then).

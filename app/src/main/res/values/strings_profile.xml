@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Profil: the profile photo, the shared stats and the public profile (docs/spec/DENGAR-BERSAMA-2.md 3.1, FEATURES 41.6, 42.2) -->
+<resources>
+    <string name="profile_title">Profil</string>
+    <string name="profile_change_photo">Ubah foto</string>
+    <string name="profile_pick_photo">Pilih foto</string>
+    <string name="profile_remove_photo">Hapus foto</string>
+    <string name="profile_photo_saving">Menyimpan foto…</string>
+    <string name="profile_photo_adjust">Atur foto</string>
+    <string name="profile_photo_choose">Pilih</string>
+    <string name="profile_photo_unreadable">Foto tidak bisa dibuka. Pilih foto lain.</string>
+    <string name="profile_photo_too_large">Foto terlalu besar. Pilih foto lain.</string>
+    <string name="profile_photo_refused">Foto tidak bisa dipakai. Pilih foto lain.</string>
+    <string name="profile_photo_too_often">Foto sudah sering diganti hari ini. Coba lagi besok.</string>
+    <string name="profile_photo_unavailable">Foto profil belum tersedia</string>
+    <string name="profile_share_stats">Tampilkan statistik di profil</string>
+
+    <string name="profile_unavailable">Profil tidak tersedia</string>
+    <string name="profile_retry">Coba lagi</string>
+    <string name="profile_admin">Admin</string>
+    <string name="profile_joined">Bergabung %1$s</string>
+    <string name="profile_edit">Ubah profil</string>
+    <string name="profile_top_songs">Lagu teratas</string>
+    <string name="profile_top_artists">Artis teratas</string>
+    <plurals name="profile_streak_days">
+        <item quantity="one">hari berturut-turut</item>
+        <item quantity="other">hari berturut-turut</item>
+    </plurals>
+    <plurals name="profile_streak_to_next">
+        <item quantity="one">%1$s hari lagi ke %2$s</item>
+        <item quantity="other">%1$s hari lagi ke %2$s</item>
+    </plurals>
+    <string name="profile_streak_top">Level tertinggi</string>
+    <string name="profile_streak_none">Belum ada streak</string>
+    <plurals name="profile_streak_best">
+        <item quantity="one">Terpanjang %1$s hari</item>
+        <item quantity="other">Terpanjang %1$s hari</item>
+    </plurals>
+    <string name="profile_view_public">Lihat profil publik</string>
+    <string name="profile_stat_total">Semua waktu</string>
+    <string name="profile_stat_plays">Diputar</string>
+    <string name="profile_block">Blokir @%1$s</string>
+    <string name="profile_block_question">Blokir @%1$s?</string>
+    <string name="profile_block_message">Kamu tidak akan melihat pesannya lagi.</string>
+    <string name="profile_block_confirm">Blokir</string>
+    <string name="profile_remove_photo_question">Hapus foto @%1$s?</string>
+    <string name="profile_remove_confirm">Hapus</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint_youtube">Search songs, albums, artists…</string>
+    <string name="search_hint_device">Search this phone…</string>
+    <string name="search_source_youtube">YouTube</string>
+    <string name="search_source_device">Phone</string>
+    <string name="search_clear">Clear text</string>
+    <string name="search_recognize">Identify a song</string>
+    <string name="search_fill">Fill in search</string>
+    <string name="search_remove_history">Remove from history</string>
+    <string name="search_from_link">From the link</string>
+    <string name="search_recent">Recently played</string>
+    <string name="search_most_played">Your most played</string>
+    <string name="search_fav_artists">Your favourite artists</string>
+    <string name="search_browse_all">Browse all</string>
+    <string name="search_explore">Explore</string>
+    <string name="search_moods">Moods and genres</string>
+    <string name="search_charts">Charts</string>
+    <string name="search_new_releases">New releases</string>
+    <string name="search_chip_all">All</string>
+    <string name="search_chip_songs">Songs</string>
+    <string name="search_chip_videos">Videos</string>
+    <string name="search_chip_albums">Albums</string>
+    <string name="search_chip_artists">Artists</string>
+    <string name="search_chip_community">Community playlists</string>
+    <string name="search_chip_featured">Featured playlists</string>
+    <string name="search_chip_podcasts">Podcasts</string>
+    <string name="search_chip_episodes">Episodes</string>
+    <string name="search_chip_profiles">Profiles</string>
+    <string name="search_top_result">Top result</string>
+    <string name="search_section_playlists">Playlists</string>
+    <string name="search_no_results">No results</string>
+    <string name="search_device_hint">Search songs on this phone</string>
+    <string name="search_device_playlists">Playlists</string>
+    <string name="search_other">Other</string>
+    <string name="search_searched_songs">Searched songs</string>
+</resources>

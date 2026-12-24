@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Recap, round b56 (FEATURES 11.6) -->
+    <string name="recap_peak_month">Busiest in %1$s</string>
+    <string name="recap_peak_day">Busiest on %1$s</string>
+    <string name="recap_peak_year">Busiest in %1$s</string>
+    <string name="recap_busiest_month">Busiest month</string>
+    <string name="recap_busiest_day">Busiest day</string>
+    <string name="recap_busiest_year">Busiest year</string>
+    <string name="recap_day_song">On repeat that day</string>
+    <string name="recap_when">When you listen</string>
+    <string name="recap_part_0">Morning</string>
+    <string name="recap_part_1">Midday</string>
+    <string name="recap_part_2">Afternoon</string>
+    <string name="recap_part_3">Night</string>
+    <string name="recap_most_at">Most often at %1$s</string>
+    <string name="recap_longest_streak">Longest streak</string>
+    <plurals name="recap_streak_days">
+        <item quantity="one">%1$d day in a row</item>
+        <item quantity="other">%1$d days in a row</item>
+    </plurals>
+    <plurals name="recap_days_listened">
+        <item quantity="one">Music on %1$d day</item>
+        <item quantity="other">Music on %1$d days</item>
+    </plurals>
+    <string name="recap_mood">Mood</string>
+    <string name="recap_mood_0">Calm</string>
+    <string name="recap_mood_1">Easy</string>
+    <string name="recap_mood_2">Upbeat</string>
+    <string name="recap_mood_share">%1$d%% of your listening</string>
+    <string name="recap_highlights">Highlights</string>
+    <string name="recap_favourite_hour">Favourite hour</string>
+    <string name="recap_minutes_count">%1$s minutes</string>
+    <!-- java.time patterns (not shown as they are) -->
+    <string name="recap_pattern_day">MMM d</string>
+    <string name="recap_pattern_long_day">EEEE, MMMM d</string>
+    <string name="recap_pattern_date">MMMM d</string>
+    <string name="recap_pattern_hour">h a</string>
+</resources>

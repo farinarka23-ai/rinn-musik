@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- lyrics view -->
+    <string name="lyrics_from">Lyrics from %1$s</string>
+    <string name="lyrics_not_found">Lyrics not found</string>
+    <string name="lyrics_choose_source">Choose source</string>
+    <string name="lyrics_try_again">Try again</string>
+    <string name="lyrics_offline">No internet connection</string>
+    <string name="lyrics_offline_hint">Lyrics are looked up again when the connection is back.</string>
+    <string name="lyrics_follow">Follow song</string>
+    <string name="lyrics_fullscreen">Full screen</string>
+    <string name="lyrics_exit_fullscreen">Exit full screen</string>
+    <string name="lyrics_menu">Lyrics menu</string>
+    <string name="lyrics_selected">%1$d selected</string>
+    <string name="lyrics_select_limit">Up to 5 lines</string>
+    <string name="lyrics_share">Share</string>
+    <string name="lyrics_cancel">Cancel</string>
+    <string name="lyrics_translating">Translating…</string>
+    <string name="lyrics_translated">Translated</string>
+    <string name="lyrics_translate_failed">Translation failed</string>
+
+    <!-- lyrics menu -->
+    <string name="lyrics_edit">Edit</string>
+    <string name="lyrics_refetch">Search again</string>
+    <string name="lyrics_search">Search</string>
+    <string name="lyrics_copy">Copy</string>
+    <string name="lyrics_translate_switch">Translation</string>
+    <string name="lyrics_agent_positions">Place lines by singer</string>
+    <string name="lyrics_interval_dots">Mark instrumental breaks</string>
+    <string name="lyrics_source">Lyrics source</string>
+    <string name="lyrics_timing">Lyrics timing</string>
+    <string name="lyrics_romanize_track">Romanize this song</string>
+    <string name="lyrics_copied">Lyrics copied</string>
+    <string name="lyrics_timing_needs_sync">Timing works only with synced lyrics.</string>
+    <string name="lyrics_nothing_better">No better lyrics found</string>
+    <string name="lyrics_updated">Lyrics updated</string>
+    <string name="lyrics_translate_key_required">Add an API key in Settings.</string>
+    <string name="lyrics_translate_no_lyrics">No lyrics to translate</string>
+    <string name="lyrics_translate_unreachable">Can\'t reach the translation service. Try again later.</string>
+    <string name="lyrics_translate_language_required">Choose a target language first</string>
+
+    <!-- timing -->
+    <string name="lyrics_timing_none">Not shifted</string>
+    <string name="lyrics_timing_earlier">%1$s s earlier</string>
+    <string name="lyrics_timing_later">%1$s s later</string>
+    <string name="lyrics_earlier">Earlier</string>
+    <string name="lyrics_later">Later</string>
+    <string name="lyrics_reset">Reset</string>
+    <string name="lyrics_done">Done</string>
+    <string name="lyrics_timing_hint">Tap the line being sung to sync it.</string>
+    <string name="lyrics_timing_ms">Shift (ms)</string>
+
+    <!-- source picker -->
+    <string name="lyrics_auto">Automatic</string>
+    <string name="lyrics_auto_now">Now: %1$s</string>
+    <string name="lyrics_auto_best">Best match</string>
+    <string name="lyrics_previous">Previous lyrics</string>
+    <string name="lyrics_state_word">Synced per word</string>
+    <string name="lyrics_state_line">Synced per line</string>
+    <string name="lyrics_state_plain">Not synced</string>
+    <string name="lyrics_state_other_version">Another version</string>
+    <string name="lyrics_use_anyway">Use anyway</string>
+    <string name="lyrics_state_searching">Searching…</string>
+    <string name="lyrics_state_none">Not found</string>
+    <string name="lyrics_state_tap">Tap to search</string>
+    <string name="lyrics_state_no_device">Not for files on this phone</string>
+    <string name="lyrics_no_other_match">No other lyrics match</string>
+    <string name="lyrics_song_line">%1$s, %2$s</string>
+    <string name="lyrics_manual">Made by you</string>
+
+    <!-- search and edit -->
+    <string name="lyrics_search_title">Search lyrics</string>
+    <string name="lyrics_field_title">Title</string>
+    <string name="lyrics_field_artist">Artist</string>
+    <string name="lyrics_search_online">Search the web</string>
+    <string name="lyrics_search_none">No results</string>
+    <string name="lyrics_search_offline">You seem to be offline. Searching anyway.</string>
+    <string name="lyrics_edit_title">Edit lyrics</string>
+    <string name="lyrics_save">Save</string>
+
+    <!-- settings -->
+    <string name="lyrics_settings">Lyrics</string>
+    <string name="lyrics_group_display">Display</string>
+    <string name="lyrics_group_sources">Sources</string>
+    <string name="lyrics_group_lock">Lock screen</string>
+    <string name="lyrics_group_more">More</string>
+    <string name="lyrics_position">Text position</string>
+    <string name="lyrics_position_left">Left</string>
+    <string name="lyrics_position_center">Center</string>
+    <string name="lyrics_position_right">Right</string>
+    <string name="lyrics_text_size">Text size</string>
+    <string name="lyrics_line_spacing">Line spacing</string>
+    <string name="lyrics_blur">Blur other lines</string>
+    <string name="lyrics_tap_seek">Tap a line to jump to it</string>
+    <string name="lyrics_auto_scroll">Auto-scroll</string>
+    <string name="lyrics_hide_status">Hide status bar in full screen</string>
+    <string name="lyrics_small_line">Small lyric line in the player</string>
+    <string name="lyrics_lock_swipe">Swipe up to unlock</string>
+    <string name="lyrics_lock_screen">Lyrics on lock screen</string>
+    <string name="lyrics_lock_permission_missing">Tap to allow \"Display over other apps\".</string>
+    <string name="lyrics_lock_permission_hint">If it doesn\'t appear, allow \"Show on lock screen\" in App info.</string>
+    <string name="lyrics_providers">Choose sources</string>
+    <string name="lyrics_providers_note">If no source has lyrics, YouTube Music lyrics are used.</string>
+    <string name="lyrics_priority">Source order</string>
+    <string name="lyrics_priority_hint">Drag to reorder. On a tie, the top source is used.</string>
+    <string name="lyrics_open_translation">Lyrics translation</string>
+    <string name="lyrics_open_romanization">Lyrics romanization</string>
+    <string name="lyrics_size_value">%1$s sp</string>
+    <string name="lyrics_move_up">Move up</string>
+    <string name="lyrics_move_down">Move down</string>
+
+    <!-- source names and descriptions -->
+    <string name="lyrics_src_yt_subtitles">YouTube subtitles</string>
+    <string name="lyrics_desc_betterlyrics">Word-timed, Apple Music style</string>
+    <string name="lyrics_desc_binilyrics">Syllable-timed</string>
+    <string name="lyrics_desc_lrcred">Syllable-timed, exact version only</string>
+    <string name="lyrics_desc_lrclib">Synced lyrics from the community</string>
+    <string name="lyrics_desc_simpmusic">Community lyrics per YouTube video</string>
+    <string name="lyrics_desc_unison">Community lyrics collection</string>
+    <string name="lyrics_desc_kugou">Chinese music service, good for Asian songs</string>
+    <string name="lyrics_desc_paxsenix">Apple Music lyrics, sometimes slow</string>
+    <string name="lyrics_desc_lyricsplus">Word-timed, with backing vocals</string>
+    <string name="lyrics_desc_zemer">Hebrew songs</string>
+    <string name="lyrics_agent_desc">For duets and backing vocals</string>
+    <string name="lyrics_lock_desc">Shows when you wake the screen during playback</string>
+    <string name="lyrics_lock_permission">Lock screen permission</string>
+    <string name="lyrics_enable_lrclib">LrcLib</string>
+    <string name="lyrics_enable_kugou">KuGou</string>
+    <string name="lyrics_enable_betterlyrics">Better Lyrics</string>
+    <string name="lyrics_enable_paxsenix">Paxsenix</string>
+    <string name="lyrics_enable_lyricsplus">LyricsPlus</string>
+    <string name="lyrics_enable_zemer">Zemer</string>
+    <string name="lyrics_enable_simpmusic">SimpMusic</string>
+    <string name="lyrics_enable_binilyrics">BiniLyrics</string>
+    <string name="lyrics_enable_lrcred">lrc.red</string>
+    <string name="lyrics_enable_unison">Unison</string>
+</resources>

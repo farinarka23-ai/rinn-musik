@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_label">Rinn Musik player</string>
+    <string name="widget_description">Now playing and controls</string>
+
+    <string name="widget_idle_title">Nothing playing</string>
+    <string name="widget_idle_subtitle">Tap to open Rinn Musik</string>
+    <string name="widget_play_pause">Play or pause</string>
+    <string name="widget_previous">Previous</string>
+    <string name="widget_next">Next</string>
+    <string name="widget_like">Like</string>
+
+    <string name="widget_settings_title">Widget settings</string>
+    <string name="widget_done">Done</string>
+    <string name="widget_cancel">Cancel</string>
+    <string name="widget_size_hint">To resize, touch and hold the widget, then drag its edges.</string>
+    <string name="widget_sample_title">Song title</string>
+    <string name="widget_sample_artist">Artist name</string>
+
+    <string name="widget_section_look">Look</string>
+    <string name="widget_section_content">Content</string>
+    <string name="widget_section_glass">Glass</string>
+    <string name="widget_section_parts">Cover, text and buttons</string>
+
+    <string name="widget_style">Style</string>
+    <string name="widget_style_glass">Glass</string>
+    <string name="widget_style_clear_glass">Clear glass</string>
+    <string name="widget_style_dark">Dark</string>
+    <string name="widget_style_light">Light</string>
+    <string name="widget_style_cover_color">Cover colour</string>
+
+    <string name="widget_accent">Accent colour</string>
+    <string name="widget_accent_from_cover">From the cover</string>
+    <string name="widget_opacity">Opacity</string>
+    <string name="widget_frosting">Frosting</string>
+    <string name="widget_shine">Glass shine</string>
+    <string name="widget_thickness">Glass thickness</string>
+    <string name="widget_corners">Corner roundness</string>
+    <string name="widget_frost">Cover blur</string>
+
+    <string name="widget_cover_shape">Cover shape</string>
+    <string name="widget_shape_rounded">Rounded</string>
+    <string name="widget_shape_circle">Circle</string>
+    <string name="widget_shape_square">Square</string>
+
+    <string name="widget_text_size">Text size</string>
+    <string name="widget_text_small">Small</string>
+    <string name="widget_text_medium">Medium</string>
+    <string name="widget_text_large">Large</string>
+
+    <string name="widget_play_button">Play button</string>
+    <string name="widget_play_disc">Round</string>
+    <string name="widget_play_plain">Plain</string>
+
+    <string name="widget_show_cover">Show cover</string>
+    <string name="widget_show_progress">Show progress bar</string>
+    <string name="widget_show_time">Show time</string>
+    <string name="widget_show_like">Show like button</string>
+    <string name="widget_show_prev_next">Show previous and next</string>
+    <string name="widget_show_streak">Show streak</string>
+    <string name="widget_label_4x2">Rinn Musik Player 4×2</string>
+    <string name="widget_label_2x2">Rinn Musik Player 2×2</string>
+    <string name="widget_label_4x1">Rinn Musik Player 4×1</string>
+    <string name="widget_label_2x4">Rinn Musik Player 2×4</string>
+    <string name="widget_label_1x1">Rinn Musik Player 1×1</string>
+</resources>

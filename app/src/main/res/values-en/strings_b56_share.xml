@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sharing playlists with an Auvalys link (FEATURES.md 44, round b56) -->
+<resources>
+    <!-- the share pull-down of an own playlist -->
+    <string name="share_pl_menu_title">Share playlist</string>
+    <string name="share_pl_sharing">Shared</string>
+    <string name="share_pl_link">Share link</string>
+    <string name="share_pl_copy">Copy link</string>
+    <string name="share_pl_copied">Link copied</string>
+    <string name="share_pl_update">Update</string>
+    <string name="share_pl_updated_at">Updated %1$s</string>
+    <string name="share_pl_just_now">just now</string>
+    <string name="share_pl_updated_toast">Link updated</string>
+    <string name="share_pl_stop">Stop sharing</string>
+    <string name="share_pl_stop_title">Stop sharing?</string>
+    <string name="share_pl_stop_line">This link will stop working.</string>
+    <string name="share_pl_stop_confirm">Stop</string>
+    <string name="share_pl_stopped">No longer shared</string>
+    <string name="share_pl_text_list">Send song list</string>
+    <string name="share_pl_youtube">YouTube Music link</string>
+    <string name="share_pl_working">Creating link…</string>
+    <plurals name="share_pl_skipped_phone">
+        <item quantity="one">%1$d song on this phone won\'t be included</item>
+        <item quantity="other">%1$d songs on this phone won\'t be included</item>
+    </plurals>
+    <plurals name="share_pl_skipped">
+        <item quantity="one">%1$d song won\'t be shared</item>
+        <item quantity="other">%1$d songs won\'t be shared</item>
+    </plurals>
+    <string name="share_pl_capped">Only the first 500 songs are included</string>
+    <string name="share_pl_none_shareable">No songs can be shared</string>
+    <string name="share_pl_text">Listen to the playlist %1$s on Rinn Musik: %2$s</string>
+    <string name="share_pl_shared_badge">Shared</string>
+    <string name="share_pl_err_too_old">This isn\'t available yet. Try again later.</string>
+    <string name="share_pl_err_limit">You can share up to 50 playlists.</string>
+    <string name="share_pl_err_rate">Too many tries. Try again later.</string>
+    <string name="share_pl_err_rejected">This title can\'t be shared. Rename the playlist first.</string>
+    <string name="share_pl_err_failed">Couldn\'t share. Try again.</string>
+
+    <!-- the page of a shared playlist -->
+    <string name="share_pl_from">by %1$s</string>
+    <string name="share_pl_save">Save to Collections</string>
+    <string name="share_pl_saved">Saved to Collections</string>
+    <string name="share_pl_open_saved">Open in Collections</string>
+    <string name="share_pl_open">Open</string>
+    <string name="share_pl_save_failed">Couldn\'t save. Try again.</string>
+    <string name="share_pl_gone_title">Playlist not available</string>
+    <string name="share_pl_gone_line">This playlist is no longer shared.</string>
+    <string name="share_pl_old_title">Can\'t open yet</string>
+    <string name="share_pl_offline_title">No connection</string>
+    <string name="share_pl_offline_line">Connect to the internet and try again.</string>
+    <string name="share_pl_failed_line">Try again in a moment.</string>
+    <string name="share_pl_empty">This playlist is empty</string>
+</resources>

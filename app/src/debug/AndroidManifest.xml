@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: the profile sample screen (feature/profile, FEATURES 41.9). Never in preview or release builds. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity
+            android:name="com.auvalys.music.feature.profile.ProfileSamplesActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Auvalys" />
+    </application>
+</manifest>

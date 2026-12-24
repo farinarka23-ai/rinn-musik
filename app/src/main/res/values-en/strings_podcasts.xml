@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Podcast shows and episode lists (feature/podcasts). -->
+<resources>
+    <string name="podcasts_add_library">Add to Library</string>
+    <string name="podcasts_remove_library">Remove from Library</string>
+    <string name="podcasts_saved">Added to Library</string>
+    <string name="podcasts_removed">Removed from Library</string>
+    <string name="podcasts_view_channel">View channel</string>
+    <plurals name="podcasts_episodes">
+        <item quantity="one">%1$d episode</item>
+        <item quantity="other">%1$d episodes</item>
+    </plurals>
+    <string name="podcasts_search_hint">Search episodes</string>
+    <string name="podcasts_new_episodes">New episodes</string>
+    <string name="podcasts_saved_episodes">Episodes for later</string>
+    <string name="podcasts_no_saved">No saved episodes yet</string>
+    <string name="podcasts_no_new">No new episodes</string>
+    <string name="podcasts_empty">No episodes yet</string>
+    <string name="podcasts_no_match">No matching episodes</string>
+    <string name="podcasts_unknown">Unknown podcast</string>
+</resources>

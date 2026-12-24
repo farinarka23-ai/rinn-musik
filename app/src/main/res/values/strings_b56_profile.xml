@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Public profile redesign, round b56 (FEATURES 41.9): the summary card, the quiet lines in place of a 0 -->
+<resources>
+    <string name="profile_stats_hidden">Statistik tidak dibagikan</string>
+    <string name="profile_stats_hidden_own">Statistik kamu tidak dibagikan</string>
+    <string name="profile_stats_empty">Belum ada yang diputar</string>
+    <string name="profile_stats_empty_own">Putar satu lagu untuk memulai streak</string>
+    <string name="profile_streak_out">Streak sedang padam</string>
+    <string name="profile_period">30 hari</string>
+    <plurals name="profile_unit_minutes">
+        <item quantity="one">menit</item>
+        <item quantity="other">menit</item>
+    </plurals>
+    <plurals name="profile_unit_times">
+        <item quantity="one">kali</item>
+        <item quantity="other">kali</item>
+    </plurals>
+</resources>

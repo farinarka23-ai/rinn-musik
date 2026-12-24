@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hifi_title">Kualitas Hi-Fi</string>
+    <string name="hifi_subtitle">Putar audio dari Rinn Musik (MP3 / FLAC)</string>
+    <string name="hifi_quality_wifi">Kualitas di Wi-Fi</string>
+    <string name="hifi_quality_mobile">Kualitas di data seluler</string>
+    <string name="hifi_very_high">Sangat Tinggi (MP3 320 kbps)</string>
+    <string name="hifi_lossless">Lossless (FLAC 16-bit)</string>
+    <string name="hifi_hires">Hi-Res (FLAC 24-bit)</string>
+    <string name="quality_source_auvalys">Rinn Musik</string>
+</resources>

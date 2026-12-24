@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- tabs -->
+    <string name="look_tab_home">Beranda</string>
+    <string name="look_tab_search">Cari</string>
+    <string name="look_tab_library">Pustaka</string>
+    <string name="look_tab_you">Kamu</string>
+
+    <!-- common -->
+    <string name="look_ok">Oke</string>
+    <string name="look_cancel">Batal</string>
+    <string name="look_clear">Hapus</string>
+    <string name="look_cleared">Sudah dihapus</string>
+    <string name="look_reset">Atur ulang</string>
+    <string name="look_undo">Urungkan</string>
+    <string name="look_copy">Salin</string>
+    <string name="look_copied">Disalin</string>
+    <string name="look_share">Bagikan</string>
+    <string name="look_more">Lainnya</string>
+    <string name="look_more_actions">Tindakan lain</string>
+    <string name="look_open_failed">Tidak bisa dibuka</string>
+    <string name="look_page_missing">Halaman ini belum tersedia</string>
+    <string name="look_system_default">Bawaan sistem</string>
+
+    <!-- player -->
+    <string name="look_like">Suka</string>
+    <string name="look_like_all">Sukai semua</string>
+    <string name="look_unlike_all">Batal suka semua</string>
+    <string name="look_next">Berikutnya</string>
+    <string name="look_previous">Sebelumnya</string>
+    <string name="look_play_pause">Putar atau jeda</string>
+    <string name="look_repeat">Ulangi</string>
+    <string name="look_lyrics">Lirik</string>
+    <string name="look_close_player">Tutup pemutar</string>
+    <string name="look_player_menu">Menu pemutar</string>
+    <string name="look_player_error_short">Gagal memutar</string>
+    <string name="look_mute">Bisukan</string>
+    <string name="look_output_device">Perangkat keluaran</string>
+    <string name="look_start_radio">Mulai radio</string>
+    <string name="look_starting_radio">Memulai radio</string>
+    <string name="look_copy_link">Salin tautan</string>
+    <string name="look_system_equalizer">Ekualiser sistem</string>
+    <string name="look_tempo_pitch">Tempo dan nada</string>
+    <string name="look_tempo_value">Tempo: %1$sx</string>
+    <string name="look_pitch_value">Nada: %1$s semiton</string>
+    <string name="look_skip">Lewati</string>
+    <string name="look_error_failed">Gagal memutar</string>
+    <string name="look_error_no_connection">Tidak ada koneksi internet</string>
+    <string name="look_error_offline_hint">Tidak ada koneksi. Lagu yang sudah diunduh tetap bisa diputar.</string>
+    <string name="look_error_login_hint">Lagu eksplisit lebih lancar diputar jika kamu masuk ke YouTube Music.</string>
+    <string name="look_error_unavailable_hint">Video ini sedang tidak bisa diputar. Ulangi atau pilih lagu lain.</string>
+    <string name="look_error_no_audio_hint">YouTube tidak memberi audio untuk lagu ini.</string>
+    <string name="look_error_unknown">Galat tidak dikenal</string>
+
+    <!-- queue -->
+    <string name="look_queue_summary">%1$d lagu · %2$s</string>
+    <string name="look_queue_remove_played">Hapus lagu yang sudah diputar</string>
+    <string name="look_queue_remove_played_ask">Lagu sebelum yang sedang diputar akan dihapus.</string>
+    <string name="look_queue_removed_n">%1$d lagu dihapus</string>
+    <string name="look_queue_clear">Kosongkan antrean</string>
+    <string name="look_queue_clear_ask">Lagu yang sedang diputar tetap ada.</string>
+    <string name="look_queue_lock">Kunci antrean</string>
+    <string name="look_queue_locked">Antrean terkunci</string>
+    <string name="look_unlock">Buka kunci</string>
+    <string name="look_queue_playing_now">Sedang diputar</string>
+    <string name="look_queue_already_next">Sudah di urutan berikutnya</string>
+    <string name="look_queue_moved_next">Akan diputar berikutnya</string>
+    <string name="look_queue_remove">Hapus dari antrean</string>
+    <string name="look_queue_removed">Dihapus dari antrean</string>
+    <string name="look_reorder">Ubah urutan</string>
+    <string name="look_selected_n">%1$d dipilih</string>
+    <string name="look_select_all">Pilih semua</string>
+    <string name="look_play_selection">Putar sebagai antrean baru</string>
+    <string name="look_queue_similar">Mirip dengan ini</string>
+    <string name="look_queue_up_next">Berikutnya</string>
+    <string name="look_queue_select">Pilih lagu</string>
+    <string name="look_selection_title">Lagu pilihan</string>
+
+    <!-- settings hub -->
+
+    <!-- look and style -->
+    <string name="look_page_theme">Tema dan warna</string>
+    <string name="look_group_theme">Tema</string>
+    <string name="look_group_mini">Pemutar mini</string>
+    <string name="look_group_player">Pemutar</string>
+    <string name="look_display_style">Gaya tampilan</string>
+    <string name="look_style_glass">Kaca</string>
+    <string name="look_style_flat">Datar</string>
+    <string name="look_icon_style">Gaya ikon</string>
+    <string name="look_icons_round">Bulat</string>
+    <string name="look_icons_ios">iOS</string>
+    <string name="look_icons_line">Garis</string>
+    <string name="look_glass_blur">Efek kaca (blur)</string>
+    <string name="look_glass_lens">Efek lensa kaca</string>
+    <string name="look_collapse_bar">Ciutkan bilah saat menggulir</string>
+    <string name="look_ios_motion">Animasi ala iOS</string>
+    <string name="look_streak_home">Streak di Beranda</string>
+    <string name="look_high_refresh">Aktifkan refresh rate tinggi</string>
+    <string name="look_color">Warna</string>
+    <string name="look_color_neutral">Netral</string>
+    <string name="look_color_cover">Sampul</string>
+    <string name="look_color_custom">Kustom</string>
+    <string name="look_dynamic_icon_colors">Warna ikon dinamis</string>
+    <string name="look_app_icon">Gaya ikon aplikasi</string>
+    <string name="look_app_icon_note">Ikon baru bisa muncul beberapa detik kemudian.</string>
+    <string name="look_player_background">Latar pemutar</string>
+    <string name="look_mini_background">Latar pemutar mini</string>
+    <string name="look_bg_theme">Ikuti tema</string>
+    <string name="look_bg_transparent">Transparan</string>
+    <string name="look_bg_blur">Buram</string>
+    <string name="look_bg_gradient">Gradien</string>
+    <string name="look_bg_black">Hitam pekat</string>
+    <string name="look_hide_thumbnail">Sembunyikan sampul</string>
+    <string name="look_full_cover">Sampul layar penuh</string>
+    <string name="look_crop_art">Pangkas sampul</string>
+    <string name="look_button_colors">Warna tombol</string>
+    <string name="look_buttons_default">Bawaan</string>
+    <string name="look_buttons_primary">Primer</string>
+    <string name="look_buttons_tertiary">Tersier</string>
+    <string name="look_slider_style">Gaya slider</string>
+    <string name="look_slider_default">Bawaan</string>
+    <string name="look_slider_wavy">Bergelombang</string>
+    <string name="look_slider_slim">Ramping</string>
+    <string name="look_slider_squiggly">Berkelok</string>
+    <string name="look_slider_ios">iOS</string>
+    <string name="look_swipe_song">Geser untuk ganti lagu</string>
+    <string name="look_keep_screen_on">Layar tetap menyala di pemutar</string>
+    <string name="look_default_tab">Tab awal</string>
+    <string name="look_swipe_songs">Gestur geser pada lagu</string>
+    <string name="look_slim_bar">Bilah navigasi ramping</string>
+    <string name="look_density">Skala tampilan</string>
+    <string name="look_density_large">Besar (125%)</string>
+    <string name="look_density_slightly_large">Agak besar (115%)</string>
+    <string name="look_density_native">Normal (100%)</string>
+    <string name="look_density_slightly_compact">Agak ringkas (85%)</string>
+    <string name="look_density_compact">Ringkas (75%)</string>
+    <string name="look_density_very_compact">Sangat ringkas (65%)</string>
+    <string name="look_density_ultra_compact">Paling ringkas (55%)</string>
+
+    <!-- launcher icons -->
+    <string name="look_icon_default">Bawaan</string>
+    <string name="look_icon_night">Malam</string>
+    <string name="look_icon_glass">Kaca</string>
+    <string name="look_icon_gold">Emas</string>
+    <string name="look_icon_forest">Hutan</string>
+    <string name="look_icon_ocean">Samudra</string>
+    <string name="look_icon_senja">Senja</string>
+    <string name="look_icon_piringan">Piringan</string>
+    <string name="look_icon_neon">Neon</string>
+    <string name="look_icon_gema">Gema</string>
+    <string name="look_icon_bintang">Bintang</string>
+    <string name="look_icon_aurora">Aurora</string>
+    <string name="look_icon_sakura">Sakura</string>
+    <string name="look_icon_mono">Mono</string>
+    <string name="look_icon_kopi">Kopi</string>
+    <string name="look_icon_ruby">Ruby</string>
+    <string name="look_icon_matcha">Matcha</string>
+    <string name="look_icon_lavender">Lavender</string>
+    <string name="look_icon_mewah">Mewah</string>
+    <string name="look_icon_cair">Cair</string>
+
+    <!-- theme and colours -->
+    <string name="look_theme_mode">Mode tema</string>
+    <string name="look_palette">Palet warna</string>
+    <string name="look_palette_dynamic">Dinamis</string>
+    <string name="look_shade">Efek berbayang</string>
+    <string name="look_shade_off">Mati</string>
+    <string name="look_shade_soft">Lembut</string>
+    <string name="look_shade_strong">Kuat</string>
+    <string name="look_font">Font</string>
+    <string name="look_font_pangram">Contoh teks dengan font ini.</string>
+    <string name="look_font_weight">Ketebalan</string>
+    <string name="look_font_reset">Atur ulang font</string>
+    <string name="look_weight_thin">Tipis</string>
+    <string name="look_c_crimson">Merah tua</string>
+    <string name="look_c_rose">Merah muda</string>
+    <string name="look_c_purple">Ungu</string>
+    <string name="look_c_deep_purple">Ungu tua</string>
+    <string name="look_c_indigo">Nila</string>
+    <string name="look_c_blue">Biru</string>
+    <string name="look_c_sky_blue">Biru langit</string>
+    <string name="look_c_cyan">Sian</string>
+    <string name="look_c_teal">Hijau kebiruan</string>
+    <string name="look_c_green">Hijau</string>
+    <string name="look_c_light_green">Hijau muda</string>
+    <string name="look_c_lime">Hijau limau</string>
+    <string name="look_c_yellow">Kuning</string>
+    <string name="look_c_amber">Kuning keemasan</string>
+    <string name="look_c_orange">Oranye</string>
+    <string name="look_c_deep_orange">Oranye tua</string>
+    <string name="look_c_brown">Cokelat</string>
+    <string name="look_c_grey">Abu-abu</string>
+    <string name="look_c_blue_grey">Abu-abu kebiruan</string>
+
+    <!-- language and content -->
+    <string name="look_app_language">Bahasa aplikasi</string>
+
+    <!-- privacy -->
+
+    <!-- storage -->
+
+    <!-- about -->
+    <string name="look_about_title">Tentang</string>
+    <string name="look_version_line">%1$s  ·  universal</string>
+    <string name="look_developer">Pengembang</string>
+    <string name="look_social">Media sosial</string>
+    <string name="look_telegram">Telegram</string>
+    <string name="look_tiktok">TikTok</string>
+    <string name="look_support">Traktir kopi</string>
+    <string name="look_support_line">Dukung pengembang Rinn Musik</string>
+    <string name="look_qris">Kode QR SociaBuzz</string>
+    <string name="look_qris_hint">Pindai QR untuk donasi lewat SociaBuzz.</string>
+    <string name="look_save_qris">Simpan QR</string>
+    <string name="look_qris_saved">QR tersimpan di Pictures/Rinn Musik</string>
+    <string name="look_qris_save_failed">Gagal menyimpan QR</string>
+    <string name="look_support_note">Sukarela, semua fitur tetap gratis.</string>
+    <string name="look_licences">Lisensi sumber terbuka</string>
+    <string name="look_licences_intro">Rinn Musik memakai karya sumber terbuka berikut, masing-masing dengan lisensinya sendiri.</string>
+    <string name="look_licences_libraries">Pustaka</string>
+    <string name="look_licences_icons">Ikon</string>
+    <string name="look_licences_fonts">Font</string>
+    <string name="look_licences_data">Model dan data</string>
+    <string name="look_licences_count">%1$s · %2$d pustaka</string>
+    <string name="look_licences_trademarks">YouTube dan YouTube Music adalah merek dagang Google LLC. Spotify adalah merek dagang Spotify AB. Apple Music dan Shazam adalah merek dagang Apple Inc. Telegram dan TikTok adalah merek dagang pemiliknya masing-masing. Rinn Musik tidak berafiliasi dengan, atau didukung oleh, pemilik merek tersebut.</string>
+
+    <!-- crash -->
+    <string name="look_crash_title">Rinn Musik berhenti</string>
+    <string name="look_crash_text">Terjadi masalah. Laporan ini membantu memperbaikinya.</string>
+    <string name="look_crash_share">Bagikan laporan</string>
+    <string name="look_glass_blur_desc">Memburamkan latar di belakang bilah bawah dan dialog. Matikan jika terasa berat.</string>
+    <string name="look_dynamic_icon_colors_desc">Ikon di layar utama ikut warna tema ponsel</string>
+    <string name="look_hide_thumbnail_desc">Logo Rinn Musik tampil sebagai gantinya</string>
+    <string name="look_crop_art_desc">Thumbnail video jadi persegi</string>
+    <string name="look_support_title">Dukung Rinn Musik</string>
+    <string name="look_merchant">SociaBuzz</string>
+    <string name="look_mode_system_a11y">Mode sistem</string>
+    <string name="look_mode_light_a11y">Mode terang</string>
+    <string name="look_mode_dark_a11y">Mode gelap</string>
+    <string name="look_mode_black_a11y">Mode hitam pekat</string>
+    <string name="look_palette_a11y">Palet %1$s</string>
+    <string name="look_weight_thick">Tebal</string>
+    <string name="look_crash_subject">Laporan crash Rinn Musik</string>
+    <string name="look_crash_chooser">Bagikan laporan crash</string>
+    <string name="look_panel_title">Panel kontrol</string>
+    <string name="look_panel_volume">Volume</string>
+    <string name="look_panel_left">%1$s tersisa</string>
+</resources>

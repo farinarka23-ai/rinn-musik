@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recognition_title">Identify a song</string>
+    <string name="recognition_tap_hint">Tap to identify a song</string>
+    <string name="recognition_listening">Listening…</string>
+    <string name="recognition_listening_hint">Hold your phone near the music</string>
+    <string name="recognition_processing">Searching…</string>
+    <string name="recognition_cancel">Cancel</string>
+    <string name="recognition_play">Play on Rinn Musik</string>
+    <string name="recognition_listen_again">Listen again</string>
+    <string name="recognition_close">Close</string>
+    <string name="recognition_no_match">No match</string>
+    <string name="recognition_no_match_hint">Make sure the music is easy to hear.</string>
+    <string name="recognition_try_again">Try again</string>
+    <string name="recognition_error">Couldn\'t identify the song</string>
+    <string name="recognition_error_network">No internet connection.</string>
+    <string name="recognition_error_unavailable">The service is unavailable. Try again later.</string>
+    <string name="recognition_error_busy">Too many requests. Wait a moment.</string>
+    <string name="recognition_error_microphone">The microphone is in use by another app or turned off.</string>
+    <string name="recognition_error_permission">Allow microphone access to identify songs.</string>
+    <string name="recognition_open_settings">Open settings</string>
+    <string name="recognition_history">Recognition history</string>
+    <string name="recognition_history_empty">No songs identified yet</string>
+    <string name="recognition_delete">Delete</string>
+    <string name="recognition_delete_confirm">Remove this song from the history?</string>
+    <string name="recognition_clear_all">Clear all</string>
+    <string name="recognition_clear_confirm">Clear the whole recognition history?</string>
+    <string name="recognition_channel">Music recognition</string>
+    <string name="recognition_notif_listening">Listening…</string>
+    <string name="recognition_notif_identifying">Searching…</string>
+    <string name="recognition_notif_listen">Play on Rinn Musik</string>
+    <string name="recognition_notif_no_match">No match</string>
+    <string name="recognition_notif_failed">Couldn\'t identify the song</string>
+    <string name="recognition_not_found">Song not found on YouTube Music</string>
+</resources>

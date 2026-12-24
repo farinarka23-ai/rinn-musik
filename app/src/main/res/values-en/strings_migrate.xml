@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Move from Auralys (FEATURES 30.7) -->
+    <string name="migrate_row">Move from Auralys</string>
+    <string name="migrate_reading">Reading the Auralys backup…</string>
+    <string name="migrate_found">Found</string>
+    <plurals name="migrate_n_playlists">
+        <item quantity="one">%1$d playlist</item>
+        <item quantity="other">%1$d playlists</item>
+    </plurals>
+    <plurals name="migrate_n_liked">
+        <item quantity="one">%1$d liked song</item>
+        <item quantity="other">%1$d liked songs</item>
+    </plurals>
+    <plurals name="migrate_n_library">
+        <item quantity="one">%1$d song in the library</item>
+        <item quantity="other">%1$d songs in the library</item>
+    </plurals>
+    <plurals name="migrate_n_history">
+        <item quantity="one">%1$d play from the history</item>
+        <item quantity="other">%1$d plays from the history</item>
+    </plurals>
+    <plurals name="migrate_n_saved">
+        <item quantity="one">%1$d saved album or artist</item>
+        <item quantity="other">%1$d saved albums and artists</item>
+    </plurals>
+    <plurals name="migrate_n_saved_podcasts">
+        <item quantity="one">%1$d saved album, artist or podcast</item>
+        <item quantity="other">%1$d saved albums, artists and podcasts</item>
+    </plurals>
+    <plurals name="migrate_n_lyrics">
+        <item quantity="one">%1$d song with lyrics</item>
+        <item quantity="other">%1$d songs with lyrics</item>
+    </plurals>
+    <plurals name="migrate_n_searches">
+        <item quantity="one">%1$d search</item>
+        <item quantity="other">%1$d searches</item>
+    </plurals>
+    <plurals name="migrate_n_recognized">
+        <item quantity="one">%1$d recognized song</item>
+        <item quantity="other">%1$d recognized songs</item>
+    </plurals>
+    <plurals name="migrate_r_albums">
+        <item quantity="one">%1$d album</item>
+        <item quantity="other">%1$d albums</item>
+    </plurals>
+    <plurals name="migrate_r_artists">
+        <item quantity="one">%1$d artist</item>
+        <item quantity="other">%1$d artists</item>
+    </plurals>
+    <plurals name="migrate_r_podcasts">
+        <item quantity="one">%1$d podcast</item>
+        <item quantity="other">%1$d podcasts</item>
+    </plurals>
+    <string name="migrate_moved_before">This backup was already moved.</string>
+    <string name="migrate_start">Move</string>
+    <string name="migrate_running">Moving…</string>
+    <string name="migrate_step_preparing">Getting ready</string>
+    <string name="migrate_step_songs">Songs</string>
+    <string name="migrate_step_playlists">Playlists</string>
+    <string name="migrate_step_saved">Albums and artists</string>
+    <string name="migrate_step_history">Play history</string>
+    <string name="migrate_step_lyrics">Lyrics</string>
+    <string name="migrate_step_searches">Search history</string>
+    <string name="migrate_step_recognized">Recognized songs</string>
+    <string name="migrate_done_title">Done</string>
+    <string name="migrate_done_text">%1$s moved.</string>
+    <string name="migrate_list_and">%1$s and %2$s</string>
+    <string name="migrate_nothing_new">Everything is already in Auvalys.</string>
+    <plurals name="migrate_redownload">
+        <item quantity="one">Download %1$d song again</item>
+        <item quantity="other">Download %1$d songs again</item>
+    </plurals>
+    <string name="migrate_files_note">Downloaded files can\'t be moved.</string>
+    <plurals name="migrate_queued">
+        <item quantity="one">%1$d song queued for download</item>
+        <item quantity="other">%1$d songs queued for download</item>
+    </plurals>
+    <string name="migrate_not_old">This file isn\'t an Auralys backup</string>
+    <string name="migrate_unreadable">Can\'t read the Auralys backup</string>
+    <string name="migrate_nothing">Nothing to move from this backup</string>
+    <string name="migrate_stopped">Moving stopped. What was already moved stays.</string>
+    <string name="migrate_failed">Moving failed. Try again to continue.</string>
+    <string name="migrate_untitled">Untitled playlist</string>
+</resources>

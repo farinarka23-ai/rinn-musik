@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_backup">Cadangkan</string>
+    <string name="backup_restore">Pulihkan</string>
+    <string name="backup_import_m3u">Impor playlist M3U</string>
+    <string name="backup_import_csv">Impor playlist CSV</string>
+    <string name="backup_no_picker">Tidak ada aplikasi untuk memilih file</string>
+
+    <!-- backup -->
+    <string name="backup_working">Membuat cadangan…</string>
+    <string name="backup_done">Cadangan tersimpan</string>
+    <string name="backup_failed">Gagal membuat cadangan</string>
+
+    <!-- restore -->
+    <string name="backup_restore_title">Pulihkan cadangan?</string>
+    <string name="backup_restore_text">Data sekarang akan diganti dengan isi cadangan, lalu aplikasi dimulai ulang.</string>
+    <string name="backup_restore_confirm">Pulihkan</string>
+    <string name="backup_checking">Memeriksa cadangan…</string>
+    <string name="backup_restoring">Memulihkan…</string>
+    <string name="backup_restoring_note">Aplikasi akan dimulai ulang</string>
+    <string name="backup_restore_invalid">File ini bukan cadangan Rinn Musik</string>
+    <string name="backup_restore_unreadable">Cadangan tidak bisa dibaca. Data sekarang tetap aman.</string>
+    <string name="backup_restore_newer">Perbarui Rinn Musik untuk memulihkan cadangan ini. Data sekarang tetap aman.</string>
+    <string name="backup_restore_older">Cadangan ini dari versi lama dan tidak bisa dipakai. Data sekarang tetap aman.</string>
+    <string name="backup_restore_different">Cadangan ini tidak cocok dengan versi Rinn Musik kamu. Data sekarang tetap aman.</string>
+    <string name="backup_restore_failed">Gagal memulihkan cadangan</string>
+
+    <!-- imports -->
+    <string name="backup_reading">Membaca file…</string>
+    <string name="backup_file_unreadable">File tidak bisa dibaca</string>
+    <string name="backup_csv_map_title">Pilih kolom CSV</string>
+    <string name="backup_csv_header">Baris pertama berisi nama kolom</string>
+    <string name="backup_csv_artist_col">Kolom artis</string>
+    <string name="backup_csv_title_col">Kolom judul</string>
+    <string name="backup_csv_url_col">Kolom URL YouTube (opsional)</string>
+    <string name="backup_csv_column">Kolom %1$d</string>
+    <string name="backup_csv_none">Tidak ada</string>
+    <string name="backup_role_title">Judul</string>
+    <string name="backup_role_artist">Artis</string>
+    <string name="backup_role_url">URL</string>
+    <string name="backup_continue">Lanjut</string>
+    <string name="backup_csv_empty">Tidak ada baris yang bisa dipakai di file ini</string>
+    <string name="backup_converting">Mengimpor CSV…</string>
+    <string name="backup_import_found_rows">%1$d lagu dari file</string>
+    <string name="backup_finding">Mencari lagu di YouTube Music…</string>
+    <string name="backup_import_result">%1$d lagu ditambahkan, %2$d tidak ditemukan</string>
+    <string name="backup_import_liked_result">%1$d lagu disukai, %2$d tidak ditemukan</string>
+    <string name="backup_import_none_found">Tidak ada lagu yang ditemukan di YouTube Music</string>
+    <string name="backup_m3u_invalid">File tidak valid atau tidak ada lagu yang cocok</string>
+    <string name="backup_import_cancelled">Impor dibatalkan</string>
+    <string name="backup_import_failed">Impor gagal. Coba lagi.</string>
+
+    <!-- export -->
+    <string name="backup_export_title">Ekspor playlist</string>
+    <string name="backup_export_csv">CSV</string>
+    <string name="backup_export_m3u">M3U</string>
+    <string name="backup_export_save">Simpan ke Dokumen</string>
+    <string name="backup_export_share">Bagikan</string>
+    <string name="backup_export_saved">Disimpan di %1$s</string>
+    <string name="backup_export_saved_app">Disimpan di folder aplikasi (%1$s). Versi Android ini tidak bisa menyimpan ke Dokumen.</string>
+    <string name="backup_export_failed">Ekspor gagal</string>
+    <string name="backup_export_empty">Playlist ini kosong</string>
+    <string name="backup_restore_no_account">Data masuk tidak ikut dipulihkan.</string>
+</resources>

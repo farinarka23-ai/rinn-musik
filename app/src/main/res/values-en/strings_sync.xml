@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sync_title">Sync with Rinn Musik PC</string>
+    <string name="sync_step_1">On the PC, open Settings &gt; Backup &gt; Sync with phone.</string>
+    <string name="sync_step_2">Connect the phone and the PC to the same Wi-Fi, then tap Scan QR.</string>
+    <string name="sync_step_3">Data is merged and nothing is deleted. Your YouTube Music sign-in is never sent.</string>
+    <string name="sync_scan">Scan QR</string>
+    <string name="sync_paste">Paste code</string>
+    <string name="sync_scan_prompt">Point the camera at the QR code on the PC screen</string>
+    <string name="sync_camera_denied">Camera access denied. Allow it in your phone settings or use Paste code.</string>
+    <string name="sync_camera_failed">Couldn\'t open the camera. Use Paste code.</string>
+    <string name="sync_not_a_code">This isn\'t an Rinn Musik PC sync code.</string>
+    <string name="sync_wrong_version">Versions don\'t match. Update Rinn Musik on the phone and the PC.</string>
+
+    <string name="sync_paste_title">Paste sync code</string>
+    <string name="sync_paste_hint">auvalys://sync…</string>
+    <string name="sync_paste_from_clipboard">Paste from clipboard</string>
+    <string name="sync_clipboard_empty">The clipboard is empty</string>
+    <string name="sync_cancel">Cancel</string>
+    <string name="sync_start">Start</string>
+
+    <string name="sync_confirm_title">Sync with %1$s?</string>
+    <string name="sync_confirm_text">The library on this phone will be sent to the PC. Choose Merge on the PC to continue.</string>
+
+    <string name="sync_step_connecting">Connecting to the PC…</string>
+    <string name="sync_step_contacting">Contacting %1$s…</string>
+    <string name="sync_step_reading">Reading phone data…</string>
+    <string name="sync_step_sending">Sending data to the PC…</string>
+    <string name="sync_step_waiting">Waiting for confirmation. Choose Merge on the PC.</string>
+    <string name="sync_step_backup">Making a safety backup…</string>
+    <string name="sync_step_merging">Merging data…</string>
+    <string name="sync_step_finishing">Finishing…</string>
+
+    <string name="sync_done_title">Sync finished</string>
+    <string name="sync_done_with">Merged with %1$s</string>
+    <string name="sync_no_new_data">Nothing new. The phone and the PC already match.</string>
+    <plurals name="sync_line_playlists_new">
+        <item quantity="one">%d new playlist</item>
+        <item quantity="other">%d new playlists</item>
+    </plurals>
+    <plurals name="sync_line_playlists_extended">
+        <item quantity="one">%1$d playlist gained %2$d songs</item>
+        <item quantity="other">%1$d playlists gained %2$d songs</item>
+    </plurals>
+    <plurals name="sync_line_liked">
+        <item quantity="one">%d new liked song</item>
+        <item quantity="other">%d new liked songs</item>
+    </plurals>
+    <plurals name="sync_line_saved">
+        <item quantity="one">%d new saved album, artist or playlist</item>
+        <item quantity="other">%d new saved albums, artists or playlists</item>
+    </plurals>
+    <plurals name="sync_line_saved_skipped">
+        <item quantity="one">%d saved item skipped</item>
+        <item quantity="other">%d saved items skipped</item>
+    </plurals>
+    <plurals name="sync_line_plays">
+        <item quantity="one">%d new play</item>
+        <item quantity="other">%d new plays</item>
+    </plurals>
+    <plurals name="sync_line_searches">
+        <item quantity="one">%d new search</item>
+        <item quantity="other">%d new searches</item>
+    </plurals>
+    <plurals name="sync_line_songs">
+        <item quantity="one">%d song added (not shown in the Library)</item>
+        <item quantity="other">%d songs added (not shown in the Library)</item>
+    </plurals>
+    <plurals name="sync_line_missing">
+        <item quantity="one">%d entry skipped (incomplete)</item>
+        <item quantity="other">%d entries skipped (incomplete)</item>
+    </plurals>
+    <string name="sync_backup_where">Safety backup %1$s was saved inside the app. Save a copy to restore it later.</string>
+    <string name="sync_backup_save_copy">Save a copy of the backup</string>
+    <string name="sync_backup_saved">Backup copy saved</string>
+    <string name="sync_backup_save_failed">Couldn\'t save the backup copy</string>
+    <string name="sync_done_button">Done</string>
+
+    <string name="sync_again">Sync again</string>
+    <string name="sync_failed_title">Sync failed</string>
+    <string name="sync_fail_connect">Couldn\'t connect to the PC. Make sure:</string>
+    <string name="sync_check_wifi">The phone and the PC use the same Wi-Fi, not a guest Wi-Fi or mobile data</string>
+    <string name="sync_check_window">The sync window on the PC is still open</string>
+    <string name="sync_check_firewall">Windows Firewall allows Rinn Musik PC</string>
+    <string name="sync_check_vpn">The VPN on the phone is off</string>
+    <string name="sync_fail_closed">The PC closed the connection. The QR code may have expired after 3 minutes, or the sync window was closed.</string>
+    <string name="sync_fail_timeout">Timed out. The PC didn\'t respond.</string>
+    <string name="sync_fail_pc">The PC reported a problem: %1$s</string>
+    <string name="sync_fail_pc_unknown">The PC reported a problem.</string>
+    <string name="sync_fail_unexpected">The PC sent an unexpected reply.</string>
+    <string name="sync_fail_phone">Something went wrong on the phone. Nothing changed.</string>
+    <string name="sync_fail_backup">Couldn\'t make the safety backup. Nothing changed.</string>
+    <string name="sync_fail_lost">Connection lost.</string>
+    <string name="sync_declined_title">Not merged</string>
+    <string name="sync_declined_text">Merge cancelled on the PC. Nothing changed on the phone.</string>
+
+    <string name="sync_default_playlist">Playlist from PC</string>
+</resources>

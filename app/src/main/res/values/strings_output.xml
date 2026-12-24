@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- b67: audio output (Pengaturan > Pemutaran) -->
+    <string name="output_section">Keluaran audio</string>
+    <string name="output_precision">Presisi keluaran</string>
+    <string name="output_precision_16">16-bit (standar)</string>
+    <string name="output_precision_float">32-bit float</string>
+    <string name="output_precision_float_desc">Untuk headset dan DAC.</string>
+    <string name="output_prefer_usb">Utamakan DAC USB</string>
+    <string name="output_prefer_usb_desc">Suara lewat DAC USB jika tersambung.</string>
+    <string name="output_now">Keluaran sekarang</string>
+    <string name="output_now_none">Putar lagu untuk melihatnya</string>
+    <string name="output_row">Keluaran</string>
+    <string name="output_route_speaker">Speaker ponsel</string>
+    <string name="output_route_wired">Headset kabel</string>
+    <string name="output_route_usb">DAC USB</string>
+    <string name="output_route_bluetooth">Bluetooth</string>
+    <string name="output_route_other">Perangkat lain</string>
+    <string name="output_fallback_speaker">Float hanya untuk headset dan DAC</string>
+    <string name="output_fallback_device">Ponsel ini tidak mendukung float</string>
+    <string name="sound_normalization_off_speaker">Matikan di speaker ponsel</string>
+
+    <!-- b67: shown once, so nobody pays a seller for the app -->
+    <string name="free_notice_title">Rinn Musik gratis</string>
+    <string name="free_notice_text">Jangan bayar siapa pun untuk aplikasi ini. Unduh hanya dari auvalys.id.</string>
+    <string name="free_notice_ok">Mengerti</string>
+</resources>

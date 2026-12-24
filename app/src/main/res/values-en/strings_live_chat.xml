@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Obrolan umum and room chat: invites, profiles (FEATURES.md 41.6, docs/spec/DENGAR-BERSAMA-2.md 3.3) -->
+<resources>
+    <string name="live_chat_invite_send">Send room invite</string>
+    <string name="live_chat_invite_to_global">Send to Public chat</string>
+    <string name="live_chat_invite_sent">Invite sent</string>
+    <string name="live_chat_invite_failed">Couldn\'t send the invite yet</string>
+    <string name="live_chat_invite_ended">This room has ended</string>
+    <plurals name="live_chat_invite_listening">
+        <item quantity="one">%1$d listening</item>
+        <item quantity="other">%1$d listening</item>
+    </plurals>
+    <string name="live_chat_open_profile">Open profile</string>
+</resources>

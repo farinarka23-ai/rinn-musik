@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window animations of every pop-up window: no system entrance (the pop-up draws its own), and a short fade when a
+         pop-up is taken away while it still shows (an item was chosen). -->
+    <style name="AuPopupWindow">
+        <item name="android:windowEnterAnimation">@anim/au_popup_hold</item>
+        <item name="android:windowExitAnimation">@anim/au_popup_fade_out</item>
+    </style>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dengar Bersama rooms: queue, Usulan, add song, join codes (DENGAR-BERSAMA-2.md 3.2, FEATURES.md 41) -->
+<resources>
+    <string name="live_join_hint">Kode atau tautan</string>
+    <string name="live_join_checking">Mencari…</string>
+    <string name="live_join_scan_prompt">Arahkan kamera ke kode QR</string>
+
+    <string name="live_search_close">Selesai</string>
+    <string name="live_search_done_one">Ditambahkan</string>
+
+    <string name="live_queue_now">Sedang diputar</string>
+    <string name="live_queue_play_now">Putar sekarang</string>
+    <plurals name="live_queue_count">
+        <item quantity="other">%1$d lagu</item>
+    </plurals>
+
+    <string name="live_usulan_title">Permintaan</string>
+    <string name="live_usulan_all">Lihat semua</string>
+    <string name="live_usulan_decline">Tolak</string>
+    <string name="live_usulan_pending">Menunggu</string>
+    <string name="live_usulan_empty">Belum ada permintaan</string>
+    <string name="live_usulan_end">Tambahkan ke akhir</string>
+    <string name="live_usulan_full">Daftar permintaan sudah penuh</string>
+    <string name="live_usulan_taken">Permintaan kamu ditambahkan: %1$s</string>
+    <string name="live_usulan_declined">Permintaan kamu tidak ditambahkan: %1$s</string>
+</resources>

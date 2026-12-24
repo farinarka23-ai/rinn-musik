@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sound_loudness_aggressive">Agresif (-7 LUFS)</string>
+    <string name="sound_loudness_loud">Keras (-11 LUFS)</string>
+    <string name="sound_loudness_balanced">Seimbang (-14 LUFS)</string>
+    <string name="sound_loudness_quiet">Pelan (-19 LUFS)</string>
+    <string name="sound_style_title">Gaya suara</string>
+    <string name="sound_style_more">Sped up, slowed + reverb, lo-fi, 8D, dan lainnya</string>
+    <string name="sound_style_normal">Normal</string>
+    <string name="sound_style_normal_desc">Lagu asli</string>
+    <string name="sound_style_sped_up">Sped up</string>
+    <string name="sound_style_sped_up_desc">Lebih cepat dan tinggi</string>
+    <string name="sound_style_slowed">Slowed + reverb</string>
+    <string name="sound_style_slowed_desc">Lebih lambat dan rendah, dengan gema</string>
+    <string name="sound_style_nightcore">Nightcore</string>
+    <string name="sound_style_nightcore_desc">Jauh lebih cepat dan tinggi</string>
+    <string name="sound_style_lofi">Lo-fi</string>
+    <string name="sound_style_lofi_desc">Hangat, lembut, sedikit lambat</string>
+    <string name="sound_style_8d">8D</string>
+    <string name="sound_style_8d_desc">Suara berputar di sekitar kepala. Pakai headphone.</string>
+    <string name="sound_style_concert">Konser</string>
+    <string name="sound_style_concert_desc">Seperti di aula besar</string>
+    <string name="sound_normalization">Normalisasi volume</string>
+    <string name="sound_loudness_level">Tingkat volume</string>
+    <string name="sound_skip_silence">Lewati bagian hening</string>
+    <string name="sound_action_eq">Ekualiser</string>
+    <string name="sound_action_system_eq">Ekualiser sistem</string>
+    <string name="sound_ok">Oke</string>
+</resources>

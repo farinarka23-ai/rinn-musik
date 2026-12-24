@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- names of the settings hub rows (the old Auralys' wording) -->
+    <string name="polish_hub_look">Tampilan</string>
+    <string name="polish_hub_lyrics">Lirik dan terjemahan</string>
+    <string name="polish_hub_backup">Cadangan dan impor</string>
+    <string name="polish_hub_account">Akun</string>
+    <string name="polish_more_pages">Lainnya</string>
+    <string name="polish_sign_in">Masuk</string>
+    <string name="polish_manage">Kelola</string>
+    <string name="polish_connect">Hubungkan</string>
+    <string name="polish_connected">Terhubung</string>
+    <string name="polish_lucky">Acak</string>
+    <string name="polish_now_playing_close">Tutup pemutar</string>
+</resources>

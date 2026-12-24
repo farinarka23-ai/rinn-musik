@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Crash reports that reach the developer (docs/spec/UPDATE-CRASH.md section 1, FEATURES.md 34.3) -->
+<resources>
+    <!-- the alert of the crash screen -->
+    <string name="crash_ask_title">Kirim laporan ke pengembang?</string>
+    <string name="crash_ask_message">Yang dikirim: model ponsel, versi Android, versi Rinn Musik, dan teks error. Tanpa akun, lagu, pesan, atau lokasi.</string>
+    <string name="crash_ask_send">Kirim</string>
+    <string name="crash_ask_always">Selalu kirim</string>
+    <string name="crash_ask_no">Jangan</string>
+    <string name="crash_status_sending">Mengirim laporan…</string>
+    <string name="crash_status_sent">Laporan terkirim</string>
+    <string name="crash_status_failed">Belum terkirim. Coba lagi</string>
+    <string name="crash_status_auto">Dikirim otomatis. Bisa dimatikan di Pengaturan › Data › Laporan crash.</string>
+
+    <!-- the buttons and the details row of the crash screen -->
+    <string name="crash_reopen">Buka lagi</string>
+    <string name="crash_details_show">Lihat detail</string>
+    <string name="crash_details_hide">Sembunyikan detail</string>
+    <string name="crash_details_expanded">Terbuka</string>
+    <string name="crash_details_collapsed">Tertutup</string>
+
+    <!-- the row on the Privacy page -->
+    <string name="crash_row_title">Laporan crash</string>
+    <string name="crash_row_summary">Dikirim otomatis: model ponsel, versi Android dan Rinn Musik, dan teks error. Tanpa akun, lagu, pesan, atau lokasi.</string>
+    <string name="crash_mode_ask">Tanya dulu</string>
+    <string name="crash_mode_always">Selalu kirim</string>
+    <string name="crash_mode_never">Jangan kirim</string>
+
+    <!-- the admin screen -->
+    <string name="crash_admin_title">Laporan crash</string>
+    <string name="crash_admin_empty">Belum ada laporan.</string>
+    <string name="crash_admin_forbidden">Hanya admin yang bisa membuka ini.</string>
+    <string name="crash_admin_more">Muat lagi</string>
+    <string name="crash_admin_gone">Laporan tidak ditemukan.</string>
+    <string name="crash_admin_copy">Salin</string>
+    <string name="crash_admin_copied">Tersalin</string>
+    <string name="crash_admin_delete">Hapus</string>
+    <string name="crash_admin_delete_question">Hapus laporan ini?</string>
+    <string name="crash_admin_deleted">Laporan dihapus</string>
+    <string name="crash_admin_first">Pertama</string>
+    <string name="crash_admin_last">Terakhir</string>
+    <string name="crash_admin_devices">Ponsel</string>
+    <string name="crash_admin_thread">Thread</string>
+    <plurals name="crash_admin_times">
+        <item quantity="other">%1$d kali</item>
+    </plurals>
+    <string name="crash_admin_export">Ekspor</string>
+    <string name="crash_admin_export_txt">Teks (.txt)</string>
+    <string name="crash_admin_export_json">JSON (.json)</string>
+    <string name="crash_admin_export_preparing">Menyiapkan…</string>
+    <plurals name="crash_admin_export_progress">
+        <item quantity="other">%1$d laporan</item>
+    </plurals>
+    <string name="crash_admin_export_failed">Tidak bisa mengekspor. Coba lagi.</string>
+</resources>

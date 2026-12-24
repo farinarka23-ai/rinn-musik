@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Recap, round b56 (FEATURES 11.6) -->
+    <string name="recap_peak_month">Paling ramai di bulan %1$s</string>
+    <string name="recap_peak_day">Paling ramai pada %1$s</string>
+    <string name="recap_peak_year">Paling ramai di tahun %1$s</string>
+    <string name="recap_busiest_month">Bulan paling ramai</string>
+    <string name="recap_busiest_day">Hari paling ramai</string>
+    <string name="recap_busiest_year">Tahun paling ramai</string>
+    <string name="recap_day_song">Paling sering diputar hari itu</string>
+    <string name="recap_when">Waktu dengar</string>
+    <string name="recap_part_0">Pagi</string>
+    <string name="recap_part_1">Siang</string>
+    <string name="recap_part_2">Sore</string>
+    <string name="recap_part_3">Malam</string>
+    <string name="recap_most_at">Paling sering jam %1$s</string>
+    <string name="recap_longest_streak">Runtutan terpanjang</string>
+    <plurals name="recap_streak_days">
+        <item quantity="one">%1$d hari berturut-turut</item>
+        <item quantity="other">%1$d hari berturut-turut</item>
+    </plurals>
+    <plurals name="recap_days_listened">
+        <item quantity="one">Ada musik di %1$d hari</item>
+        <item quantity="other">Ada musik di %1$d hari</item>
+    </plurals>
+    <string name="recap_mood">Suasana</string>
+    <string name="recap_mood_0">Tenang</string>
+    <string name="recap_mood_1">Santai</string>
+    <string name="recap_mood_2">Bersemangat</string>
+    <string name="recap_mood_share">%1$d%% waktu dengar kamu</string>
+    <string name="recap_highlights">Sorotan</string>
+    <string name="recap_favourite_hour">Jam favorit</string>
+    <string name="recap_minutes_count">%1$s menit</string>
+    <!-- java.time patterns (not shown as they are) -->
+    <string name="recap_pattern_day">d MMM</string>
+    <string name="recap_pattern_long_day">EEEE, d MMMM</string>
+    <string name="recap_pattern_date">d MMMM</string>
+    <string name="recap_pattern_hour">HH.mm</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="local_title">On this phone</string>
+    <string name="local_permission_title">Allow access to music</string>
+    <string name="local_permission_text">Play the songs stored on this phone. No files are sent anywhere.</string>
+    <string name="local_permission_refused">Music access was denied. Allow it in app settings.</string>
+    <string name="local_permission_allow">Allow</string>
+    <string name="local_open_settings">Open settings</string>
+    <string name="local_settings_failed">Couldn\'t open settings</string>
+    <string name="local_scan_again">Scan again</string>
+    <string name="local_scanning">Scanning (%1$d songs)</string>
+    <string name="local_scan_failed">Couldn\'t scan. Try again.</string>
+    <string name="local_scan_result">%1$d new, %2$d removed</string>
+    <string name="local_empty">No songs on this phone</string>
+    <string name="local_untitled">Untitled</string>
+    <string name="local_unknown_artist">Unknown artist</string>
+</resources>

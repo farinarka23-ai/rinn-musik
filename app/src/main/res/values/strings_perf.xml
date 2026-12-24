@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="id">
+    <!-- Mode performa (FEATURES 25.8) -->
+    <string name="perf_title">Performa</string>
+    <string name="perf_hub_caption">Efek, animasi, tes ponsel</string>
+    <string name="perf_mode">Mode performa</string>
+    <string name="perf_group_mode">Mode</string>
+    <string name="perf_group_details">Rincian</string>
+
+    <string name="perf_level_auto">Otomatis</string>
+    <string name="perf_level_saver">Hemat</string>
+    <string name="perf_level_balanced">Seimbang</string>
+    <string name="perf_level_max">Maksimal</string>
+    <string name="perf_level_custom">Kustom</string>
+    <string name="perf_desc_auto">Sesuai kemampuan ponsel.</string>
+    <string name="perf_desc_saver">Paling ringan, untuk ponsel dengan RAM kecil.</string>
+    <string name="perf_desc_balanced">Efek lengkap dengan batas aman.</string>
+    <string name="perf_desc_max">Semua efek aktif.</string>
+    <string name="perf_desc_custom">Atur sendiri setiap pilihan.</string>
+
+    <string name="perf_hero_auto">Otomatis</string>
+    <string name="perf_hero_mode">Mode performa</string>
+    <string name="perf_hero_testing">Tes ponsel</string>
+    <string name="perf_hero_result">Hasil tes</string>
+    <string name="perf_hero_auto_caption">Dipilih untuk ponsel ini.</string>
+    <string name="perf_hero_power_save">Penghemat baterai aktif.</string>
+    <string name="perf_on_count">%1$d dari %2$d efek aktif</string>
+    <string name="perf_effects">efek</string>
+
+    <string name="perf_glass_blur">Efek kaca (blur)</string>
+    <string name="perf_glass_lens">Lensa kaca</string>
+    <string name="perf_lyric_blur">Blur baris lirik</string>
+    <string name="perf_animated_covers">Sampul animasi</string>
+    <string name="perf_smooth_motion">Animasi halus</string>
+    <string name="perf_high_refresh">Refresh rate tinggi</string>
+    <string name="perf_images">Kualitas gambar</string>
+    <string name="perf_images_normal">Normal</string>
+    <string name="perf_images_saver">Hemat</string>
+    <string name="perf_prepare">Siapkan layar di latar</string>
+    <string name="perf_prepare_sub">Pemutar dan lirik terbuka lebih cepat</string>
+    <string name="perf_video">Kualitas video yang dibagikan</string>
+    <string name="perf_video_1080">1080p</string>
+    <string name="perf_video_720">720p</string>
+
+    <string name="perf_glass_only">Hanya untuk gaya Kaca</string>
+    <string name="perf_needs_android12">Perlu Android 12</string>
+    <string name="perf_needs_android13">Perlu Android 13</string>
+    <string name="perf_needs_blur">Nyalakan efek kaca dulu</string>
+    <string name="perf_not_on_phone">Tidak didukung ponsel ini</string>
+    <string name="perf_screen_60">Layar ponsel ini 60 Hz</string>
+    <string name="perf_footer_locked">Pilih Kustom untuk mengubahnya.</string>
+    <string name="perf_footer_custom">Berlaku langsung.</string>
+
+    <string name="perf_test">Tes ponsel</string>
+    <string name="perf_test_sub">Ukur kelancaran dalam 3 detik</string>
+    <string name="perf_test_last">Terakhir: cocok %1$s, %2$d fps</string>
+    <string name="perf_test_running">Mengukur…</string>
+    <string name="perf_test_hint">Tetap di layar ini.</string>
+    <string name="perf_test_measuring">Mengukur setiap frame</string>
+    <string name="perf_test_fits">Cocok untuk ponsel kamu:</string>
+    <string name="perf_test_stats">%1$d%% frame lambat · RAM %2$d GB · memori aplikasi %3$d MB</string>
+    <string name="perf_test_apply">Pakai %1$s</string>
+    <string name="perf_test_in_use">Sedang dipakai</string>
+    <string name="perf_test_again">Tes lagi</string>
+    <string name="perf_test_close">Tutup</string>
+</resources>

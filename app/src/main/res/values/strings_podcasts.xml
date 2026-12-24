@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Podcast shows and episode lists (feature/podcasts). -->
+<resources>
+    <string name="podcasts_add_library">Tambah ke Pustaka</string>
+    <string name="podcasts_remove_library">Hapus dari Pustaka</string>
+    <string name="podcasts_saved">Ditambahkan ke Pustaka</string>
+    <string name="podcasts_removed">Dihapus dari Pustaka</string>
+    <string name="podcasts_view_channel">Lihat saluran</string>
+    <plurals name="podcasts_episodes">
+        <item quantity="one">%1$d episode</item>
+        <item quantity="other">%1$d episode</item>
+    </plurals>
+    <string name="podcasts_search_hint">Cari episode</string>
+    <string name="podcasts_new_episodes">Episode baru</string>
+    <string name="podcasts_saved_episodes">Episode untuk nanti</string>
+    <string name="podcasts_no_saved">Belum ada episode yang disimpan</string>
+    <string name="podcasts_no_new">Belum ada episode baru</string>
+    <string name="podcasts_empty">Belum ada episode</string>
+    <string name="podcasts_no_match">Tidak ada episode yang cocok</string>
+    <string name="podcasts_unknown">Podcast tanpa nama</string>
+</resources>

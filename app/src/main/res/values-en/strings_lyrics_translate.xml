@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lyrics_tr_title">AI lyrics translation</string>
+    <string name="lyrics_tr_group_provider">Service</string>
+    <string name="lyrics_tr_provider">Translation service</string>
+    <string name="lyrics_tr_where_keys">Get an API key</string>
+    <string name="lyrics_tr_keys_text">OpenRouter: openrouter.ai\nOpenAI: platform.openai.com/api-keys\nClaude: console.anthropic.com/settings/keys\nGemini: aistudio.google.com/apikey\nPerplexity: perplexity.ai/settings/api\nxAI: console.x.ai\nDeepL: deepl.com/pro-api\nMistral: console.mistral.ai/api-keys\nInception: platform.inceptionlabs.ai</string>
+    <string name="lyrics_tr_base_url">Base URL</string>
+    <string name="lyrics_tr_not_set">Not set</string>
+    <string name="lyrics_tr_group_key">API access</string>
+    <string name="lyrics_tr_google_ready">No key needed. Pick a language, then translate from the lyrics menu.</string>
+    <string name="lyrics_tr_key">API key</string>
+    <string name="lyrics_tr_model">Model</string>
+    <string name="lyrics_tr_custom_model">Other model</string>
+    <string name="lyrics_tr_formality">Formality</string>
+    <string name="lyrics_tr_formality_default">Default</string>
+    <string name="lyrics_tr_formality_more">More formal</string>
+    <string name="lyrics_tr_formality_less">Less formal</string>
+    <string name="lyrics_tr_group_mode">Output</string>
+    <string name="lyrics_tr_mode">Mode</string>
+    <string name="lyrics_tr_mode_translation">Translation</string>
+    <string name="lyrics_tr_mode_transcription">Transcription</string>
+    <string name="lyrics_tr_mode_info">Translation turns the meaning into the target language. Transcription writes how the lyrics sound in the target language\'s script, without changing the meaning.</string>
+    <string name="lyrics_tr_prompt">System prompt</string>
+    <string name="lyrics_tr_prompt_default">Default</string>
+    <string name="lyrics_tr_prompt_hint">{language} is replaced with the target language, {count} with the number of lines.</string>
+    <string name="lyrics_tr_language">Target language</string>
+    <string name="lyrics_tr_google_name">Google Translate (free)</string>
+    <string name="lyrics_tr_custom">Custom</string>
+    <string name="lyrics_tr_keys_google">Google Translate: free, no account or API key needed.</string>
+    <string name="lyrics_tr_keys_line">create an API key at</string>
+    <string name="lyrics_tr_ready">Ready to use</string>
+    <string name="lyrics_tr_deepl_key">DeepL API key</string>
+    <string name="lyrics_tr_mode_info_translation">the meaning of the lyrics in the target language.</string>
+    <string name="lyrics_tr_mode_info_transcription">the sound of the lyrics in the target script.</string>
+</resources>

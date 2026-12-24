@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dengar Bersama rooms, tester round b56: where an added or requested song went, the host's notice for new requests -->
+<resources>
+    <string name="live_b56_added_next">Masuk ke Berikutnya</string>
+    <string name="live_b56_sent_host">Dikirim ke host</string>
+
+    <string name="live_b56_notice_one">%1$s meminta %2$s</string>
+    <string name="live_b56_notice_someone">Seseorang</string>
+    <plurals name="live_b56_notice_many">
+        <item quantity="other">%1$d permintaan baru</item>
+    </plurals>
+    <string name="live_b56_notice_open">Lihat</string>
+    <plurals name="live_b56_waiting">
+        <item quantity="other">%1$d permintaan menunggu</item>
+    </plurals>
+    <string name="live_b56_requested_by">Diminta %1$s</string>
+</resources>

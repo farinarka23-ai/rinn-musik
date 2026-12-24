@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="id">
+    <string name="imports_page_title">Impor playlist</string>
+    <string name="imports_from_spotify">Impor dari Spotify</string>
+    <string name="imports_from_apple">Impor dari Apple Music</string>
+    <string name="imports_description">Tempel tautan playlist atau album publik.</string>
+    <string name="imports_spotify_note">Playlist dengan lebih dari 100 lagu butuh waktu lebih lama.</string>
+    <string name="imports_link_hint">Tautan playlist atau album</string>
+    <string name="imports_paste">Tempel</string>
+    <string name="imports_clipboard_empty">Papan klip kosong</string>
+    <string name="imports_cancel">Batal</string>
+    <string name="imports_import">Impor</string>
+    <string name="imports_cancelled">Impor dibatalkan</string>
+    <string name="imports_reading">Membaca playlist…</string>
+    <string name="imports_reading_whole">Membaca playlist… %1$d dari %2$d</string>
+    <string name="imports_reading_whole_count">Membaca playlist… %1$d lagu</string>
+    <string name="imports_finding">Mencari lagu di YouTube Music…</string>
+    <string name="imports_found_checked">%1$d ditemukan · %2$d dari %3$d diperiksa</string>
+    <string name="imports_saving">Menyimpan playlist…</string>
+    <string name="imports_done_title">Playlist dibuat</string>
+    <string name="imports_done_saved">%1$s, %2$d lagu</string>
+    <string name="imports_all_found">Semua lagu ditemukan.</string>
+    <string name="imports_not_found">Tidak ada di YouTube Music (%1$d)</string>
+    <string name="imports_and_more">dan %1$d lainnya</string>
+    <string name="imports_truncated">Hanya %2$d dari %1$d lagu yang terbaca.</string>
+    <string name="imports_only_first">Hanya %1$d lagu pertama yang diimpor.</string>
+    <string name="imports_details">Detail teknis</string>
+    <string name="imports_copy">Salin</string>
+    <string name="imports_copied">Disalin</string>
+    <string name="imports_close">Tutup</string>
+    <string name="imports_open_playlist">Buka playlist</string>
+    <string name="imports_error_link">Tautan tidak dikenali. Gunakan tautan playlist atau album publik.</string>
+    <string name="imports_error_read">Playlist tidak bisa dibaca. Periksa tautan dan koneksi.</string>
+    <string name="imports_error_empty">Tidak ada lagu di playlist ini.</string>
+    <string name="imports_error_none">Tidak ada lagu yang ditemukan di YouTube Music.</string>
+    <string name="imports_error_save">Playlist tidak bisa disimpan. Coba lagi.</string>
+    <string name="imports_name_spotify">Spotify</string>
+    <string name="imports_name_apple">Apple Music</string>
+    <string name="imports_done_line">Playlist “%1$s” dibuat dengan %2$d lagu.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_song_card">Share song card</string>
+    <string name="share_sheet_title">Share picture</string>
+    <string name="share_failed">Couldn\'t make the picture. Try again.</string>
+    <string name="share_streak_heading">LISTENING STREAK</string>
+    <string name="share_days_in_a_row">days in a row</string>
+    <string name="share_longest">LONGEST</string>
+    <string name="share_days_listened">DAYS LISTENED</string>
+    <string name="share_recap_heading">AUVALYS RECAP</string>
+    <plurals name="share_minutes_songs">
+        <item quantity="one">minutes listened, %d song</item>
+        <item quantity="other">minutes listened, %d songs</item>
+    </plurals>
+    <string name="share_top_songs">Top songs</string>
+    <string name="share_top_artists">Top artists</string>
+    <string name="share_minutes_short">%d min</string>
+</resources>

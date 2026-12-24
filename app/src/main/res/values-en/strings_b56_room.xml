@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dengar Bersama rooms, tester round b56: where an added or requested song went, the host's notice for new requests -->
+<resources>
+    <string name="live_b56_added_next">Added to Up next</string>
+    <string name="live_b56_sent_host">Sent to the host</string>
+
+    <string name="live_b56_notice_one">%1$s requested %2$s</string>
+    <string name="live_b56_notice_someone">Someone</string>
+    <plurals name="live_b56_notice_many">
+        <item quantity="one">%1$d new request</item>
+        <item quantity="other">%1$d new requests</item>
+    </plurals>
+    <string name="live_b56_notice_open">View</string>
+    <plurals name="live_b56_waiting">
+        <item quantity="one">%1$d request waiting</item>
+        <item quantity="other">%1$d requests waiting</item>
+    </plurals>
+    <string name="live_b56_requested_by">Requested by %1$s</string>
+</resources>

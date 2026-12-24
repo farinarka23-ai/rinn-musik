@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chat bubbles and editing a message (round b56, FEATURES.md 41.6) -->
+<resources>
+    <string name="live_chat_edit">Edit</string>
+    <string name="live_chat_editing">Edit pesan</string>
+    <string name="live_chat_edited">diedit</string>
+    <string name="live_chat_save_edit">Simpan</string>
+    <string name="live_chat_edit_late">Pesan hanya bisa diedit dalam 1 jam.</string>
+    <string name="live_chat_edit_closed">Waktu untuk mengedit pesan ini sudah habis.</string>
+    <string name="live_chat_edit_not_yours">Kamu hanya bisa mengedit pesan sendiri.</string>
+    <string name="live_chat_edit_gone">Pesan ini sudah tidak ada.</string>
+    <string name="live_chat_edit_invite">Undangan tidak bisa diedit.</string>
+    <string name="live_chat_quote_gone">Pesan aslinya sudah tidak ada.</string>
+    <string name="live_chat_you">Kamu</string>
+    <string name="live_chat_today">Hari ini</string>
+    <string name="live_chat_yesterday">Kemarin</string>
+</resources>

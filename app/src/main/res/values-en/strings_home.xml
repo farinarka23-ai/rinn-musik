@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_your_shows">Your shows</string>
+    <string name="home_episodes_later">Episodes for later</string>
+    <string name="home_podcast_channels">Podcast channels</string>
+    <string name="home_morning">Good morning</string>
+    <string name="home_midday">Good afternoon</string>
+    <string name="home_afternoon">Good afternoon</string>
+    <string name="home_evening">Good evening</string>
+    <string name="home_quick_picks">Picked for you</string>
+    <string name="home_forgotten">Not played in a while</string>
+    <string name="home_fresh">Fresh today</string>
+    <string name="home_keep_going">Keep going</string>
+    <string name="home_mixes">Mixes for you</string>
+    <string name="home_more_like">More like</string>
+    <string name="home_community">Picks from listeners</string>
+    <string name="home_go_tos">Your go-tos</string>
+    <string name="home_random">Random pick</string>
+    <string name="home_shuffle">Shuffle</string>
+    <string name="home_reason_sounds_like">Sounds like %1$s</string>
+    <string name="home_reason_because">Because you listen to %1$s</string>
+    <string name="home_reason_similar">Similar to %1$s</string>
+    <string name="home_reason_based_on">Based on %1$s</string>
+    <string name="home_reason_fans">For fans of %1$s</string>
+    <plurals name="home_plays">
+        <item quantity="one">%1$d play</item>
+        <item quantity="other">%1$d plays</item>
+    </plurals>
+    <string name="home_moods">Moods and genres</string>
+    <string name="home_recognize">Identify a song</string>
+</resources>

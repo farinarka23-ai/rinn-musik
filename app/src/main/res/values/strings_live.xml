@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dengar Bersama and Obrolan umum (FEATURES.md 41, docs/spec/DENGAR-BERSAMA.md) -->
+<resources>
+    <string name="live_title">Dengar Bersama</string>
+    <string name="live_action">Dengar bersama</string>
+    <string name="live_tab_rooms">Ruang</string>
+    <string name="live_tab_chat">Obrolan umum</string>
+    <string name="live_create">Buat ruang</string>
+    <string name="live_join_code">Gabung dengan kode</string>
+    <string name="live_active">Ruang aktif</string>
+    <string name="live_active_empty">Belum ada ruang aktif.</string>
+    <string name="live_your_room">Ruang kamu</string>
+    <string name="live_room_default_name">Ruang %1$s</string>
+    <string name="live_pill">Dengar Bersama · %1$d</string>
+    <plurals name="live_listeners">
+        <item quantity="other">%1$d pendengar</item>
+    </plurals>
+    <plurals name="live_online">
+        <item quantity="other">%1$d orang online</item>
+    </plurals>
+    <string name="live_menu_rules">Aturan obrolan</string>
+    <string name="live_menu_reports">Laporan</string>
+
+    <string name="live_username_hint">username</string>
+    <string name="live_username_checking">Memeriksa…</string>
+    <string name="live_username_short">Minimal 3 karakter</string>
+    <string name="live_username_long">Maksimal 20 karakter</string>
+    <string name="live_username_chars">Hanya huruf kecil, angka, _ dan titik</string>
+    <string name="live_username_start">Harus diawali huruf atau angka</string>
+    <string name="live_username_dots">Tidak boleh ada dua titik berurutan</string>
+    <string name="live_username_end">Tidak boleh diakhiri titik</string>
+
+    <string name="live_rules_title">Aturan obrolan</string>
+    <string name="live_rules_1">Tidak ada judi online atau promosi.</string>
+    <string name="live_rules_2">Tidak menghina orang lain dan tidak menyinggung SARA.</string>
+    <string name="live_rules_3">Tidak ada konten dewasa.</string>
+    <string name="live_rules_4">Tidak mengirim spam.</string>
+    <string name="live_rules_5">Tidak membagikan data pribadi.</string>
+    <string name="live_rules_note">Pesan yang melanggar akan dihapus, dan akunnya bisa dibisukan atau dilarang.</string>
+    <string name="live_rules_agree">Saya setuju</string>
+
+    <string name="live_create_title">Buat ruang</string>
+    <string name="live_room_name">Nama ruang</string>
+    <string name="live_room_public">Tampilkan di Ruang aktif</string>
+    <string name="live_room_control_all">Semua boleh mengatur musik</string>
+    <string name="live_room_suggest">Anggota boleh minta lagu</string>
+    <string name="live_create_button">Buat</string>
+
+    <string name="live_join_question">Gabung ke ruang %1$s?</string>
+    <string name="live_join_message">Musik di ponsel kamu akan mengikuti ruang ini.</string>
+    <string name="live_join">Gabung</string>
+    <string name="live_code_hint">Kode ruang</string>
+    <string name="live_scan_prompt">Arahkan kamera ke kode QR ruang</string>
+
+    <string name="live_room_waiting">Belum ada lagu yang diputar</string>
+    <string name="live_catching_up">Menyusul…</string>
+    <string name="live_unplayable">Lagu ini tidak bisa diputar di ponsel kamu</string>
+    <string name="live_left_sync">Kamu berhenti mengikuti ruang</string>
+    <string name="live_follow_again">Ikuti lagi</string>
+    <string name="live_you_host">Kamu yang mengatur musik</string>
+    <string name="live_next">Berikutnya</string>
+    <string name="live_next_empty">Belum ada lagu berikutnya</string>
+    <string name="live_suggest">Minta lagu</string>
+    <string name="live_add_song">Tambah lagu</string>
+    <string name="live_invite">Undang</string>
+    <string name="live_invite_title">Undang ke ruang</string>
+    <string name="live_invite_text">Dengar bersama aku di Rinn Musik: %1$s</string>
+    <string name="live_room_chat">Obrolan ruang</string>
+    <string name="live_leave">Keluar</string>
+    <string name="live_leave_question">Keluar dari ruang ini?</string>
+    <string name="live_leave_host_message">Anggota terlama akan menjadi host.</string>
+    <string name="live_host_menu_name">Nama ruang</string>
+    <string name="live_host_menu_public">Tampilkan di Ruang aktif</string>
+    <string name="live_host_menu_control">Semua boleh mengatur musik</string>
+    <string name="live_host_menu_suggest">Anggota boleh minta lagu</string>
+    <string name="live_host_menu_auto">Usulan masuk otomatis</string>
+    <string name="live_host_menu_kick">Keluarkan anggota</string>
+    <string name="live_host_menu_code">Ganti kode</string>
+    <string name="live_host_menu_end">Akhiri ruang</string>
+    <string name="live_end_question">Akhiri ruang ini?</string>
+    <string name="live_end_message">Semua anggota akan keluar.</string>
+    <string name="live_end">Akhiri</string>
+    <string name="live_code_changed">Kode baru dibuat</string>
+    <string name="live_kick">Keluarkan</string>
+    <string name="live_kick_question">Keluarkan %1$s dari ruang?</string>
+    <string name="live_kick_message">Dia tidak bisa bergabung lagi selama 10 menit.</string>
+    <string name="live_room_ended">Ruang berakhir</string>
+    <string name="live_kicked">Kamu dikeluarkan dari ruang</string>
+    <string name="live_not_in_room">Kamu sedang tidak ada di ruang.</string>
+    <string name="live_suggestions_title">Usulan lagu</string>
+    <string name="live_suggestion_add">Tambah</string>
+    <string name="live_suggestion_skip">Abaikan</string>
+    <string name="live_suggestion_added">%1$s ditambahkan dari usulan %2$s</string>
+    <string name="live_suggested">Usulan terkirim</string>
+    <string name="live_added">Ditambahkan ke antrean</string>
+    <string name="live_search_hint">Cari lagu</string>
+    <string name="live_search_empty">Tidak ada hasil</string>
+    <string name="live_host_label">Host</string>
+
+    <string name="live_chat_hint">Tulis pesan</string>
+    <string name="live_chat_send">Kirim</string>
+    <string name="live_chat_reply_to">Membalas @%1$s</string>
+    <string name="live_chat_empty">Belum ada pesan.</string>
+    <string name="live_chat_connecting">Menyambung…</string>
+    <string name="live_chat_bad_text">Pesan harus 1–300 karakter, maksimal 5 baris.</string>
+    <string name="live_time_yesterday">Kemarin %1$s</string>
+    <string name="live_msg_reply">Balas</string>
+    <string name="live_msg_copy">Salin</string>
+    <string name="live_msg_copied">Pesan disalin</string>
+    <string name="live_msg_report">Laporkan</string>
+    <string name="live_msg_block">Blokir @%1$s</string>
+    <string name="live_msg_delete">Hapus pesan</string>
+    <string name="live_msg_mute">Bisukan 1 hari</string>
+    <string name="live_msg_ban_hour">Ban 1 jam</string>
+    <string name="live_msg_ban_day">Ban 1 hari</string>
+    <string name="live_msg_ban_perm">Ban permanen</string>
+    <string name="live_report_title">Laporkan pesan</string>
+    <string name="live_report_spam">Spam</string>
+    <string name="live_report_kasar">Kata kasar</string>
+    <string name="live_report_judi">Judi</string>
+    <string name="live_report_sara">SARA</string>
+    <string name="live_report_porn">Pornografi</string>
+    <string name="live_report_other">Lainnya</string>
+    <string name="live_reported">Laporan terkirim</string>
+    <string name="live_blocked">@%1$s diblokir</string>
+    <string name="live_block_question">Blokir @%1$s?</string>
+    <string name="live_block_message">Kamu tidak akan melihat pesannya lagi.</string>
+    <string name="live_block">Blokir</string>
+    <string name="live_mod_done">Selesai</string>
+    <string name="live_reports_title">Laporan</string>
+    <string name="live_reports_empty">Tidak ada laporan.</string>
+    <plurals name="live_report_count">
+        <item quantity="other">%1$d laporan</item>
+    </plurals>
+    <string name="live_report_clear">Abaikan</string>
+    <string name="live_admin">Admin</string>
+
+    <string name="live_err_need_username">Pilih username untuk lanjut</string>
+    <string name="live_err_not_found">Ruang tidak ditemukan</string>
+    <string name="live_err_forbidden">Kamu tidak bisa bergabung ke ruang ini</string>
+    <string name="live_err_full">Ruang ini sudah penuh</string>
+    <string name="live_err_slow">Tunggu sebentar sebelum mengirim lagi</string>
+    <string name="live_err_rejected">Pesan ditolak. Baca lagi aturan obrolan.</string>
+    <string name="live_err_banned">Akun kamu sedang dilarang di obrolan</string>
+    <string name="live_err_muted">Kamu sedang dibisukan</string>
+    <string name="live_err_too_long">Pesan terlalu panjang</string>
+    <string name="live_err_replaced">Akun ini sedang dipakai di perangkat lain</string>
+    <string name="live_err_busy">Server sedang penuh. Coba lagi nanti.</string>
+    <string name="live_err_new_account">Akun baru bisa ikut obrolan umum setelah 10 menit</string>
+    <string name="live_err_suggest_off">Host mematikan permintaan lagu</string>
+    <string name="live_report_hidden">Disembunyikan</string>
+</resources>

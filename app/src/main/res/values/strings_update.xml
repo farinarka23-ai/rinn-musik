@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- About rows -->
+    <string name="update_check">Periksa pembaruan</string>
+    <string name="update_checking">Memeriksa…</string>
+    <string name="update_notify">Beri tahu saat ada pembaruan</string>
+    <string name="update_up_to_date">Rinn Musik sudah versi terbaru (%1$s).</string>
+    <string name="update_failed">Gagal memeriksa pembaruan. Periksa koneksi internet kamu.</string>
+    <string name="update_installed">Versi %1$s</string>
+
+    <!-- the alerts -->
+    <string name="update_title">Pembaruan tersedia</string>
+    <string name="update_offer_line">%1$s · %2$s MB</string>
+    <string name="update_now">Perbarui</string>
+    <string name="update_later">Nanti</string>
+    <string name="update_permission_title">Izinkan Rinn Musik memasang pembaruan</string>
+    <string name="update_permission_text">Nyalakan izinnya di pengaturan, lalu kembali ke sini.</string>
+    <string name="update_open_settings">Buka pengaturan</string>
+    <string name="update_downloading">Mengunduh pembaruan</string>
+    <string name="update_progress">%1$s dari %2$s MB</string>
+    <string name="update_preparing">Memeriksa berkas</string>
+    <string name="update_installing">Memasang pembaruan</string>
+    <string name="update_retry">Coba lagi</string>
+    <string name="update_download_failed">Tidak bisa mengunduh. Coba lagi?</string>
+    <string name="update_failed_space">Penyimpanan penuh. Kosongkan ruang, lalu coba lagi.</string>
+    <string name="update_failed_busy">Server sedang sibuk. Coba lagi nanti.</string>
+    <string name="update_failed_limit">Unduhan dibatasi sementara. Coba lagi nanti.</string>
+    <string name="update_failed_gone">Pembaruan ini sudah tidak tersedia.</string>
+    <string name="update_invalid_title">Pembaruan tidak valid</string>
+    <string name="update_invalid_text">Berkasnya tidak cocok dengan aplikasi ini dan sudah dihapus.</string>
+    <string name="update_install_failed">Tidak bisa memasang</string>
+    <string name="update_install_aborted">Pemasangan dibatalkan.</string>
+    <string name="update_install_blocked">Ponsel memblokir pemasangan.</string>
+    <string name="update_install_storage">Penyimpanan tidak cukup.</string>
+    <string name="update_install_conflict">Berkasnya tidak cocok dengan aplikasi yang terpasang.</string>
+    <string name="update_install_incompatible">Berkasnya tidak cocok dengan ponsel ini.</string>
+    <string name="update_install_timeout">Pemasangan terlalu lama.</string>
+    <string name="update_install_other">Pemasangan gagal.</string>
+
+    <!-- notifications -->
+    <string name="update_channel">Pembaruan</string>
+    <string name="update_notify_text">Rinn Musik %1$s</string>
+    <string name="update_ready">Pembaruan siap</string>
+    <string name="update_ready_text">Ketuk untuk memasang.</string>
+    <string name="update_done">Rinn Musik sudah diperbarui</string>
+</resources>

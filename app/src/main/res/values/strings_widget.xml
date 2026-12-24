@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_label">Pemutar Rinn Musik</string>
+    <string name="widget_description">Lagu yang diputar dan tombol kontrol</string>
+
+    <string name="widget_idle_title">Tidak ada yang diputar</string>
+    <string name="widget_idle_subtitle">Ketuk untuk membuka Rinn Musik</string>
+    <string name="widget_play_pause">Putar atau jeda</string>
+    <string name="widget_previous">Sebelumnya</string>
+    <string name="widget_next">Berikutnya</string>
+    <string name="widget_like">Suka</string>
+
+    <string name="widget_settings_title">Pengaturan widget</string>
+    <string name="widget_done">Selesai</string>
+    <string name="widget_cancel">Batal</string>
+    <string name="widget_size_hint">Untuk mengubah ukuran, tekan lama widget lalu seret tepinya.</string>
+    <string name="widget_sample_title">Judul lagu</string>
+    <string name="widget_sample_artist">Nama artis</string>
+
+    <string name="widget_section_look">Tampilan</string>
+    <string name="widget_section_content">Isi</string>
+    <string name="widget_section_glass">Kaca</string>
+    <string name="widget_section_parts">Sampul, teks, dan tombol</string>
+
+    <string name="widget_style">Gaya</string>
+    <string name="widget_style_glass">Kaca</string>
+    <string name="widget_style_clear_glass">Kaca bening</string>
+    <string name="widget_style_dark">Gelap</string>
+    <string name="widget_style_light">Terang</string>
+    <string name="widget_style_cover_color">Warna sampul</string>
+
+    <string name="widget_accent">Warna aksen</string>
+    <string name="widget_accent_from_cover">Dari sampul</string>
+    <string name="widget_opacity">Opasitas</string>
+    <string name="widget_frosting">Buram kaca</string>
+    <string name="widget_shine">Kilau kaca</string>
+    <string name="widget_thickness">Ketebalan kaca</string>
+    <string name="widget_corners">Lengkung sudut</string>
+    <string name="widget_frost">Blur sampul</string>
+
+    <string name="widget_cover_shape">Bentuk sampul</string>
+    <string name="widget_shape_rounded">Membulat</string>
+    <string name="widget_shape_circle">Lingkaran</string>
+    <string name="widget_shape_square">Kotak</string>
+
+    <string name="widget_text_size">Ukuran teks</string>
+    <string name="widget_text_small">Kecil</string>
+    <string name="widget_text_medium">Sedang</string>
+    <string name="widget_text_large">Besar</string>
+
+    <string name="widget_play_button">Tombol putar</string>
+    <string name="widget_play_disc">Bulat</string>
+    <string name="widget_play_plain">Polos</string>
+
+    <string name="widget_show_cover">Tampilkan sampul</string>
+    <string name="widget_show_progress">Tampilkan bilah progres</string>
+    <string name="widget_show_time">Tampilkan waktu</string>
+    <string name="widget_show_like">Tampilkan tombol suka</string>
+    <string name="widget_show_prev_next">Tampilkan tombol sebelumnya dan berikutnya</string>
+    <string name="widget_show_streak">Tampilkan streak</string>
+    <string name="widget_label_4x2">Pemutar Rinn Musik 4×2</string>
+    <string name="widget_label_2x2">Pemutar Rinn Musik 2×2</string>
+    <string name="widget_label_4x1">Pemutar Rinn Musik 4×1</string>
+    <string name="widget_label_2x4">Pemutar Rinn Musik 2×4</string>
+    <string name="widget_label_1x1">Pemutar Rinn Musik 1×1</string>
+</resources>

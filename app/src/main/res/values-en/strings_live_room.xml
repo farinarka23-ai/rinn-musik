@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dengar Bersama rooms: queue, Usulan, add song, join codes (DENGAR-BERSAMA-2.md 3.2, FEATURES.md 41) -->
+<resources>
+    <string name="live_join_hint">Code or link</string>
+    <string name="live_join_checking">Looking…</string>
+    <string name="live_join_scan_prompt">Point the camera at the QR code</string>
+
+    <string name="live_search_close">Done</string>
+    <string name="live_search_done_one">Added</string>
+
+    <string name="live_queue_now">Now playing</string>
+    <string name="live_queue_play_now">Play now</string>
+    <plurals name="live_queue_count">
+        <item quantity="one">%1$d song</item>
+        <item quantity="other">%1$d songs</item>
+    </plurals>
+
+    <string name="live_usulan_title">Requests</string>
+    <string name="live_usulan_all">See all</string>
+    <string name="live_usulan_decline">Decline</string>
+    <string name="live_usulan_pending">Waiting</string>
+    <string name="live_usulan_empty">No requests yet</string>
+    <string name="live_usulan_end">Add to the end</string>
+    <string name="live_usulan_full">The request list is full</string>
+    <string name="live_usulan_taken">Your request was added: %1$s</string>
+    <string name="live_usulan_declined">Your request wasn\'t added: %1$s</string>
+</resources>

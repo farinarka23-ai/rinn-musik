@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sharing playlists with an Auvalys link (FEATURES.md 44, round b56) -->
+<resources>
+    <!-- the share pull-down of an own playlist -->
+    <string name="share_pl_menu_title">Bagikan playlist</string>
+    <string name="share_pl_sharing">Sedang dibagikan</string>
+    <string name="share_pl_link">Bagikan tautan</string>
+    <string name="share_pl_copy">Salin tautan</string>
+    <string name="share_pl_copied">Tautan disalin</string>
+    <string name="share_pl_update">Perbarui</string>
+    <string name="share_pl_updated_at">Diperbarui %1$s</string>
+    <string name="share_pl_just_now">baru saja</string>
+    <string name="share_pl_updated_toast">Tautan diperbarui</string>
+    <string name="share_pl_stop">Berhenti bagikan</string>
+    <string name="share_pl_stop_title">Berhenti bagikan?</string>
+    <string name="share_pl_stop_line">Tautan ini tidak bisa dibuka lagi.</string>
+    <string name="share_pl_stop_confirm">Berhenti</string>
+    <string name="share_pl_stopped">Tidak dibagikan lagi</string>
+    <string name="share_pl_text_list">Kirim daftar lagu</string>
+    <string name="share_pl_youtube">Tautan YouTube Music</string>
+    <string name="share_pl_working">Membuat tautan…</string>
+    <plurals name="share_pl_skipped_phone">
+        <item quantity="other">%1$d lagu dari ponsel tidak ikut</item>
+    </plurals>
+    <plurals name="share_pl_skipped">
+        <item quantity="other">%1$d lagu tidak ikut dibagikan</item>
+    </plurals>
+    <string name="share_pl_capped">Hanya 500 lagu pertama yang ikut</string>
+    <string name="share_pl_none_shareable">Tidak ada lagu yang bisa dibagikan</string>
+    <string name="share_pl_text">Dengar playlist %1$s di Rinn Musik: %2$s</string>
+    <string name="share_pl_shared_badge">Dibagikan</string>
+    <string name="share_pl_err_too_old">Fitur ini belum tersedia. Coba lagi nanti.</string>
+    <string name="share_pl_err_limit">Batas 50 playlist dibagikan sudah tercapai.</string>
+    <string name="share_pl_err_rate">Terlalu sering. Coba lagi nanti.</string>
+    <string name="share_pl_err_rejected">Judul ini tidak bisa dibagikan. Ganti nama playlist dulu.</string>
+    <string name="share_pl_err_failed">Gagal membagikan. Coba lagi.</string>
+
+    <!-- the page of a shared playlist -->
+    <string name="share_pl_from">dari %1$s</string>
+    <string name="share_pl_save">Simpan ke Koleksi</string>
+    <string name="share_pl_saved">Disimpan ke Koleksi</string>
+    <string name="share_pl_open_saved">Buka di Koleksi</string>
+    <string name="share_pl_open">Buka</string>
+    <string name="share_pl_save_failed">Gagal menyimpan. Coba lagi.</string>
+    <string name="share_pl_gone_title">Playlist tidak tersedia</string>
+    <string name="share_pl_gone_line">Playlist ini sudah tidak dibagikan.</string>
+    <string name="share_pl_old_title">Belum bisa dibuka</string>
+    <string name="share_pl_offline_title">Tidak ada koneksi</string>
+    <string name="share_pl_offline_line">Sambungkan ke internet, lalu coba lagi.</string>
+    <string name="share_pl_failed_line">Coba lagi sebentar lagi.</string>
+    <string name="share_pl_empty">Playlist ini kosong</string>
+</resources>

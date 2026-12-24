@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Profile: the profile photo, the shared stats and the public profile (docs/spec/DENGAR-BERSAMA-2.md 3.1, FEATURES 41.6, 42.2) -->
+<resources>
+    <string name="profile_title">Profile</string>
+    <string name="profile_change_photo">Change photo</string>
+    <string name="profile_pick_photo">Choose photo</string>
+    <string name="profile_remove_photo">Remove photo</string>
+    <string name="profile_photo_saving">Saving photo…</string>
+    <string name="profile_photo_adjust">Adjust photo</string>
+    <string name="profile_photo_choose">Choose</string>
+    <string name="profile_photo_unreadable">Couldn\'t open the photo. Choose another one.</string>
+    <string name="profile_photo_too_large">The photo is too large. Choose another one.</string>
+    <string name="profile_photo_refused">This photo can\'t be used. Choose another one.</string>
+    <string name="profile_photo_too_often">You changed your photo often today. Try again tomorrow.</string>
+    <string name="profile_photo_unavailable">Profile photos aren\'t available yet</string>
+    <string name="profile_share_stats">Show stats on profile</string>
+
+    <string name="profile_unavailable">Profile not available</string>
+    <string name="profile_retry">Try again</string>
+    <string name="profile_admin">Admin</string>
+    <string name="profile_joined">Joined %1$s</string>
+    <string name="profile_edit">Edit profile</string>
+    <string name="profile_top_songs">Top songs</string>
+    <string name="profile_top_artists">Top artists</string>
+    <plurals name="profile_streak_days">
+        <item quantity="one">day streak</item>
+        <item quantity="other">day streak</item>
+    </plurals>
+    <plurals name="profile_streak_to_next">
+        <item quantity="one">%1$s day to %2$s</item>
+        <item quantity="other">%1$s days to %2$s</item>
+    </plurals>
+    <string name="profile_streak_top">Top level</string>
+    <string name="profile_streak_none">No streak yet</string>
+    <plurals name="profile_streak_best">
+        <item quantity="one">Longest: %1$s day</item>
+        <item quantity="other">Longest: %1$s days</item>
+    </plurals>
+    <string name="profile_view_public">View public profile</string>
+    <string name="profile_stat_total">All time</string>
+    <string name="profile_stat_plays">Played</string>
+    <string name="profile_block">Block @%1$s</string>
+    <string name="profile_block_question">Block @%1$s?</string>
+    <string name="profile_block_message">You won\'t see their messages anymore.</string>
+    <string name="profile_block_confirm">Block</string>
+    <string name="profile_remove_photo_question">Remove @%1$s\'s photo?</string>
+    <string name="profile_remove_confirm">Remove</string>
+</resources>

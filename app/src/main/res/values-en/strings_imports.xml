@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="imports_page_title">Import playlists</string>
+    <string name="imports_from_spotify">Import from Spotify</string>
+    <string name="imports_from_apple">Import from Apple Music</string>
+    <string name="imports_description">Paste a link to a public playlist or album.</string>
+    <string name="imports_spotify_note">Playlists with more than 100 songs take longer.</string>
+    <string name="imports_link_hint">Playlist or album link</string>
+    <string name="imports_paste">Paste</string>
+    <string name="imports_clipboard_empty">The clipboard is empty</string>
+    <string name="imports_cancel">Cancel</string>
+    <string name="imports_import">Import</string>
+    <string name="imports_cancelled">Import cancelled</string>
+    <string name="imports_reading">Reading the playlist</string>
+    <string name="imports_reading_whole">Reading the playlist, %1$d of %2$d</string>
+    <string name="imports_reading_whole_count">Reading the playlist, %1$d songs</string>
+    <string name="imports_finding">Finding songs on YouTube Music</string>
+    <string name="imports_found_checked">%1$d found, %2$d of %3$d checked</string>
+    <string name="imports_saving">Saving the playlist</string>
+    <string name="imports_done_title">Playlist created</string>
+    <string name="imports_done_saved">%1$s, %2$d songs</string>
+    <string name="imports_all_found">All songs found</string>
+    <string name="imports_not_found">Not on YouTube Music (%1$d)</string>
+    <string name="imports_and_more">and %1$d more</string>
+    <string name="imports_truncated">Only %2$d of %1$d songs could be read.</string>
+    <string name="imports_only_first">Only the first %1$d songs were imported.</string>
+    <string name="imports_details">Technical details</string>
+    <string name="imports_copy">Copy</string>
+    <string name="imports_copied">Copied</string>
+    <string name="imports_close">Close</string>
+    <string name="imports_open_playlist">Open playlist</string>
+    <string name="imports_error_link">Link not recognised. Use the link of a public playlist or album.</string>
+    <string name="imports_error_read">Couldn\'t read the playlist. Check the link and your connection.</string>
+    <string name="imports_error_empty">There are no songs in this playlist.</string>
+    <string name="imports_error_none">None of the songs were found on YouTube Music.</string>
+    <string name="imports_error_save">Couldn\'t save the playlist. Try again.</string>
+    <string name="imports_name_spotify">Spotify</string>
+    <string name="imports_name_apple">Apple Music</string>
+    <string name="imports_done_line">Playlist “%1$s” created with %2$d songs.</string>
+</resources>

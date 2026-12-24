@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recognition_title">Kenali musik</string>
+    <string name="recognition_tap_hint">Ketuk untuk mengenali lagu</string>
+    <string name="recognition_listening">Mendengarkan…</string>
+    <string name="recognition_listening_hint">Dekatkan ponsel ke sumber suara</string>
+    <string name="recognition_processing">Mencari…</string>
+    <string name="recognition_cancel">Batal</string>
+    <string name="recognition_play">Putar di Rinn Musik</string>
+    <string name="recognition_listen_again">Dengarkan ulang</string>
+    <string name="recognition_close">Tutup</string>
+    <string name="recognition_no_match">Tidak ada yang cocok</string>
+    <string name="recognition_no_match_hint">Pastikan musik terdengar jelas.</string>
+    <string name="recognition_try_again">Coba lagi</string>
+    <string name="recognition_error">Gagal mengenali lagu</string>
+    <string name="recognition_error_network">Tidak ada koneksi internet.</string>
+    <string name="recognition_error_unavailable">Layanan sedang tidak tersedia. Coba lagi nanti.</string>
+    <string name="recognition_error_busy">Terlalu banyak permintaan. Tunggu sebentar.</string>
+    <string name="recognition_error_microphone">Mikrofon sedang dipakai aplikasi lain atau aksesnya dimatikan.</string>
+    <string name="recognition_error_permission">Izinkan akses mikrofon untuk mengenali lagu.</string>
+    <string name="recognition_open_settings">Buka pengaturan</string>
+    <string name="recognition_history">Riwayat pengenalan</string>
+    <string name="recognition_history_empty">Belum ada lagu yang dikenali</string>
+    <string name="recognition_delete">Hapus dari riwayat</string>
+    <string name="recognition_delete_confirm">Hapus lagu ini dari riwayat?</string>
+    <string name="recognition_clear_all">Hapus riwayat pengenalan</string>
+    <string name="recognition_clear_confirm">Hapus semua riwayat pengenalan?</string>
+    <string name="recognition_channel">Pengenalan musik</string>
+    <string name="recognition_notif_listening">Mendengarkan…</string>
+    <string name="recognition_notif_identifying">Mencari…</string>
+    <string name="recognition_notif_listen">Putar di Rinn Musik</string>
+    <string name="recognition_notif_no_match">Tidak ada yang cocok</string>
+    <string name="recognition_notif_failed">Gagal mengenali lagu</string>
+    <string name="recognition_not_found">Lagu tidak ditemukan di YouTube Music</string>
+</resources>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Recap v6, round b58 (FEATURES 11.6): the top genre and "Karakter kamu" -->
+    <string name="recap6_genre_kicker">Genre teratas</string>
+    <string name="recap6_genre_share">%1$d%% waktu dengar kamu</string>
+    <string name="recap6_genre_share_label">waktu dengar kamu</string>
+    <string name="recap6_days_in_a_row">hari berturut-turut</string>
+    <string name="recap6_character_kicker">Karakter kamu</string>
+    <string name="recap6_character_why">Kenapa</string>
+
+    <string name="recap6_genre_POP_ID">Pop Indonesia</string>
+    <string name="recap6_genre_POP_JAWA">Pop Jawa</string>
+    <string name="recap6_genre_DANGDUT">Dangdut</string>
+    <string name="recap6_genre_CAMPURSARI">Campursari</string>
+    <string name="recap6_genre_KERONCONG">Keroncong</string>
+    <string name="recap6_genre_KPOP">K-Pop</string>
+    <string name="recap6_genre_JPOP">J-Pop</string>
+    <string name="recap6_genre_POP">Pop</string>
+    <string name="recap6_genre_INDIE">Indie</string>
+    <string name="recap6_genre_ROCK">Rock</string>
+    <string name="recap6_genre_METAL">Metal</string>
+    <string name="recap6_genre_PUNK">Punk</string>
+    <string name="recap6_genre_HIPHOP">Hip-hop</string>
+    <string name="recap6_genre_RNB">R&amp;B</string>
+    <string name="recap6_genre_ELECTRONIC">Elektronik</string>
+    <string name="recap6_genre_DJ">DJ Remix</string>
+    <string name="recap6_genre_JAZZ">Jazz</string>
+    <string name="recap6_genre_FOLK">Folk</string>
+    <string name="recap6_genre_RELIGI">Religi</string>
+    <string name="recap6_genre_CLASSICAL">Klasik</string>
+    <string name="recap6_genre_REGGAE">Reggae</string>
+    <string name="recap6_genre_LATIN">Latin</string>
+    <string name="recap6_genre_COUNTRY">Country</string>
+    <string name="recap6_genre_BLUES">Blues</string>
+    <string name="recap6_genre_LOFI">Lo-fi</string>
+
+    <string name="recap6_name_GARUDA">Sang Garuda</string>
+    <string name="recap6_name_DRAGON">Sang Naga</string>
+    <string name="recap6_name_OWL">Sang Burung Hantu</string>
+    <string name="recap6_name_ROOSTER">Sang Ayam Jago</string>
+    <string name="recap6_name_BEE">Sang Lebah</string>
+    <string name="recap6_name_ELEPHANT">Sang Gajah</string>
+    <string name="recap6_name_LION">Sang Singa</string>
+    <string name="recap6_name_DEER">Sang Rusa</string>
+    <string name="recap6_name_DOLPHIN">Sang Lumba-lumba</string>
+    <string name="recap6_name_BUTTERFLY">Sang Kupu-kupu</string>
+    <string name="recap6_name_TURTLE">Sang Kura-kura</string>
+    <string name="recap6_name_CAT">Sang Kucing</string>
+
+    <string-array name="recap6_traits_GARUDA"><item>Teguh</item><item>Tangguh</item><item>Berdedikasi</item></string-array>
+    <string-array name="recap6_traits_DRAGON"><item>Kuat</item><item>Gigih</item><item>Tak kenal lelah</item></string-array>
+    <string-array name="recap6_traits_OWL"><item>Tenang</item><item>Peka</item><item>Betah malam</item></string-array>
+    <string-array name="recap6_traits_ROOSTER"><item>Rajin</item><item>Ceria</item><item>Bangun pagi</item></string-array>
+    <string-array name="recap6_traits_BEE"><item>Fokus</item><item>Rajin</item><item>Produktif</item></string-array>
+    <string-array name="recap6_traits_ELEPHANT"><item>Setia</item><item>Hangat</item><item>Tak mudah lupa</item></string-array>
+    <string-array name="recap6_traits_LION"><item>Berani</item><item>Bersemangat</item><item>Penuh tenaga</item></string-array>
+    <string-array name="recap6_traits_DEER"><item>Lembut</item><item>Tenang</item><item>Penuh rasa</item></string-array>
+    <string-array name="recap6_traits_DOLPHIN"><item>Cerdas</item><item>Ceria</item><item>Suka menjelajah</item></string-array>
+    <string-array name="recap6_traits_BUTTERFLY"><item>Penasaran</item><item>Bebas</item><item>Mudah jatuh cinta</item></string-array>
+    <string-array name="recap6_traits_TURTLE"><item>Tekun</item><item>Sabar</item><item>Konsisten</item></string-array>
+    <string-array name="recap6_traits_CAT"><item>Santai</item><item>Mandiri</item><item>Ikut suasana hati</item></string-array>
+
+    <string name="recap6_line_GARUDA">Hampir setiap hari kamu kembali ke musik. Kesetiaan kamu tidak tergoyahkan.</string>
+    <string name="recap6_line_DRAGON">Sekali mulai, kamu bisa mendengarkan berjam-jam tanpa henti.</string>
+    <string name="recap6_line_OWL">Kamu paling hidup saat yang lain tidur. Malam adalah waktu kamu dengan musik.</string>
+    <string name="recap6_line_ROOSTER">Hari kamu dimulai dengan musik. Pagi adalah waktu terbaik kamu.</string>
+    <string name="recap6_line_BEE">Musik menemani kamu bekerja dan beraktivitas di siang hari.</string>
+    <string name="recap6_line_ELEPHANT">Sekali suka, kamu putar lagi dan lagi. Lagu favorit kamu tidak pernah membosankan.</string>
+    <string name="recap6_line_LION">Kamu memilih lagu yang penuh tenaga dan membuat kamu bergerak.</string>
+    <string name="recap6_line_DEER">Kamu memilih lagu yang pelan dan dalam. Musik adalah tempat kamu beristirahat.</string>
+    <string name="recap6_line_DOLPHIN">Kamu menjelajah banyak genre dan tidak takut mencoba yang baru.</string>
+    <string name="recap6_line_BUTTERFLY">Kamu berpindah dari lagu ke lagu, mencari warna baru.</string>
+    <string name="recap6_line_TURTLE">Sedikit demi sedikit, tapi kamu hampir tidak pernah absen.</string>
+    <string name="recap6_line_CAT">Kamu mendengarkan saat ingin, tanpa aturan. Musik ikut suasana hati kamu.</string>
+
+    <string name="recap6_why_night">%1$d%% waktu dengar kamu antara jam 21.00 dan 04.00</string>
+    <string name="recap6_why_morning">%1$d%% waktu dengar kamu antara jam 04.00 dan 10.00</string>
+    <string name="recap6_why_daytime">%1$d%% waktu dengar kamu antara jam 10.00 dan 18.00</string>
+    <plurals name="recap6_why_top_song">
+        <item quantity="one">%1$s diputar %2$d kali</item>
+        <item quantity="other">%1$s diputar %2$d kali</item>
+    </plurals>
+    <plurals name="recap6_why_repeats">
+        <item quantity="one">Rata-rata tiap lagu kamu putar %1$d kali</item>
+        <item quantity="other">Rata-rata tiap lagu kamu putar %1$d kali</item>
+    </plurals>
+    <plurals name="recap6_why_variety">
+        <item quantity="one">%1$d lagu dari %2$d artis</item>
+        <item quantity="other">%1$d lagu dari %2$d artis</item>
+    </plurals>
+    <plurals name="recap6_why_genres">
+        <item quantity="one">%1$d genre berbeda</item>
+        <item quantity="other">%1$d genre berbeda</item>
+    </plurals>
+    <string name="recap6_why_session">Sesi terpanjang kamu %1$s</string>
+    <string name="recap6_hours_minutes">%1$d jam %2$d menit</string>
+    <string name="recap6_why_days">Ada musik di %1$d dari %2$d hari</string>
+    <string name="recap6_why_upbeat">%1$d%% waktu dengar kamu di lagu bersemangat</string>
+    <string name="recap6_why_calm">%1$d%% waktu dengar kamu di lagu tenang</string>
+    <string name="recap6_why_counts">%1$d lagu dalam %2$d menit</string>
+</resources>

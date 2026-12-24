@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="start_list_unavailable">Playlist ini tidak tersedia</string>
+    <string name="start_link_unknown">Tautan ini tidak bisa dibuka</string>
+    <string name="start_welcome_headline">Dengar sepuasnya.</string>
+    <string name="start_welcome_sign_in">Masuk dengan YouTube Music</string>
+    <string name="start_welcome_skip">Lewati</string>
+    <string name="start_shortcut_search">Cari</string>
+    <string name="start_shortcut_library">Pustaka</string>
+    <string name="start_yt_title">Hubungkan YouTube Music?</string>
+    <string name="start_yt_text">Bawa playlist dan lagu yang kamu sukai.</string>
+    <string name="start_yt_connect">Hubungkan</string>
+</resources>

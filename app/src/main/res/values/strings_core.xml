@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- core look: player, queue, navigation (spec docs/spec/visual/core.md) -->
+    <string name="core_seek_back">-%1$d detik</string>
+    <string name="core_seek_forward">+%1$d detik</string>
+    <string name="core_playback_failed">Gagal memutar</string>
+    <string name="core_error_code">Kode: %1$s</string>
+    <string name="core_error_line">Gagal memutar</string>
+    <string name="core_queue_removed_title">%1$s dihapus dari antrean</string>
+    <string name="core_audio">Audio</string>
+    <string name="core_video">Video</string>
+    <string name="core_video_missing">Video lagu ini tidak tersedia</string>
+    <string name="core_video_failed">Video tidak bisa diputar. Beralih ke audio.</string>
+    <string name="core_resync">Sinkron ulang</string>
+</resources>
