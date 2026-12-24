@@ -527,9 +527,9 @@ fun SpecChipRow(modifier: Modifier = Modifier, content: @Composable RowScope.() 
 fun SpecChip(text: String, selected: Boolean, modifier: Modifier = Modifier, onClick: () -> Unit) {
     val c = Au.colors
     val interactions = remember { MutableInteractionSource() }
-    val fill by animateColorAsState(if (selected) c.accent else Color.Transparent, tween(200, easing = Motion.Standard), label = "chipFill")
-    val ink by animateColorAsState(if (selected) c.onAccent else c.muted, tween(200, easing = Motion.Standard), label = "chipInk")
-    val lift by animateDpAsState(0.dp, tween(200, easing = Motion.Standard), label = "chipLift")
+    val fill by animateColorAsState(if (selected) (if (c.dark) c.surfaceHigher else c.surface) else c.surfaceHigh, tween(200, easing = Motion.Standard), label = "chipFill")
+    val ink by animateColorAsState(if (selected) c.text else c.muted, tween(200, easing = Motion.Standard), label = "chipInk")
+    val lift by animateDpAsState(if (selected && !c.dark) 2.dp else 0.dp, tween(200, easing = Motion.Standard), label = "chipLift")
     Box(
         modifier
             .height(48.dp)
@@ -543,7 +543,6 @@ fun SpecChip(text: String, selected: Boolean, modifier: Modifier = Modifier, onC
                 .shadow(lift, Pill, clip = false, ambientColor = Color.Black.copy(alpha = 0.08f), spotColor = Color.Black.copy(alpha = 0.12f))
                 .clip(Pill)
                 .background(fill)
-                .border(1.dp, if (selected) c.accent else c.line, Pill)
                 .indication(interactions, ripple(color = c.text))
                 .padding(horizontal = 16.dp),
             contentAlignment = Alignment.Center,

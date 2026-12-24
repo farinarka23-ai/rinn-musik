@@ -38,17 +38,17 @@ import com.materialkolor.rememberDynamicColorScheme
  */
 @Immutable
 data class Palette(
-    val background: Color = Color(0xFF0B0B0E),
-    val surface: Color = Color(0xFF141418),
-    val surfaceHigh: Color = Color(0xFF1E1E24),
-    val line: Color = Color(0x1AFFFFFF),
-    val text: Color = Color(0xFFF2F4F7),
-    val muted: Color = Color(0xFFB4BAC6),
-    val faint: Color = Color(0xFF8B92A0),
-    val accent: Color = Color(0xFF9D8CFF),
+    val background: Color = Color(0xFF0C0C0C),
+    val surface: Color = Color(0xFF151515),
+    val surfaceHigh: Color = Color(0xFF1A1A1A),
+    val line: Color = Color(0x1FFFFFFF),
+    val text: Color = Color(0xFFF2F2F0),
+    val muted: Color = Color(0xFFB0B0B0),
+    val faint: Color = Color(0xFF858585),
+    val accent: Color = Color(0xFFF2F2F0),
     val accentSoft: Color = Color(0x1FF2F4F7),
-    val onAccent: Color = Color(0xFF0B0C0F),
-    val surfaceHigher: Color = Color(0xFF2A2A32),
+    val onAccent: Color = Color(0xFF0C0C0C),
+    val surfaceHigher: Color = Color(0xFF262626),
     val scrim: Color = Color(0x8C000000),
     val error: Color = Color(0xFFFF8A80),
     val dark: Boolean = true,
@@ -56,13 +56,13 @@ data class Palette(
     /** True when the accent is the ink (Neutral, and Cover while no usable cover colour is known). */
     val neutral: Boolean = true,
     /** Second accent (player button colour "Tertiary"). */
-    val tertiary: Color = Color(0xFF5EEAD4),
+    val tertiary: Color = Color(0xFFBDBDBD),
     /** The playing cover's tint for washes (headers, sheets, dialogs, menus); Unspecified = none. */
     val coverTint: Color = Color.Unspecified,
     /** Sheets, menus and dialogs: the opaque surface-1 pane (tier 3 overlay). */
-    val sheet: Color = Color(0xFF141418),
+    val sheet: Color = Color(0xFF151515),
     /** Grouped rows inside a sheet: the control-glass fill laid over the sheet (white 12 % dark; ink 7 % + white 46 % light). */
-    val sheetGroup: Color = Color(0xFF222229),
+    val sheetGroup: Color = Color(0xFF1F1F1F),
     /** Text on [error]. */
     val onError: Color = Color(0xFF0B0C0F),
     /** Danger at 12 % laid over the page, opaque. */
@@ -123,16 +123,16 @@ internal fun neutralPalette(dark: Boolean, pureBlack: Boolean): Palette =
     if (!dark) {
         val ink = Color(0xFF0E1116)
         Palette(
-            background = Color(0xFFFAFAF9),
+            background = Color(0xFFF7F7F6),
             surface = Color(0xFFFFFFFF),
-            surfaceHigh = Color(0xFFF0F0EE),
-            surfaceHigher = Color(0xFFE4E4E1),
+            surfaceHigh = Color(0xFFEDEDEC),
+            surfaceHigher = Color(0xFFE0E0DF),
             line = ink.copy(alpha = 0.08f),
             text = ink,
             muted = Color(0xFF4A5160),
             faint = Color(0xFF656C7A),
-            accent = Color(0xFF5B45D6),
-            accentSoft = Color(0x1F5B45D6),
+            accent = Color(0xFF1A1A1A),
+            accentSoft = Color(0x141A1A1A),
             onAccent = Color.White,
             scrim = ink.copy(alpha = 0.40f),
             error = Color(0xFFC62828),
@@ -244,20 +244,20 @@ private fun TextStyle.withFont(family: FontFamily, shift: Int): TextStyle {
     return copy(fontFamily = family, fontWeight = FontWeight((w + shift * 100).coerceIn(100, 900)), lineHeightStyle = OldLineHeightStyle)
 }
 
-internal fun typeFor(family: FontFamily, shift: Int): Type {
+internal fun typeFor(family: FontFamily, shift: Int, heading: FontFamily = family): Type {
     val t = Type()
     return Type(
         // the large page title keeps its Bold 700 whatever the weight shift (spec 2.3)
-        display = t.display.withFont(family, 0),
-        hero = t.hero.withFont(family, shift),
-        headline = t.headline.withFont(family, shift),
-        title = t.title.withFont(family, shift),
+        display = t.display.withFont(heading, 0),
+        hero = t.hero.withFont(heading, shift),
+        headline = t.headline.withFont(heading, shift),
+        title = t.title.withFont(heading, shift),
         item = t.item.withFont(family, shift),
         body = t.body.withFont(family, shift),
         small = t.small.withFont(family, shift),
         label = t.label.withFont(family, shift),
-        pageTitle = t.pageTitle.withFont(family, shift),
-        playerHeadline = t.playerHeadline.withFont(family, shift),
+        pageTitle = t.pageTitle.withFont(heading, shift),
+        playerHeadline = t.playerHeadline.withFont(heading, shift),
         itemSmall = t.itemSmall.withFont(family, shift),
         caption = t.caption.withFont(family, shift),
         button = t.button.withFont(family, shift),
@@ -297,7 +297,7 @@ fun AuvalysTheme(content: @Composable () -> Unit) {
         }
     val glassStyle = style == DisplayStyle.GLASS
     val palette = remember(dark, pureBlack, colorMode, cover, kustom) { paletteFor(dark, pureBlack, colorMode, cover, kustom) }
-    val type = remember(fontId, weightShift) { typeFor(fontFamilyOf(AppFont.of(fontId)), weightShift.coerceIn(-3, 3)) }
+    val type = remember(fontId, weightShift) { typeFor(fontFamilyOf(AppFont.of(fontId)), weightShift.coerceIn(-3, 3), if (fontId == "default") FontFamily.Serif else fontFamilyOf(AppFont.of(fontId))) }
     val material = rememberGlassMaterial(style == DisplayStyle.GLASS)
     val look = remember(style, ios, material) { LookState(glass = style == DisplayStyle.GLASS, iosMotion = ios, material = material) }
 

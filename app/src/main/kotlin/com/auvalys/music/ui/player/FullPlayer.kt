@@ -1,5 +1,8 @@
 package com.auvalys.music.ui.player
 
+import com.auvalys.music.ui.components.Lux
+import com.auvalys.music.ui.components.goldEdge
+import com.auvalys.music.ui.components.goldFill
 import android.content.Intent
 import android.content.res.Configuration
 import androidx.activity.compose.PredictiveBackHandler
@@ -261,7 +264,17 @@ fun FullPlayer(
                     CoverLayer(player, sheet, item, hideThumb, fullBleed, ink, morph)
                     if (lyricsSlot != null && com.auvalys.music.feature.performance.PerfHooks.lyricsComposed(showLyrics)) LyricsLayer(player, lyricsSlot, morph)
                 }
-                Controls(player, graph, item, ink, sliderStyle, glass, showLyrics, lyricsFull, open, onCollapse, onMore = onMore, lyricsSlot != null, toggleLyrics = { morph.toggle() }, morph = morph)
+                val panel = RoundedCornerShape(32.dp)
+                Column(
+                    Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 8.dp)
+                        .background(ink.ink.copy(alpha = 0.06f), panel)
+                        .goldEdge(panel)
+                        .padding(top = 14.dp),
+                ) {
+                    Controls(player, graph, item, ink, sliderStyle, glass, showLyrics, lyricsFull, open, onCollapse, onMore = onMore, lyricsSlot != null, toggleLyrics = { morph.toggle() }, morph = morph)
+                }
                 Spacer(Modifier.height(dockSpace + if (lyricsFull) 0.dp else navInset))
             }
             // the cover flying between its place and the title row's small cover
@@ -1279,11 +1292,13 @@ private fun Transport(player: PlayerConnection, ink: PlayerInk, glass: Boolean) 
             Spacer(Modifier.height(8.dp))
         }
         Row(
-            Modifier.fillMaxWidth().padding(horizontal = 20.dp).height(if (glass) 72.dp else 76.dp),
+            Modifier.fillMaxWidth().padding(horizontal = 14.dp).height(84.dp),
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            TransportButton(AuIcons.Shuffle, stringResource(R.string.shuffle), shuffleTint, 26.dp, 48.dp, 0.92f) { player.toggleShuffle() }
+            Box(Modifier.goldEdge(CircleShape)) {
+                TransportButton(AuIcons.Shuffle, stringResource(R.string.shuffle), shuffleTint, 22.dp, 44.dp, 0.92f) { player.toggleShuffle() }
+            }
             TransportButton(AuIcons.Previous, stringResource(R.string.look_previous), ink.ink.copy(alpha = if (canPrev) 1f else 0.38f), if (glass) 42.dp else 34.dp, if (glass) 64.dp else 48.dp, if (glass) 0.86f else 0.92f) {
                 player.previous()
             }
@@ -1294,13 +1309,13 @@ private fun Transport(player: PlayerConnection, ink: PlayerInk, glass: Boolean) 
                     else -> AuIcons.Play
                 }
             val playPress = remember { MutableInteractionSource() }
-            val shape = if (glass) CircleShape else RoundedCornerShape(16.dp)
+            val shape = CircleShape
             Box(
                 Modifier
-                    .size(if (glass) 72.dp else 76.dp)
+                    .size(62.dp)
                     .pressScale(playPress, normal = if (glass) 0.88f else 0.92f)
                     .clip(shape)
-                    .then(if (glass) Modifier else Modifier.background(ink.button))
+                    .goldFill(shape)
                     .clickable(playPress, indication = ripple()) { player.playPauseOrReplay() },
                 contentAlignment = Alignment.Center,
             ) {
@@ -1309,7 +1324,7 @@ private fun Transport(player: PlayerConnection, ink: PlayerInk, glass: Boolean) 
                     transitionSpec = { (fadeIn(tween(150)) + scaleIn(tween(150), initialScale = 0.8f)) togetherWith (fadeOut(tween(150)) + scaleOut(tween(150), targetScale = 0.8f)) },
                     label = "play",
                 ) { i ->
-                    Icon(i, stringResource(R.string.look_play_pause), tint = if (glass) ink.ink else ink.onButton, modifier = Modifier.size(if (glass) 56.dp else 38.dp))
+                    Icon(i, stringResource(R.string.look_play_pause), tint = Lux.OnGold, modifier = Modifier.size(30.dp))
                 }
             }
             TransportButton(AuIcons.Next, stringResource(R.string.look_next), ink.ink.copy(alpha = if (canNext) 1f else 0.38f), if (glass) 42.dp else 34.dp, if (glass) 64.dp else 48.dp, if (glass) 0.86f else 0.92f) {
@@ -1322,14 +1337,16 @@ private fun Transport(player: PlayerConnection, ink: PlayerInk, glass: Boolean) 
                     player.next()
                 }
             }
-            TransportButton(
-                if (player.repeatMode == androidx.media3.common.Player.REPEAT_MODE_ONE) AuIcons.RepeatOne else AuIcons.Repeat,
-                stringResource(R.string.look_repeat),
-                repeatTint,
-                26.dp,
-                48.dp,
-                0.92f,
-            ) { player.cycleRepeat() }
+            Box(Modifier.goldEdge(CircleShape)) {
+                TransportButton(
+                    if (player.repeatMode == androidx.media3.common.Player.REPEAT_MODE_ONE) AuIcons.RepeatOne else AuIcons.Repeat,
+                    stringResource(R.string.look_repeat),
+                    repeatTint,
+                    22.dp,
+                    44.dp,
+                    0.92f,
+                ) { player.cycleRepeat() }
+            }
         }
     }
 }

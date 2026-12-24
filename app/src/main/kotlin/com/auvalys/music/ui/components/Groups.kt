@@ -110,7 +110,7 @@ fun DividedColumn(
 
 /** A rounded card of rows with separators (settings groups, You tab groups, menus). */
 @Composable
-fun GroupCard(modifier: Modifier = Modifier, color: Color = Color.Transparent, shape: Shape = androidx.compose.foundation.shape.RoundedCornerShape(16.dp), content: @Composable () -> Unit) {
+fun GroupCard(modifier: Modifier = Modifier, color: Color = Au.colors.surface, shape: Shape = androidx.compose.foundation.shape.RoundedCornerShape(16.dp), content: @Composable () -> Unit) {
     DividedColumn(modifier.fillMaxWidth().clip(shape).background(color), thickness = 1.dp, spaced = true, content = content)
 }
 

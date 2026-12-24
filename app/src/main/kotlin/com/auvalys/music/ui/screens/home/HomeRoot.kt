@@ -1,5 +1,8 @@
 package com.auvalys.music.ui.screens.home
 
+import com.auvalys.music.ui.components.Lux
+import com.auvalys.music.ui.components.goldEdge
+import com.auvalys.music.ui.components.goldFill
 import androidx.activity.compose.BackHandler
 import androidx.compose.material3.pulltorefresh.PullToRefreshDefaults
 import androidx.compose.material3.pulltorefresh.rememberPullToRefreshState
@@ -304,25 +307,68 @@ private fun HomeShimmer(m: HomeMetrics) {
 }
 
 /**
- * The quick picks under the greeting as a plain list: cover and title; a tap plays them from that song.
+ * The quick picks under the greeting: one large card, then tall numbered cards; a tap plays them from that song.
  */
 @Composable
 private fun PlayAgain(tracks: List<Track>, screen: ScreenScope) {
-    Column(Modifier.padding(horizontal = 20.dp)) {
-        tracks.forEachIndexed { index, t ->
-            val interactions = remember { MutableInteractionSource() }
-            Row(
-                Modifier
-                    .fillMaxWidth()
-                    .height(60.dp)
-                    .springPress(interactions, 0.98f)
-                    .clickable(interactions, ripple(color = Au.colors.text)) { screen.player.playList(tracks, index) },
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Box(Modifier.size(48.dp).clip(RoundedCornerShape(8.dp)).background(Au.colors.surfaceHigh)) {
-                    SpecCover(t.thumbnails.pick(56)?.sized(168), Modifier.matchParentSize(), radius = 0.dp)
+    val first = tracks.firstOrNull() ?: return
+    val big = RoundedCornerShape(28.dp)
+    val heroTouch = remember { MutableInteractionSource() }
+    Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        Box(
+            Modifier
+                .padding(horizontal = 20.dp)
+                .fillMaxWidth()
+                .height(220.dp)
+                .springPress(heroTouch, 0.98f)
+                .clip(big)
+                .background(Au.colors.surfaceHigh)
+                .goldEdge(big)
+                .clickable(heroTouch, ripple(color = Au.colors.text)) { screen.player.playList(tracks, 0) },
+        ) {
+            SpecCover(first.thumbnails.pick(544)?.sized(544), Modifier.matchParentSize(), radius = 0.dp)
+            Box(
+                Modifier.matchParentSize().background(
+                    androidx.compose.ui.graphics.Brush.verticalGradient(
+                        listOf(androidx.compose.ui.graphics.Color.Transparent, androidx.compose.ui.graphics.Color.Black.copy(alpha = 0.90f)),
+                    ),
+                ),
+            )
+            Row(Modifier.align(Alignment.BottomStart).fillMaxWidth().padding(18.dp), verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f).padding(end = 12.dp)) {
+                    Text(first.title, style = Au.type.playerHeadline, color = androidx.compose.ui.graphics.Color.White, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                    Text(first.artists.joinToString(", ") { it.name }, style = Au.type.small, color = Lux.GoldLight, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
-                Text(t.title, style = Ts.button, color = Au.colors.text, maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(start = 14.dp))
+                Box(Modifier.size(54.dp).goldFill(androidx.compose.foundation.shape.CircleShape), contentAlignment = Alignment.Center) {
+                    androidx.compose.material3.Icon(AuIcons.Play, null, tint = Lux.OnGold, modifier = Modifier.size(28.dp))
+                }
+            }
+        }
+        androidx.compose.foundation.lazy.LazyRow(
+            contentPadding = PaddingValues(horizontal = 20.dp),
+            horizontalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            items(tracks.size - 1) { n ->
+                val t = tracks[n + 1]
+                val card = RoundedCornerShape(20.dp)
+                val touch = remember { MutableInteractionSource() }
+                Column(
+                    Modifier
+                        .width(118.dp)
+                        .springPress(touch, 0.96f)
+                        .clickable(touch, indication = null) { screen.player.playList(tracks, n + 1) },
+                ) {
+                    Box(Modifier.size(118.dp, 150.dp).clip(card).background(Au.colors.surfaceHigh).goldEdge(card)) {
+                        SpecCover(t.thumbnails.pick(226)?.sized(360), Modifier.matchParentSize(), radius = 0.dp)
+                        Text(
+                            (n + 2).toString(),
+                            style = Au.type.hero,
+                            color = Lux.GoldLight,
+                            modifier = Modifier.align(Alignment.BottomStart).background(androidx.compose.ui.graphics.Color.Black.copy(alpha = 0.60f)).padding(horizontal = 10.dp),
+                        )
+                    }
+                    Text(t.title, style = Au.type.itemSmall, color = Au.colors.text, maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 8.dp))
+                }
             }
         }
     }

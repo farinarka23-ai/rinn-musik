@@ -33,16 +33,16 @@ object AuShape {
     private val SCALE = floatArrayOf(4f, 8f, 12f, 16f, 24f, 28f)
 
     /** Settings groups and content cards. */
-    val Card: Shape = RoundedCornerShape(12.dp)
+    val Card: Shape = RoundedCornerShape(22.dp)
 
     /** Home "Lanjutkan" big cards. */
-    val BigCard: Shape = RoundedCornerShape(16.dp)
+    val BigCard: Shape = RoundedCornerShape(28.dp)
 
     /** Home quick tiles (Kaca 16, Datar 8) and menu tiles. */
-    val Tile: Shape = RoundedCornerShape(10.dp)
+    val Tile: Shape = RoundedCornerShape(20.dp)
 
     /** Search fields: a full capsule. */
-    val Field: Shape = RoundedCornerShape(12.dp)
+    val Field: Shape = RoundedCornerShape(50)
 
     /** Bottom sheets and menus (Datar radius; [sheet] gives the look's). */
     val Sheet: Shape = top(28.dp)
@@ -54,10 +54,10 @@ object AuShape {
     val Pill: Shape = RoundedCornerShape(50)
 
     /** Song and album covers in rows. */
-    val Cover: Shape = RoundedCornerShape(8.dp)
+    val Cover: Shape = RoundedCornerShape(12.dp)
 
     /** Small covers (44-48 dp). */
-    val CoverSmall: Shape = RoundedCornerShape(8.dp)
+    val CoverSmall: Shape = RoundedCornerShape(12.dp)
 
     /** The three-dot menu sheet: 40 dp top corners in Kaca, 28 dp in Datar. */
     fun sheet(glass: Boolean): Shape = top(if (glass) 40.dp else 28.dp)

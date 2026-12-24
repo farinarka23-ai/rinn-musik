@@ -1,5 +1,6 @@
 package com.auvalys.music.ui.player
 
+import com.auvalys.music.ui.components.goldEdge
 import android.os.Build
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
@@ -160,7 +161,7 @@ fun MiniPlayer(
     val swipe by rememberUpdatedState(swipeOn)
     val iosNow by rememberUpdatedState(ios)
 
-    val shape: Shape = RoundedCornerShape(if (glass) corner else 0.dp)
+    val shape: Shape = RoundedCornerShape(if (glass) corner else 24.dp)
     val error = rememberIssue(player)
     val position = rememberPositionState(player, 100L, paused = hidden)
 
@@ -244,7 +245,7 @@ fun MiniPlayer(
             }
             .then(
                 when {
-                    background == MiniPlayerBackground.THEME && !glass -> Modifier.background(c.surface)
+                    background == MiniPlayerBackground.THEME && !glass -> Modifier.clip(shape).background(c.surfaceHigh).goldEdge(shape)
                     background == MiniPlayerBackground.THEME -> Modifier.glass(shape, GlassKind.MINI)
                     background == MiniPlayerBackground.TRANSPARENT -> Modifier
                     background == MiniPlayerBackground.BLACK -> Modifier.clip(shape).background(Color.Black).border(1.dp, Color.White.copy(alpha = 0.12f), shape)

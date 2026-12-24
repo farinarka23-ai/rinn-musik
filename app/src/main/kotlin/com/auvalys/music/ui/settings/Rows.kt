@@ -1,5 +1,6 @@
 package com.auvalys.music.ui.settings
 
+import com.auvalys.music.ui.components.goldEdge
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.combinedClickable
@@ -151,16 +152,16 @@ private fun SectionImpl(title: String?, top: Dp, content: @Composable () -> Unit
 /** The small grey title above a card. */
 @Composable
 fun GroupTitle(title: String) {
-    Text(title.uppercase(), style = groupTitleStyle().copy(letterSpacing = 1.2.sp), color = Au.colors.accent, modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 8.dp))
+    Text(title, style = groupTitleStyle(), color = Au.colors.muted, modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 8.dp))
 }
 
 /** The flat card of the settings: surface-1, 16 dp corners, 1 dp separators inset 16 dp from both edges. */
 @Composable
 fun SettingsCard(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
-    DividedColumn(modifier.fillMaxWidth().clip(SettingsCardShape), thickness = 1.dp, spaced = true, content = content)
+    DividedColumn(modifier.fillMaxWidth().clip(SettingsCardShape).background(Au.colors.surface).goldEdge(SettingsCardShape), thickness = 1.dp, spaced = true, content = content)
 }
 
-val SettingsCardShape = AuShape.rounded(16.dp)
+val SettingsCardShape = AuShape.rounded(24.dp)
 
 /**
  * One settings row. [value] = grey text on the right; [trailing] = a control on the right; with neither, a tappable
@@ -201,7 +202,9 @@ fun SettingsRow(
             Spacer(Modifier.width(16.dp))
         } else if (icon != null) {
             Box(Modifier.graphicsLayer { alpha = dim }) {
-                Icon(icon, null, tint = c.text, modifier = Modifier.size(22.dp))
+                Box(Modifier.size(40.dp).clip(AuShape.rounded(14.dp)).background(c.accent.copy(alpha = 0.14f)), contentAlignment = Alignment.Center) {
+                    Icon(icon, null, tint = c.accent, modifier = Modifier.size(22.dp))
+                }
                 if (badge) Box(Modifier.align(Alignment.TopEnd).offset(x = 3.dp, y = (-2).dp).size(8.dp).clip(CircleShape).background(c.accent))
             }
             Spacer(Modifier.width(16.dp))

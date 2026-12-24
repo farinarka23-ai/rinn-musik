@@ -1,5 +1,8 @@
 package com.auvalys.music.feature.library
 
+import com.auvalys.music.ui.components.goldEdge
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Row
@@ -331,7 +334,28 @@ private fun CollectionsBlock(scope: ScreenScope, query: String) {
     Column(Modifier.fillMaxWidth().padding(top = 8.dp, bottom = 4.dp)) {
         Text(stringResource(R.string.library_collections), style = Ts.section, color = Au.colors.text, modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp))
         if (f.isEmpty()) LibraryExtensions.collectionsTop?.invoke(scope)
-        shown.forEach { (icon, label, route) -> CollectionRow(icon, label) { scope.open(route) } }
+        val card = RoundedCornerShape(22.dp)
+        shown.chunked(2).forEach { pair ->
+            Row(Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                pair.forEach { (icon, label, route) ->
+                    Column(
+                        Modifier
+                            .weight(1f)
+                            .height(108.dp)
+                            .clip(card)
+                            .background(androidx.compose.ui.graphics.Brush.linearGradient(listOf(Au.colors.surfaceHigher, Au.colors.surface)))
+                            .goldEdge(card)
+                            .clickable { scope.open(route) }
+                            .padding(14.dp),
+                        verticalArrangement = Arrangement.SpaceBetween,
+                    ) {
+                        Icon(icon, null, tint = Au.colors.accent, modifier = Modifier.size(28.dp))
+                        Text(label, style = Au.type.itemSmall, color = Au.colors.text, maxLines = 2)
+                    }
+                }
+                if (pair.size == 1) androidx.compose.foundation.layout.Spacer(Modifier.weight(1f))
+            }
+        }
     }
 }
 
