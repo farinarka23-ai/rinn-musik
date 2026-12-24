@@ -150,7 +150,7 @@ abstract class NoticesTask : DefaultTask() {
         val out = StringBuilder()
         val rule = "-".repeat(78) + "\n"
         out.append("Auvalys - third-party notices\n").append("=".repeat(29)).append("\n\n")
-        out.append("Auvalys is closed-source software by DAPZ.DEV. It contains the open-source components listed below.\n")
+        out.append("Rinn Musik is a modified version of Auvalys by DAPZ.DEV, free software under GPL-3.0. It contains the components listed below.\n")
         out.append("Each component stays under its own licence; the copyright lines, notices and licence texts that\n")
         out.append("these licences ask to be passed on are reproduced in full in this file.\n")
         out.append("Built for the ${variantName.get()} variant from app/licenses/components.json.\n\n")
@@ -432,7 +432,7 @@ android {
         targetSdk = 36
         // the old Auralys ended at 463; the rewrite starts above it (it has had its own id since the first rename; com.auvalys.music since the rename to Auvalys)
         versionCode = 500
-        versionName = "5.0.0"
+        versionName = "1.0.0"
         // the salt of the sealed strings (not secret); the Google client id is sealed too, no longer a BuildConfig field
         buildConfigField("String", "SEAL_SALT", "\"$sealSalt\"")
     }

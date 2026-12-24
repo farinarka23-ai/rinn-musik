@@ -114,7 +114,7 @@ internal object AboutPage {
                 Column {
                     Text("Rinn Music", style = Au.type.display.copy(fontSize = 28.sp, lineHeight = 34.sp, fontWeight = FontWeight.Bold), color = c.text)
                     Text(
-                        stringResource(R.string.look_version_line, BuildConfig.VERSION_NAME) + if (BuildConfig.DEBUG) "  \u00B7  debug" else "",
+                        "Versi " + BuildConfig.VERSION_NAME.substringBefore("-"),
                         style = com.auvalys.music.ui.settings.rowSubStyle(),
                         color = c.muted,
                     )
@@ -206,7 +206,6 @@ private fun DeveloperBanner() {
         Column {
             Text("RINN", style = Au.type.title.copy(fontSize = 22.sp, fontWeight = FontWeight.Bold), color = c.text)
             Text(stringResource(R.string.look_developer), style = Au.type.small, color = c.muted)
-            Text("Berbasis Auvalys oleh DAPZ.DEV (GPL-3.0)", style = Au.type.caption.copy(fontSize = 10.sp), color = c.faint)
         }
     }
     Spacer(Modifier.height(16.dp))
