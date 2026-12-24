@@ -38,7 +38,7 @@
     <string name="menus_delete_uploads_confirm">%1$d lagu akan dihapus dari YouTube Music dan tidak bisa dikembalikan.</string>
     <string name="menus_deleting_progress">%1$d dari %2$d</string>
     <string name="menus_save_device">Simpan ke ponsel</string>
-    <string name="menus_save_device_desc">Salin ke Music/Auvalys untuk aplikasi lain</string>
+    <string name="menus_save_device_desc">Salin ke Music/Rinn Music untuk aplikasi lain</string>
     <string name="menus_view_artist">Lihat artis</string>
     <string name="menus_view_album">Lihat album</string>
     <string name="menus_view_podcast">Lihat podcast</string>

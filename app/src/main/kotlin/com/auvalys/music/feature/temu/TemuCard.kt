@@ -43,7 +43,7 @@ internal object TemuCard {
     /** Makes and shares the card; false when it could not be made or shared. */
     suspend fun share(context: Context, info: TemuInfo, names: String, match: Int?, bridge: TasteSong?): Boolean {
         val bmp = runCatching { render(context, info, names, match, bridge) }.getOrNull() ?: return false
-        val uri = withContext(Dispatchers.IO) { ImageSaver.shareCopy(context, bmp, ImageSaver.timestampName("Auvalys-TitikTemu"), ImageSaver.Format.PNG) }
+        val uri = withContext(Dispatchers.IO) { ImageSaver.shareCopy(context, bmp, ImageSaver.timestampName("Rinn-Music-TitikTemu"), ImageSaver.Format.PNG) }
         bmp.recycle()
         if (uri == null) return false
         return withContext(Dispatchers.Main) { ImageSaver.openShareSheet(context, uri, "image/png", context.getString(R.string.share_sheet_title)) }

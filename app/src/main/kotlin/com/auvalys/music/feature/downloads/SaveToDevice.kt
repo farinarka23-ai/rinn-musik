@@ -48,7 +48,7 @@ internal object SaveToDevice {
         val ext = DownloadEngine.extensionFor(row.mimeType)
         val name = fileName(artists, title) + "." + ext
         val mime = mimeFor(ext)
-        val music = "${Environment.DIRECTORY_MUSIC}/Auvalys"
+        val music = "${Environment.DIRECTORY_MUSIC}/Rinn Music"
         val resolver = context.contentResolver
         val audioCollection = MediaStore.Audio.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
 
@@ -71,8 +71,8 @@ internal object SaveToDevice {
                 Triple(audioCollection, values(true, music, true), music),
                 Triple(audioCollection, values(true, music, false), music),
                 Triple(audioCollection, values(false, music, false), music),
-                Triple(MediaStore.Downloads.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY), values(true, "${Environment.DIRECTORY_DOWNLOADS}/Auvalys", false), "${Environment.DIRECTORY_DOWNLOADS}/Auvalys"),
-                Triple(MediaStore.Downloads.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY), values(false, "${Environment.DIRECTORY_DOWNLOADS}/Auvalys", false), "${Environment.DIRECTORY_DOWNLOADS}/Auvalys"),
+                Triple(MediaStore.Downloads.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY), values(true, "${Environment.DIRECTORY_DOWNLOADS}/Rinn Music", false), "${Environment.DIRECTORY_DOWNLOADS}/Rinn Music"),
+                Triple(MediaStore.Downloads.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY), values(false, "${Environment.DIRECTORY_DOWNLOADS}/Rinn Music", false), "${Environment.DIRECTORY_DOWNLOADS}/Rinn Music"),
             )
         for ((collection, cv, folder) in attempts) {
             val uri: Uri =
@@ -102,7 +102,7 @@ internal object SaveToDevice {
         val clean = buildString {
             for (c in raw) append(if (c in "\\/:*?\"<>|" || c.isISOControl()) '_' else c)
         }.trim().trim('.', ' ').take(120).trim().trim('.', ' ')
-        return clean.ifEmpty { "Auvalys" }
+        return clean.ifEmpty { "Rinn Music" }
     }
 
     private fun mimeFor(ext: String): String =

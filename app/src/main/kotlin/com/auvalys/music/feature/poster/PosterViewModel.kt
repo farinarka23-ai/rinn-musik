@@ -1336,7 +1336,7 @@ class PosterViewModel(app: Application) : AndroidViewModel(app) {
                 viewModelScope.launch {
                     val bmp = renderFull()
                     val format = if (doc.format == ExportFormat.PNG) ImageSaver.Format.PNG else ImageSaver.Format.JPEG
-                    val file = java.io.File(shareDir(), ImageSaver.timestampName("Auvalys-Poster") + "." + format.ext)
+                    val file = java.io.File(shareDir(), ImageSaver.timestampName("Rinn-Music-Poster") + "." + format.ext)
                     val ok = bmp != null && withContext(Dispatchers.IO) { runCatching { file.outputStream().use { o -> writeStill(bmp, format, o) } }.getOrDefault(false) }
                     bmp?.recycle()
                     finishExport(if (ok) PosterExport.Done(output, file, format.mime, if (format == ImageSaver.Format.PNG) VideoMaker.SaveKind.PNG else VideoMaker.SaveKind.JPEG) else null)
@@ -1344,7 +1344,7 @@ class PosterViewModel(app: Application) : AndroidViewModel(app) {
             return
         }
         val d = doc
-        val base = ImageSaver.timestampName("Auvalys-Poster")
+        val base = ImageSaver.timestampName("Rinn-Music-Poster")
         val mp4 = java.io.File(shareDir(), "$base.mp4")
         exportJob =
             viewModelScope.launch {
@@ -1441,7 +1441,7 @@ class PosterViewModel(app: Application) : AndroidViewModel(app) {
     fun saveExport() {
         val done = export as? PosterExport.Done ?: return
         viewModelScope.launch {
-            val uri = withContext(Dispatchers.IO) { VideoMaker.saveToGallery(ctx, done.file, ImageSaver.timestampName("Auvalys-Poster"), done.kind) }
+            val uri = withContext(Dispatchers.IO) { VideoMaker.saveToGallery(ctx, done.file, ImageSaver.timestampName("Rinn-Music-Poster"), done.kind) }
             if (uri != null) dirty = false
             _messages.tryEmit(
                 when {

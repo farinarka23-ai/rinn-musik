@@ -165,7 +165,7 @@
     <string name="poster_shape_pinterest">Pinterest</string>
     <string name="poster_shape_photo">Photo</string>
 
-    <string name="poster_msg_saved">Poster saved to Gallery (Pictures/Auvalys)</string>
+    <string name="poster_msg_saved">Poster saved to Gallery (Pictures/Rinn Music)</string>
     <string name="poster_msg_save_failed">Couldn\'t save. Try again.</string>
     <string name="poster_msg_share_failed">The poster couldn\'t be shared</string>
     <string name="poster_msg_permission_denied">Poster not saved. Allow storage access first.</string>
@@ -242,5 +242,5 @@
     <string name="poster_msg_video_short">The video is too short</string>
     <string name="poster_msg_video_gone">The video can no longer be opened. Choose it again.</string>
     <string name="poster_msg_export_failed">Couldn\'t make the poster. Try again.</string>
-    <string name="poster_msg_video_saved">Video saved to Gallery (Movies/Auvalys)</string>
+    <string name="poster_msg_video_saved">Video saved to Gallery (Movies/Rinn Music)</string>
 </resources>

@@ -409,7 +409,7 @@ object CardPainter {
         text.textSize = 19f
         text.color = muted
         text.setShadowLayer(2.5f, 0f, 1f, textShadow)
-        c.drawText("Auvalys", 80f, 51f, text)
+        c.drawText("Rinn Music", 80f, 51f, text)
         // three dots at the right of the device line
         val dot = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Gfx.withAlpha(muted, 0.85f) }
         for (i in 0..2) c.drawCircle(370f + i * 10f, 44f, 3f, dot)

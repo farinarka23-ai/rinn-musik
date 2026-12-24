@@ -103,7 +103,7 @@ internal object BackupRun {
     }
 }
 
-private fun backupName(): String = "Auvalys_" + SimpleDateFormat("yyyyMMddHHmmss", Locale.US).format(Date()) + ".backup"
+private fun backupName(): String = "Rinn-Music_" + SimpleDateFormat("yyyyMMddHHmmss", Locale.US).format(Date()) + ".backup"
 
 /** The "Cadangan dan impor" group of "Data": back up, restore, and the playlist imports. */
 internal val BackupEntries =

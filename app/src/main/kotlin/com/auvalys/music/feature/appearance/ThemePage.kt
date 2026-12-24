@@ -196,7 +196,7 @@ internal object ThemePage {
             CardLabel(stringResource(R.string.look_font))
             Spacer(Modifier.height(12.dp))
             val w = FontWeight((400 + weight * 100).coerceIn(100, 900))
-            Text("Auvalys", style = TextStyle(fontFamily = family, fontWeight = FontWeight((700 + weight * 100).coerceIn(100, 900)), fontSize = 28.sp), color = c.text)
+            Text("Rinn Music", style = TextStyle(fontFamily = family, fontWeight = FontWeight((700 + weight * 100).coerceIn(100, 900)), fontSize = 28.sp), color = c.text)
             Text(stringResource(R.string.look_font_pangram), style = TextStyle(fontFamily = family, fontWeight = w, fontSize = 16.sp, lineHeight = 22.sp), color = c.text)
             Text("Aa Bb Cc 0123456789", style = TextStyle(fontFamily = family, fontWeight = w, fontSize = 16.sp), color = c.text)
             Spacer(Modifier.height(12.dp))

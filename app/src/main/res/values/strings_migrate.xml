@@ -54,7 +54,7 @@
     <string name="migrate_done_title">Selesai</string>
     <string name="migrate_done_text">%1$s dipindahkan.</string>
     <string name="migrate_list_and">%1$s dan %2$s</string>
-    <string name="migrate_nothing_new">Semuanya sudah ada di Auvalys.</string>
+    <string name="migrate_nothing_new">Semuanya sudah ada di Rinn Music.</string>
     <plurals name="migrate_redownload">
         <item quantity="other">Unduh ulang %1$d lagu</item>
     </plurals>

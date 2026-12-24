@@ -38,7 +38,7 @@
     <string name="menus_delete_uploads_confirm">%1$d songs will be removed from YouTube Music for good.</string>
     <string name="menus_deleting_progress">%1$d of %2$d</string>
     <string name="menus_save_device">Save to phone</string>
-    <string name="menus_save_device_desc">Copy to Music/Auvalys for other apps</string>
+    <string name="menus_save_device_desc">Copy to Music/Rinn Music for other apps</string>
     <string name="menus_view_artist">View artist</string>
     <string name="menus_view_album">View album</string>
     <string name="menus_view_podcast">View podcast</string>

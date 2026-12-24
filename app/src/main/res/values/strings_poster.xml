@@ -178,7 +178,7 @@
     <string name="poster_shape_photo">Foto</string>
 
     <!-- messages -->
-    <string name="poster_msg_saved">Poster disimpan di Galeri (Pictures/Auvalys)</string>
+    <string name="poster_msg_saved">Poster disimpan di Galeri (Pictures/Rinn Music)</string>
     <string name="poster_msg_save_failed">Gagal menyimpan. Coba lagi.</string>
     <string name="poster_msg_share_failed">Poster tidak bisa dibagikan</string>
     <string name="poster_msg_permission_denied">Poster tidak disimpan. Izinkan akses penyimpanan dulu.</string>
@@ -256,5 +256,5 @@
     <string name="poster_msg_video_short">Video terlalu pendek</string>
     <string name="poster_msg_video_gone">Video tidak bisa dibuka lagi. Pilih ulang videonya.</string>
     <string name="poster_msg_export_failed">Poster tidak bisa dibuat. Coba lagi.</string>
-    <string name="poster_msg_video_saved">Video disimpan di Galeri (Movies/Auvalys)</string>
+    <string name="poster_msg_video_saved">Video disimpan di Galeri (Movies/Rinn Music)</string>
 </resources>

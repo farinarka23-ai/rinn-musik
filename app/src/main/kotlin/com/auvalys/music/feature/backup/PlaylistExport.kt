@@ -54,13 +54,13 @@ internal object PlaylistExport {
         M3U("m3u", "audio/x-mpegurl"),
     }
 
-    const val FOLDER = "AuvalysExports"
+    const val FOLDER = "RinnMusicExports"
     private val illegal = Regex("[\\\\/:*?\"<>|\\p{Cc}]")
 
     /** A safe file name (without extension) from a list name. */
     fun baseName(name: String): String {
         val s = illegal.replace(name, "_").trim().trim('.').trim()
-        return s.take(100).ifEmpty { "Auvalys" }
+        return s.take(100).ifEmpty { "Rinn Music" }
     }
 
     private fun artistList(song: SongEntity): List<String> = song.artistNames.split(", ").map { it.trim() }.filter { it.isNotEmpty() }

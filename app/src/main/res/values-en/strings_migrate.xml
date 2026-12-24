@@ -66,7 +66,7 @@
     <string name="migrate_done_title">Done</string>
     <string name="migrate_done_text">%1$s moved.</string>
     <string name="migrate_list_and">%1$s and %2$s</string>
-    <string name="migrate_nothing_new">Everything is already in Auvalys.</string>
+    <string name="migrate_nothing_new">Everything is already in Rinn Music.</string>
     <plurals name="migrate_redownload">
         <item quantity="one">Download %1$d song again</item>
         <item quantity="other">Download %1$d songs again</item>

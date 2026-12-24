@@ -404,7 +404,7 @@ object VideoMaker {
             ContentValues().apply {
                 put(MediaStore.MediaColumns.DISPLAY_NAME, "$baseName.${kind.ext}")
                 put(MediaStore.MediaColumns.MIME_TYPE, kind.mime)
-                put(MediaStore.MediaColumns.RELATIVE_PATH, (if (kind.picture) Environment.DIRECTORY_PICTURES else Environment.DIRECTORY_MOVIES) + "/Auvalys/")
+                put(MediaStore.MediaColumns.RELATIVE_PATH, (if (kind.picture) Environment.DIRECTORY_PICTURES else Environment.DIRECTORY_MOVIES) + "/Rinn Music/")
                 put(MediaStore.MediaColumns.IS_PENDING, 1)
             }
         val collection =

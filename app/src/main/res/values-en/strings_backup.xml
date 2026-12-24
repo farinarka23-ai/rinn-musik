@@ -22,7 +22,7 @@
     <string name="backup_restore_unreadable">Can\'t read the backup. Your current data is safe.</string>
     <string name="backup_restore_newer">Update Rinn Musik to restore this backup. Your current data is safe.</string>
     <string name="backup_restore_older">This backup is from an old version and can\'t be used. Your current data is safe.</string>
-    <string name="backup_restore_different">This backup doesn\'t match your version of Auvalys. Your current data is safe.</string>
+    <string name="backup_restore_different">This backup doesn\'t match your version of Rinn Music. Your current data is safe.</string>
     <string name="backup_restore_failed">Couldn\'t restore the backup. Your current data is kept.</string>
 
     <!-- imports -->

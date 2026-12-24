@@ -553,7 +553,7 @@ private fun Targets(vm: ShareVideoModel, onClose: () -> Unit) {
     val file = vm.file ?: return
     val still = vm.still
     fun save() {
-        val uri = VideoExport.saveToGallery(context, file, ImageSaver.timestampName("Auvalys"), still)
+        val uri = VideoExport.saveToGallery(context, file, ImageSaver.timestampName("Rinn-Music"), still)
         Toast.makeText(context, if (uri == null) R.string.lyrics_video_save_failed else if (still) R.string.lyrics_video_image_saved else R.string.lyrics_video_saved, Toast.LENGTH_SHORT).show()
     }
     val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted -> if (granted) save() else Toast.makeText(context, R.string.lyrics_video_save_failed, Toast.LENGTH_SHORT).show() }

@@ -38,7 +38,7 @@ object SharePictures {
     /** Shares the card of a song: 1620 x 2025 px (a 1080 x 1350 design at 1.5x). */
     suspend fun shareSongCard(context: Context, title: String, artist: String, coverUrl: String?): Boolean {
         val bmp = songCard(context, title, artist, coverUrl) ?: return false
-        return share(context, bmp, "Auvalys-Song")
+        return share(context, bmp, "Rinn-Music-Song")
     }
 
     suspend fun songCard(context: Context, title: String, artist: String, coverUrl: String?): Bitmap? =
@@ -114,7 +114,7 @@ object SharePictures {
 
     suspend fun shareStreak(context: Context, data: StreakData): Boolean {
         val bmp = streakPoster(context, data) ?: return false
-        return share(context, bmp, "Auvalys-Streak")
+        return share(context, bmp, "Rinn-Music-Streak")
     }
 
     suspend fun streakPoster(context: Context, d: StreakData): Bitmap? =
@@ -214,7 +214,7 @@ object SharePictures {
 
     suspend fun shareRecap(context: Context, data: RecapData): Boolean {
         val bmp = recapPoster(context, data) ?: return false
-        return share(context, bmp, "Auvalys-Recap")
+        return share(context, bmp, "Rinn-Music-Recap")
     }
 
     suspend fun recapPoster(context: Context, d: RecapData): Bitmap? =
